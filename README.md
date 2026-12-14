@@ -6,4 +6,5 @@ Private working data for Kurohana's Nigerian bank governance research.
 - `panel/*.py`: extraction and build scripts (source PDFs are not in the repo).
 - `panel/archive_v1/`: superseded first version (2024–2026, compared against the thesis values).
 - `disclosure-index/`: 52-item, 10-category governance disclosure checklist (KBGDI-T and KBGDI-C), with the FY2025 pilot scores and scripts. Rerunning `build_outputs.py` overwrites the manual notes in the Sources sheet.
+- `prompts/claude-verification-prompt.md`: prompt for Claude Code to audit the panel against its sources and write `audit_results.xlsx`.
 - `thesis-papers/submission-requirements.md`: Emerald submission requirements for Corporate Governance and Managerial Auditing Journal.
