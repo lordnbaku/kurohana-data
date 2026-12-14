@@ -1,0 +1,57 @@
+Kurohana / Clarity Index - Nigerian bank panel extension 2024-2026. Built 13 Dec 2026 by Hoppi from public primary sources. No regression analysis. No values estimated or filled in.
+
+1. SCOPE
+- The same 10 banks as the thesis panel (panel.csv / Bank_Data2): Zenith Bank Plc, Guaranty Trust Bank (GTCO), Access Bank Plc (Access Holdings), United Bank for Africa, First Bank of Nigeria (First HoldCo / FBN Holdings), Fidelity Bank Plc, Stanbic IBTC Bank (Stanbic IBTC Holdings), First City Monument Bank (FCMB Group), Union Bank of Nigeria, Sterling Bank (Sterling Financial Holdings).
+- Periods: FY2024 (31 Dec 2024), FY2025 (31 Dec 2025), and 2026 = 9M interim to 30 Sep 2026 (unaudited, labelled 'interim'). FY2026 accounts are not out yet. In the Data sheets the Year is 2026 and the Period column says it is the 9M interim.
+- 2024 already exists in the thesis panel. It was re-sourced here, and the sheet Check_2024_vs_thesis compares the two. Several thesis 2024 values do not match the published figures (see section 5).
+
+2. VERIFICATION STATUS (Sources sheet, one row per value)
+- verified twice: the same figure (or the same figure rounded) appears in two documents, or on two separate pages/tables. Where both are the same document this is said in the note.
+- single source: one primary document only. Comparatives taken from the FY2025 report for 2024 are single source unless a second document also showed them.
+- interim: 9M 2026 (30 Sep 2026) unaudited figure. A note flags it when the source is a press report rather than the company's own document.
+- missing: not found or not verifiable. The reason is given in the note column. The cell is left blank.
+- Overall (Sources rows excluding the derived OPEFF_CIR): {"single source":106,"verified twice":83,"interim":63,"missing":102}. Bank-specific variables only (excluding the country-level GDP rows): {"single source":66,"verified twice":83,"interim":63,"missing":82}.
+
+3. VARIABLES AND DEFINITIONS (thesis column names)
+- NPLR (%): the NPL ratio as reported by the bank (IFRS 9 Stage 3 / gross loans where disclosed). Stanbic's ratio is computed here as Stage 3 / gross loans from the loan note, and the inputs are shown. Bases differ between banks (group vs bank; 'impaired loans to gross risk assets' for Access) and are noted per value.
+- NPLV (NGN bn): Stage 3 / impaired / non-performing loans as printed.
+- TLV (NGN bn): loans and advances to customers. GROSS for Zenith and Stanbic, NET (balance-sheet carrying amount) for all others; each Sources row states which. Thesis TLV is labelled 'Total Loans'. Be careful mixing them.
+- TCAR (%): total capital adequacy ratio (Basel II as reported). T1C (%): Tier 1 ratio where printed.
+- SP (NGN): NGX closing price at the period end, from the NGX Daily Summary and checked against the NGX Daily Official List. SOUT (bn shares): NGX 'List of Equities / Shares Outstanding' file for 31 Dec 2025 and 30 Sep 2026. For 31 Dec 2024 the NGX shares file failed to download, so SOUT = NGX market cap / price (computed, inputs shown). MC (NGN bn): NGX market capitalisation (= SP x listed shares).
+- CIR (%): cost-to-income as reported (Stanbic: computed as operating expenses / total income, inputs shown).
+- OPEFF: thesis Chapter 3 defines OPEFF = 100 x (1 - cost-to-income ratio). The derived column OPEFF_CIR applies that formula. WARNING: the historical OPEFF values in the thesis panel (about 78-100; e.g. Zenith 2024 = 98) imply cost-to-income ratios of 0-6%, which no Nigerian bank reports (Zenith's published 2024 CIR is 38.9%). The README notes OPEFF correlates 0.999 with PIND. So the historical OPEFF column was not built with the stated formula, and OPEFF_CIR must NOT be appended to it as if it were the same series. The thesis OPEFF column is left blank for 2024-2026.
+- PENT (NGN m): CBN/regulatory penalties disclosed in the FY2025 annual reports' contraventions notes, where the total was printed.
+- GDPPC (NGN) / LnGDPPC: World Bank WDI NY.GDP.PCAP.CN (GDP per capita, current local currency), retrieved via the API (last updated 2026-11-11): 2024 = 1,602,302.14; 2025 = 1,858,879.02. LnGDPPC = natural log. There is no 2026 value (the year is not complete) and IMF/WB forecasts were deliberately not used. CAVEAT: the thesis series (2023 = 2,441,610; 2024 = 1,340,775) does not match WDI current-LCU or NBS figures. The thesis text says 'constant 2010 US$' while the README says naira, so the new values are on a documented basis and may break the old series.
+
+4. VARIABLES THAT CANNOT BE SCRAPED (left blank for every bank-year)
+- CGDI, DI (disclosure index, 45/60-item checklist), TRISK (transparency rank), PIND, CSAT, DADOP, BPSCORE (practice index and components), COMID, REGSCORE, AMSCORE, RIKMSC, OPSCORE (compliance index and components). These are researcher-constructed scores, not published figures. They need the original scoring checklist applied to each annual report, or proprietary CBN supervisory data (CAMELS ratings and prudential-return timeliness are not public). Filling them in would be fabrication. If Seun supplies the 45-item CGDI checklist, the disclosure index can be scored from the FY2024/FY2025 annual reports, which are saved in /workspace/kurohana-data/pdfs.
+- Thesis 'Regulatory Clarity' and the clarity index in merged_bank_data_2024_with_clarity.csv come from the 2024 survey (Likert items) and cannot be re-created from public data.
+
+5. NOTABLE DIFFERENCES FROM THE THESIS 2024 ROWS (see Check_2024_vs_thesis)
+- NPLR matches the thesis for Zenith (4.7), GTCO (5.2), Fidelity (3.1) and Stanbic (4.19 vs 4.2), but not for First Bank (published 10.2 vs thesis 6.1), FCMB (5.95 vs 3.2), Sterling (5.40 vs 3.3), UBA (5.58 vs 6.6) or Access (2.76 vs 3.0).
+- TCAR differs for most banks (e.g. GTCO 39.31 vs 21.8; UBA 31.0 vs 23.7; Zenith 25.6 vs 20.1).
+- MC matches for Zenith (1,428.5 vs 1,429) but differs widely for others (e.g. Access 847.8 vs 1,410; UBA 1,162.8 vs 1,800; GTCO 1,677.6 vs 2,330).
+- The thesis 2024 row for Union Bank is identical to FCMB's in several fields (MC 520, SP 26, TLV 5,750), which suggests placeholder values.
+- Recommendation: do not splice the sourced 2025-2026 values onto the thesis 2024 values for the website index without first deciding which 2024 to use. The sourced 2024 is consistent with the sourced 2025-2026.
+
+6. ENTITY AND BASIS CHOICES
+- Where the listed entity is a holding company (Access Holdings, GTCO, First HoldCo, Stanbic IBTC Holdings, FCMB Group, Sterling HoldCo), group figures are used. Bank-only figures are quoted in the notes where the documents gave them. Exceptions: FCMB TCAR (FY24/FY25) is the banking subsidiary; FCMB 9M26 NPLR is the 'Nigerian Bank IFRS NPL ratio'; FirstBank 9M26 TCAR (18.6%) is bank-level.
+- Union Bank of Nigeria: no data. It was delisted from NGX, came under CBN intervention (2024), saw its Fitch Viability Rating cut to 'f' (Aug 2025) and merged with Titan Trust Bank (completed 1 Sep 2025). No primary FY2024/FY2025/2026 statements were retrievable (IR site HTTP 403). The panel effectively has 9 banks from 2025 on, and Seun should decide whether to drop Union Bank or substitute the merged entity.
+
+7. CONFLICTS FOUND (the audited FS value was used and the other noted)
+- Access: Dec-2025 group CAR is 18.12% in the audited FS but 18.3% in the FY25 deck; Sep-2026 is 18.04% in the FS but 17.7% in the 9M deck. The FY2025 NPL is 2.68% in the FS ('impaired to gross risk assets') but 2.82% in the deck.
+- Stanbic: Dec-2025 group CAR is 19.20% in the FY2025 unaudited FS but restated to 18.46% in the 9M 2026 FS. The FY2025 figures come from the unaudited year-end FS (NGX, Jan 2026), because the audited annual report download failed.
+- First HoldCo: the presentation gives 12.0% NPL for FY2025, while the audited FS records a lender covenant breach at a 'Gross NPL ratio' of 18% (a different definition).
+- UBA: NGX listed 41.04bn shares at 31 Dec 2025, while the UBA deck shows 44.20bn including rights-issue shares not yet listed. The NGX figure was used for MC.
+- Sterling: a 1-for-10 share reconstruction took effect on 8 Oct 2026. The 30 Sep 2026 price and shares are pre-reconstruction.
+- 2026 market data: the NGX prices at 30 Sep 2026 are much higher than at end-2025 (e.g. Zenith NGN 134.00 vs 61.80; First HoldCo 159.90 vs 47.90). These are exactly as printed in the NGX Daily Summary, the Daily Official List and the shares-outstanding file.
+
+8. SECONDARY SOURCES USED (interim only; verify before publishing)
+- Fidelity 9M 2026 NPLR 9.85% / NPLV 485.03bn / net loans 4.80tn come from Nairametrics (and are repeated by Leadership). The 9.85% is Nairametrics' own calculation from the bank-level 90+ days impaired note, not a bank-reported ratio. The primary Q3 FS link returned HTTP 403.
+- First HoldCo 9M 2026 NPLR 10.40% and CIR 43.70% come from Proshare and The Nation; FirstBank CAR 18.6% comes from The Nation. The company press-release URL was dead.
+- Zenith 9M 2026 ratios come from the Zenith Q3 2026 press release as republished on 6ix.com (full release text). GTCO 9M CAR and CIR come from GTCO's own press-release web page.
+
+9. FILES
+- Workbook: /workspace/kurohana-data/bank_panel_2024_2026.xlsx (sheets: Data, Notes, Data_panel, Sources, Check_2024_vs_thesis, Combined_panel).
+- Data = Bank_Data2 column layout (No ... LnGDP) plus Period, CIR, OPEFF_CIR and the count of cells by status. Data_panel = panel.csv layout. Combined_panel = the original panel.csv 2009-2024 rows followed by the sourced 2025 and 9M-2026 rows (row_source column).
+- Downloaded source PDFs: /workspace/kurohana-data/pdfs. Text extracts: /workspace/kurohana-data/txt. Machine-readable records: /workspace/kurohana-data/records.json. Build script: /workspace/kurohana-data/build_xlsx.py.
