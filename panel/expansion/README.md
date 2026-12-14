@@ -47,12 +47,13 @@ Main gaps:
 - Command: `ocrmypdf --skip-text --quiet in.pdf out.pdf`. Some files fail PDF/A conversion; add `--output-type pdf`.
 - OCR output is in `/workspace/kurohana-data/expansion/ocr_expansion/<bank>/`.
 - Many of the new banks' FY2009-FY2014 reports are scanned. The Inventory `ocr` column flags them.
-- Some PDFs that look like text overall have image-only statement pages. For example, Union FY2012 has about 115 of 153 pages with almost no text.
+- Some PDFs that look like text overall have image-only statement pages. Union FY2012 has 114 of 153 pages with almost no text, and Unity FY2014 has 110 of 193. Neither has been OCRed yet.
+- OCR status at commit time: OCR text exists for the scanned Diamond, Oceanic, Skye (2009/2011/2014), Union (2009-2011, 2013, 2014) and Unity (2010, 2011) reports. A background batch is still working through the remaining Unity files. The Inventory `ocr` column records whether OCR text was available when the workbook was built.
 - Existing panel: the 56 audit cells marked "could not verify (image-based PDF)" come from 17 source PDFs. Those PDFs are mostly text; only the cited pages are images. The cited pages were OCRed to `/workspace/kurohana-data/expansion/ocr_audit/`. 40 of the 56 cells have their printed figures in the OCR text. The other cells are computed ratios (CIR/OPEFF) whose input pages are now readable, or sterling 2025 PENT, whose text is on p258.
 - Seven image-only local files from the existing panel were also OCRed, to `/workspace/kurohana-data/expansion/ocr_existing/`. FBN Holdings FY2015 and FY2016 contain NPL terms.
 
 ## Feasibility (quick estimate)
-Of the 78 new bank-years, about 60 have full audited reports and 2 have abridged statements, so roughly 60-62 cells are realistically fillable for balance-sheet and income variables. The NPL ratio depends on the notes. Most full reports that have readable text mention NPL or impairment terms, but older Nigerian-GAAP reports and scanned reports need OCR and manual checking. The 2011-exit banks (Afribank, Intercontinental, Finbank, Spring, Bank PHB) are unlikely to be fillable from online sources beyond headline figures.
+Of the 78 new bank-years, about 60 have full audited reports and 2 have abridged statements, so roughly 60-62 cells are realistically fillable for balance-sheet and income variables. The NPL ratio depends on the notes. Most full reports that have readable text mention NPL or impairment terms, but older Nigerian-GAAP reports and scanned reports need OCR and manual checking. The 2011-exit banks (Afribank, Intercontinental, Finbank, Spring, Bank PHB) are unlikely to be fillable from online sources beyond headline figures. Skye FY2009 is a 10-page document with the directors' report, balance sheet and five-year summary, but no NPL wording was found in its OCR text.
 
 ## Caveats
 - The NGX delisted-companies list gives only the year 2011 for the seven 2011 exits. Exact dates were not found and have not been invented.
