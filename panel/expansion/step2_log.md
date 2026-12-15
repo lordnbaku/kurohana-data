@@ -175,3 +175,10 @@ Rule applied for ratios: pre-2024 NPLR, TCAR and T1C are entered only when verif
 - NPLR: no new entries. Candidates: 2011 9.8% (FY2011, including technical write-off) vs 9.3% (FY2012 CEO letter); 2014 5.0%.
 - T1C: not printed in any Diamond report (only Tier 1 capital amounts).
 - PENT (NGN m): 2009 0, 2010 0, 2011 0 (no contraventions stated); 2012 2.765; 2013 7.995; 2014 8; 2015 76; 2016 31; 2017 30.025; 2018 274.831. All single source.
+
+## Union (done)
+- NPLR / NPLV from the Group key financial information (Total non-performing loans and advances, and its ratio to gross loans, IFRS basis from 2012). NPLR: 2009 50.06, 2010 40.42, 2012 17.36, 2013 5.86, 2014 5.03, 2015 6.67, 2016 6.91, 2017 19.78, 2018 8.74, 2019 5.84 (verified twice); 2011 14.49 restated (original 14.42). 2020 4.00 is single source, so candidate only. 2021-2022 not printed.
+- NPLV (NGN bn): 2009 355.197, 2010 118.140, 2012 33.290, 2013 14.607, 2014 16.934, 2015 25.937, 2016 37.026, 2017 110.911, 2018 45.434, 2019 34.760 (verified twice); 2011 27.699 restated (original 27.361); 2020 29.445 single source. 2021-2022: only IFRS 9 gross Stage 3 (62.064, 74.070) is printed, which differs from the printed NPL total (2020: NPL 29.445 vs Stage 3 61.895), so not used.
+- TCAR: 2010 -9.51, 2012 22, 2014 16.39, 2015 15.3, 2016 13.3, 2017 17.8, 2018 16.4, 2019 19.73, 2020 17.46, 2021 14.61 (verified twice); 2009 -13.30 restated (original -13.04); 2011 21 restated (original 20.79); 2013 24.80 restated (original 25). Group 2009-2013, Bank basis from 2014 as printed. 2022 14.42 single source, candidate only.
+- T1C: not printed.
+- PENT (NGN m): 2009 0, 2010 0, 2011 351.25, 2012 4, 2013 135, 2014 9, 2015 46, 2016 27.72, 2017 12.04, 2018 12, 2019 124.25, 2020 10, 2021 207, 2022 20 (single source).
