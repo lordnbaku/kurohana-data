@@ -19,7 +19,7 @@ Build script: `/workspace/kurohana-data/step2/exp.py` (outside the repo), with o
 | Bank | Bank-years in universe | Done | Notes |
 |---|---|---|---|
 | diamond | 10 (FY2009-FY2018) | 10 | done |
-| skye | 10 | | not started |
+| skye | 10 (FY2009-FY2018) | 7 with statements (FY2009-FY2015); FY2016-FY2018 market data only | done |
 | union | 14 (FY2009-FY2022) | 14 | done; TA, TLV, OPEX, OI for all 14 |
 | unity | 18 (FY2009-FY2025 + 9M2026) | 15 with statements (FY2009-FY2023); FY2024, FY2025 market data only; 9M2026 missing | done |
 | jaiz | 11 | | not started |
@@ -95,3 +95,18 @@ Unity statements from 2012 are separate (bank) statements; 2009-2010 are group. 
 
 Market data: SP 2014-2025; SOUT 2014, 2016-2021, 2023-2025; MC 2014, 2016-2025.
 Not yet extracted for Unity: NPLR, NPLV, TCAR, T1C, PENT.
+
+## Skye (done, 7 bank-years with statements; FY2016-FY2018 market data only)
+NGN bn. Group figures.
+| Year | TA | TLV | OPEX | OI | Notes |
+|---|---|---|---|---|---|
+| 2009 (15 months) | 632.511 (single source) | 316.664 (single source) | 43.884 (verified twice) | 79.575 (verified twice) | FY2009 report is a 10-page scanned summary with only Bank balance sheet; TA/TLV from FY2010 comparative |
+| 2010 | 705.859 (verified twice) | 385.584 (verified twice) | 40.096 (verified twice) | 60.749 (verified twice) | |
+| 2011 | 914.265 (restated) | 486.905 (restated) | 42.315 (restated) | 71.712 (restated) | IFRS comparatives in FY2012; original NGAAP TA 927.102, loans 490.737, OPEX 44.135 |
+| 2012 | 1073.828 (verified twice) | 540.380 (verified twice) | 40.214 (verified twice) | 69.845 (verified twice) | |
+| 2013 | 1116.637 (verified twice) | 549.858 (verified twice) | 48.933 (restated) | 81.257 (verified twice) | abridged FY2013 group accounts; original OPEX 51.444 |
+| 2014 | 1388.267 (restated) | 645.774 (restated) | 58.861 (verified twice) | 90.286 (verified twice) | original TA 1421.112, loans 651.261 |
+| 2015 | 1199.397 (single source) | 704.896 (single source) | 88.049 (single source) | 85.084 (single source) | CIR 103.5 |
+| 2016-2018 | statements missing | | | | SP, SOUT, MC from NGX lists |
+
+Not yet extracted for Skye: NPLR, NPLV, TCAR, T1C, PENT.
