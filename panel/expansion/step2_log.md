@@ -22,7 +22,7 @@ Build script: `/workspace/kurohana-data/step2/exp.py` (outside the repo), with o
 | skye | 10 (FY2009-FY2018) | 7 with statements (FY2009-FY2015); FY2016-FY2018 market data only | done |
 | union | 14 (FY2009-FY2022) | 14 | done; TA, TLV, OPEX, OI for all 14 |
 | unity | 18 (FY2009-FY2025 + 9M2026) | 15 with statements (FY2009-FY2023); FY2024, FY2025 market data only; 9M2026 missing | done |
-| jaiz | 11 | | not started |
+| jaiz | 11 (FY2016-FY2025 + 9M2026) | 11 | done |
 | oceanic | 2 | | not started |
 | bankphb | 2 | | not started |
 | afribank | 2 | | not started |
@@ -110,3 +110,22 @@ NGN bn. Group figures.
 | 2016-2018 | statements missing | | | | SP, SOUT, MC from NGX lists |
 
 Not yet extracted for Skye: NPLR, NPLV, TCAR, T1C, PENT.
+
+## Jaiz (done, 11 bank-years incl. 9M2026 interim)
+NGN bn. Jaiz is a non-interest bank: TLV = net customer Islamic financing assets (sum of Musharaka, Murabaha, Istisna, Ijara, Qard Hassan, Bai Mu'ajjal, Salam up to 2021; from 2022 "Financing Assets" + "Inventory Financing"). Interbank Murabaha and Sukuk excluded.
+| Year | TA | TLV | OPEX | OI | Notes |
+|---|---|---|---|---|---|
+| 2016 | 66.054 (restated) | 32.776 (restated) | 4.535 (restated) | 4.783 (restated) | original TA 67.620 |
+| 2017 | 87.313 (verified twice) | 38.515 (verified twice) | 5.403 (restated) | 6.458 (restated) | |
+| 2018 | 108.462 (verified twice) | 42.692 (restated) | 6.161 (verified twice) | 6.828 (verified twice) | original TLV 40.238 (Ijara restated in FY2019) |
+| 2019 | 167.273 (verified twice) | 55.620 (verified twice) | 8.551 (verified twice) | 11.807 (verified twice) | |
+| 2020 | 233.596 (verified twice) | 71.620 (verified twice) | 9.731 (verified twice) | 15.825 (verified twice) | |
+| 2021 | 279.276 (verified twice) | 134.055 (restated) | 12.810 (verified twice) | 20.689 (restated) | original TLV 113.288 (no Inventory Financing line); original OI 20.903 |
+| 2022 | 379.819 (verified twice) | 173.579 (verified twice) | 15.859 (verified twice) | 26.381 (verified twice) | |
+| 2023 | 580.131 (verified twice) | 200.114 (verified twice) | 20.764 (verified twice) | 36.137 (verified twice) | |
+| 2024 | 1080.747 (verified twice) | 273.594 (verified twice) | 37.310 (verified twice) | 61.589 (verified twice) | |
+| 2025 | 1287.341 (verified twice) | 308.550 (verified twice) | 43.316 (verified twice) | 75.951 (verified twice) | cross-checked to Q3 2026 comparative |
+| 9M2026 | 1694.220 (interim) | 397.705 (interim) | 39.458 (interim) | 64.426 (interim) | statement of financial position read from page image |
+
+Market: SP/MC 2017-2025 and 9M2026; SOUT 2017-2021, 2023, 2024, 9M2026 (2022 and 2025 shares lists unavailable / Jaiz not listed in the 2025 list). 2016: not in NGX lists.
+Not yet extracted: NPLR, NPLV, TCAR, T1C, PENT.
