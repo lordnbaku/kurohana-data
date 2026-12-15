@@ -24,11 +24,11 @@ Build script: `/workspace/kurohana-data/step2/exp.py` (outside the repo), with o
 | unity | 18 (FY2009-FY2025 + 9M2026) | 15 with statements (FY2009-FY2023); FY2024, FY2025 market data only; 9M2026 missing | done |
 | jaiz | 11 (FY2016-FY2025 + 9M2026) | 11 | done |
 | oceanic | 2 (FY2009-FY2010) | 2 | done |
-| bankphb | 2 | | not started |
-| afribank | 2 | | not started |
-| intercontinental | 2 | | not started |
-| finbank | 2 | | not started |
-| spring | 2 | | not started |
+| bankphb | 2 | 1 with statements (FY2009 abridged); FY2010 missing | done |
+| afribank | 2 | 0 with statements; FY2009 missing, FY2010 interim only | done (rows recorded as missing) |
+| intercontinental | 2 | 0 with statements; FY2009 missing, FY2010 interim only | done (rows recorded as missing) |
+| finbank | 2 | 0 with statements; FY2009 missing, FY2010 interim only | done (rows recorded as missing) |
+| spring | 2 | 0 with statements; FY2009 missing, FY2010 interim only | done (rows recorded as missing) |
 | ecobankng | 3 (FY2009-FY2011) | 3 | done |
 
 ## Diamond (done, 10 bank-years)
@@ -148,3 +148,18 @@ NGN bn. The Ecobank Nigeria reports for 2009-2011 print only Bank statements (no
 | 2011 | 1085.058 (restated) | 410.150 (restated) | 43.481 (restated) | 46.244 (restated) | 94.0 | Originals: TA 1,102.027, TLV 401.807, OPEX 43.174, OI 52.288. IFRS comparatives from the FY2012 report are used. Original PBT was -4.249 and the restated PBT is +18.023, far beyond the 25% band, so this is flagged. 2011 includes Oceanic Bank after the merger. |
 
 Market: 2009-2011 blank (pre-2014). Not yet extracted: NPLR, NPLV, TCAR, T1C, PENT.
+
+## Bank PHB (done, 2 bank-years; 1 with statements)
+NGN bn. Group consolidated, from the abridged audited FY2009 statement.
+| Year | TA | TLV | OPEX | OI | CIR | Notes |
+|---|---|---|---|---|---|---|
+| 2009 | 558.044 (single source) | 186.844 (single source) | 130.045 (single source) | 82.874 (single source) | 156.9 | 18 months to 31 Dec 2009. OI subtracts the associate loss of 0.413. CIR is above the panel's 130 upper filter; kept and flagged. The abridged statement prints NPL 335.597 and NPLR 70%, but only from this single source, so they are not entered under the verified-twice rule for pre-2024 ratios; they are candidates for review. |
+| 2010 | missing | missing | missing | missing | | Only an NSE earnings forecast announcement (14 Sep 2010) was found. |
+
+## Afribank, Intercontinental, Finbank, Spring (done, 8 bank-years, all missing)
+- FY2009: no report found online, so every statement variable is missing.
+- FY2010: only NSE unaudited interim announcements (Q2/Q3 2010) were found. These are not full-year statements, so the FY rows are recorded as missing with that reason. The announcements do carry 31 Dec 2009 comparative balance-sheet lines (loans and advances, net assets, and so on), but they do not print total assets or the income-statement split, and they are unaudited. They were not used; they could be reviewed later as a partial source.
+- Rows were added for all 8 bank-years so the expansion sheets cover the whole universe.
+
+## Step 2 status
+All 78 universe bank-years across the 12 new banks now have rows in Expansion_Data / Expansion_Sources. The verified Data, Sources, Coverage and Notes sheets were checked against the pre-step-2 backup after each bank and are unchanged.
