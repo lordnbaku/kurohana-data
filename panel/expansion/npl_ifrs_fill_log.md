@@ -69,3 +69,74 @@ Definitions used:
 - 61e6a48: Wema, plus notes on FCMB, Wema and Zenith blanks
 - d6a8712: Jaiz and Skye
 - 83080c8: Union, plus notes on the remaining blanks
+
+## Stage 3 switch: Union, Zenith, Diamond 2018 (15 Dec 2026, approved by Seun: "Yes please")
+
+Backup before the change: panel at 53dbab5. Overwrites were limited to the Union and Zenith NPLV/NPLR cells, Diamond 2018 NPLV, and the matching Sources rows. Every old value is recorded in Notes. The diff against the backup shows changes only in those Data cells and their status cells, the matching Sources rows, Notes (rows appended only) and Coverage.
+
+Basis: IFRS impaired loans. For 2018 onward this is the Stage 3 gross carrying amount. For IAS 39 years it is individually impaired + collectively impaired gross loans, as for First HoldCo.
+
+### Diamond 2018
+
+| Year | NPLV old | NPLV new | NPLR old | NPLR new |
+|---|---|---|---|---|
+| 2018 | 154.818520 (single source; Stage 3 line of the collateral table, p69) | 269.393345 (single source; FY2018 p62 lifetime ECL credit-impaired gross and p70 impaired gross carrying amount) | blank | blank; 34.20% (269,393,345 / 787,802,570) is a candidate in Notes because it is pre-2024 and single source |
+
+The Sources citation now points to p62/p70.
+
+### Union
+
+Union's IAS 39 note labels "Collectively impaired" the grade 1-5 loans (low-fair risk and watch list) that are assessed collectively. These are not impaired loans, so they were not added. Union's impaired gross loans are the "Individually impaired" gross amount (grades 6-8). That amount equals the directors'-report NPL.
+
+| Year | NPLV old (status) | NPLV new (status) | NPLR old (status) | NPLR new (status) |
+|---|---|---|---|---|
+| 2009 | 355.197 (verified twice) | blank | 50.06 (verified twice) | blank |
+| 2010 | 118.14 (verified twice) | blank | 40.42 (verified twice) | blank |
+| 2011 | 27.699 (restated) | blank | 14.49 (restated) | blank |
+| 2012 | 33.29 (verified twice) | blank | 17.36 (verified twice) | blank |
+| 2013 | 14.607 (verified twice) | 14.607 (single source) | 5.86 (verified twice) | blank; 5.86 candidate in Notes (IFRS figure single source, pre-2024) |
+| 2014 | 16.934 (verified twice) | 16.934 (verified twice) | 5.03 (verified twice) | 5.03 (verified twice) |
+| 2015 | 25.937 (verified twice) | 25.937 (verified twice) | 6.67 (verified twice) | 6.67 (verified twice) |
+| 2016 | 37.026 (verified twice) | 37.026 (verified twice) | 6.91 (verified twice) | 6.91 (verified twice) |
+| 2017 | 110.911 (verified twice) | 110.912 (verified twice) | 19.78 (verified twice) | 19.78 (verified twice) |
+| 2018 | 45.434 (verified twice) | 130.266 (restated) | 8.74 (verified twice) | 23.99 (restated) |
+| 2019 | 34.76 (verified twice) | 58.769 (verified twice) | 5.84 (verified twice) | 9.87 (verified twice) |
+| 2020 | 29.445 (single source) | 61.895 (verified twice) | 4.00 (verified twice) | 8.40 (verified twice) |
+| 2021 | 38.66 (verified twice) | 62.064 (verified twice) | 4.30 (verified twice) | 6.90 (verified twice) |
+| 2022 | blank | 74.070 (single source) | blank | blank; 7.40 candidate in Notes (pre-2024, single source) |
+
+- 2009-2012: no IAS 39 impaired gross loans figure was found. The OCR reports give only prudential NPL analyses. These years are now blank, and the old values are kept as candidates in Notes.
+- 2018: FY2018 p103 gives gross loans of 519,668 (ratio 25.07%). The FY2019 p97 comparative restates gross loans to 543,092 while Stage 3 stays at 130,266. The later comparative is stored, so the ratio is 23.99%.
+
+### Zenith
+
+| Year | NPLR old (status) | NPLR new (status) | NPLV old | NPLV new (status) |
+|---|---|---|---|---|
+| 2013 | 3.00 (single source) | blank; 2.42 candidate in Notes (single source, pre-2024) | blank | 30.917 (single source) |
+| 2014 | 1.80 (verified twice) | 1.75 (verified twice) | blank | 30.770 (verified twice) |
+| 2015 | 2.20 (verified twice) | 2.21 (restated) | blank | 44.896 (restated) |
+| 2016 | 3.02 (verified twice) | 3.02 (verified twice) | blank | 71.374 (verified twice) |
+| 2017 | 4.70 (verified twice) | 4.70 (verified twice) | blank | 105.865 (verified twice) |
+| 2018 | 4.98 (verified twice) | 9.01 (verified twice) | blank | 181.770 (verified twice) |
+| 2019 | 4.30 (single source) | 6.82 (verified twice) | blank | 168.017 (verified twice) |
+| 2020 | 6.41 (verified twice, already Stage 3) | unchanged | 187.226 | unchanged |
+| 2021 | 4.19 (single source) | 4.19 (verified twice) | blank | 146.821 (verified twice) |
+| 2022 | 4.30 (verified twice) | 1.93 (verified twice) | blank | 79.465 (verified twice) |
+| 2023 | 4.82 (single source) | 4.40 (restated; FLAG) | blank | 310.347 (restated; FLAG) |
+| 2024 | 4.70 (single source) | 3.13 (verified twice) | blank | 344.635 (verified twice) |
+| 2025 | 3.82 (verified twice) | 3.82 (single source) | blank | 422.408 (single source) |
+| 2026 (9M) | 3.80 (interim) | 4.90 (interim) | blank | 600.557 (interim) |
+
+- 2015: collectively impaired was restated from 19,165 to 19,748 in the FY2016 comparative.
+- 2023 FLAG: FY2023 reported Stage 3 211,269 / gross 5,381,021 (3.93%). The FY2024 comparative restates this to 310,347 / 7,055,448 (4.40%). That is a 47% / 31% change, beyond the 25% restated band. The restated figures were stored because restated gross less ECL equals the verified TLV 2023 (6,556.470).
+- Zenith 2017 relies on two copies of the FY2017 report, because FY2018 gives no IAS 39 comparative.
+
+### Coverage after the switch
+
+NPLR filled: 196 of 258 (was 202). The switch removed 6 ratios: Union 2009-2013 and Zenith 2013.
+
+### Commits for the switch (pushed to origin/main)
+
+- 0d5fdfd: Diamond 2018
+- c477212: Union
+- 832fac1: Zenith
