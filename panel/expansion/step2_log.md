@@ -196,3 +196,10 @@ Rule applied for ratios: pre-2024 NPLR, TCAR and T1C are entered only when verif
 - TCAR: 2018 21.13, 2019 16.44, 2020 20.02 (verified twice); 2021 23.66 restated (original 22.91); 2022 18.81 restated (original 19.50); 2023 17.96, 2024 23.87 (verified twice); 2025 26.89 (single source, 2025). 2017 27.00 single source, candidate only. 2016 not printed. FY2025 p6 highlights prints 2024 CAR 29.78%, conflicting with the 23.87 in the FY2024 and FY2025 regulatory notes; flagged in Sources.
 - T1C: not printed.
 - PENT (NGN m): 2016 22.175, 2017 8.05, 2018 0, 2019 34, 2020 0, 2022 11.25 (verified twice); 2021 0, 2024 45, 2025 495 (single source); 2023 3.85 restated (original 3.725; SEC amount 1.125m vs 1.25m).
+
+## Skye (done for what the available documents print; FY2009 annual report OCR unreadable, FY2016-2018 no statements)
+- NPLV (NGN bn, Group): 2009 69.345, 2010 49.729 (NGAAP classification sum in FY2010 p13, matched by the 2010 abridged key financial information), 2011 32.813 (2011 and 2012 abridged), all verified twice; 2012 17.262 restated (original 28.066 in the 2012 abridged, 38.5% lower, flagged); 2013 18.002 single source. 2014-2018 not found.
+- NPLR (Group, total non-performing loans to total loans): 2010 12, 2011 6.39, 2013 3.14 (verified twice; 2013 cross-checked to the FY2014 chairman statement 3.1%); 2012 3.05 restated (original 4.95). Candidates: 2009 20%, 2014 4.9% (chairman statement).
+- TCAR (Group): 2010 16.99 restated (original 20.81); 2011 16.55 restated (original 16.05). Candidates: 2009 16.83%, 2012 16.89%, 2014 17% and 2015 12% (FY2015 p72, rounded).
+- T1C candidates: 2014 14%, 2015 9% (FY2015 p72, rounded).
+- PENT (NGN m): 2010 0, 2011 0 (no contravention, verified twice); 2012 139 (CBN penalties line, single source); 2013 6, 2014 330 (verified twice); 2015 4,065 (single source). 2009 not extracted.
