@@ -18,7 +18,7 @@ Backup of the panel before Phase 2: kept outside the repo.
 | uba | 14 (2009-2019, 2021-2023) | 13 | 1 (2017) | done except 2017 |
 | sterling | 14 (2009-2011, 2013-2023) | 14 | 0 | done |
 | wema | 16 (2009-2017, 2019-2024, 2026) | 12 | 4 (2009, 2010, 2013, 2026) | done except those |
-| first | 12 | | | not started |
+| first | 15 (2009-2019, 2021-2023, 2026) | 6 | 9 (2009-2011, 2014-2018, 2026) | done except those |
 | fidelity | 9 | | | not started |
 | fcmb | 9 | | | not started |
 | stanbic | 7 | | | not started |
@@ -146,3 +146,23 @@ Conflicts flagged:
 | 2026 | blank | missing | 9M interim, not printed |
 
 Conflict flagged: Wema 2016. The FY2016 directors' report p40 says NPL "at 4.01%", while the operating results print 5.07 and the FY2017 comparative prints 5.10. 5.07 stored.
+
+## First (done except 2009-2011, 2014-2018, 2026)
+
+6 of 15 NPLR gaps filled. First NPLV not filled.
+
+| Year | NPLR | Status | Source |
+|---|---|---|---|
+| 2009 | blank | missing | no report for 2009-2012; FY2013 comparative only goes back to 2012 |
+| 2010 | blank | missing | as 2009 |
+| 2011 | blank | missing | as 2009 |
+| 2012 | 2.8 | single source | first_2013_d0 p62 (First Bank of Nigeria Ltd FY2013 annual report, comparative 2012) |
+| 2013 | 3.1 | single source | first_2013_d0 p62; also p146 (bank basis) |
+| 2014-2018 | blank | missing | only FBN Holdings financial statements retrieved (no narrative); no ratio printed, including OCR of scanned FY2015/FY2016 |
+| 2019 | 9.9 | single source | first_2020_c1 p34 (December 2019 comparative); p24 |
+| 2021 | 6.10 | single source | first_2021_c1 p162 (Dec 2020 comparative 7.72 matches existing 7.7) |
+| 2022 | 4.3 | single source | first_2023_c1 p41 chart label FY 22 |
+| 2023 | 4.7 | single source | first_2023_c1 p26, p31, p41 |
+| 2026 | blank | missing | 9M interim, not printed (a news figure of 10.4 was not used) |
+
+Notes: 2012 and 2013 are on a FirstBank (bank) basis, because the FY2013 document is the bank's annual report. p146 of that report gives total NPLs of N53.7bn for 2013 while p62 gives N46.9bn, so NPLV was not filled. The FY2023 p30 phrase "increased to 6.1% from 5.8% in 2022" refers to net interest margin, not NPL, so it is not a conflict with 2022 = 4.3. The covenant-breach figures (12.17% in 2024, 18% in 2025) are lender-covenant figures and were not used.
