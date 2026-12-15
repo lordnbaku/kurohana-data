@@ -203,3 +203,19 @@ Rule applied for ratios: pre-2024 NPLR, TCAR and T1C are entered only when verif
 - TCAR (Group): 2010 16.99 restated (original 20.81); 2011 16.55 restated (original 16.05). Candidates: 2009 16.83%, 2012 16.89%, 2014 17% and 2015 12% (FY2015 p72, rounded).
 - T1C candidates: 2014 14%, 2015 9% (FY2015 p72, rounded).
 - PENT (NGN m): 2010 0, 2011 0 (no contravention, verified twice); 2012 139 (CBN penalties line, single source); 2013 6, 2014 330 (verified twice); 2015 4,065 (single source). 2009 not extracted.
+
+## Oceanic (done)
+- NPLV (NGN bn, Group, classification sum): 2009 634.047 (verified twice), 2010 161.777 (single source; after AMCON purchase of N553bn NPLs).
+- NPLR (Group): 2009 71.56 (verified twice; FY2009 prints 71.6). 2010 40.74 single source, candidate only.
+- TCAR: not entered. Candidates: 2009 15% (FY2009 p59; sign doubtful because regulatory capital is negative) vs 33% (FY2010 comparative); 2010 46% single source.
+- PENT (NGN m): 2009 15.29 (sum of listed penalties), 2010 2.4; single source.
+
+## Ecobank Nigeria (done)
+- NPLV (NGN bn, Bank): 2009 89.620, 2010 64.539 (classification sum, verified twice); 2011 24.889 restated (IFRS individually impaired comparative in FY2012; original NGAAP sum 24.818).
+- NPLR: not printed.
+- TCAR: 2009 24, 2010 23 (verified twice); 2011 12 restated (original 11).
+- PENT (NGN m): 2009 0, 2010 0 (no contravention, single source); 2011 4 (verified twice).
+
+## Bank PHB (done)
+- NPLV 2009 335.597 (Group, single source). NPLR 2009 70% single source, candidate only. CAR, T1C, PENT not printed.
+- Afribank, Intercontinental, Finbank, Spring: no statements, nothing to extract.
