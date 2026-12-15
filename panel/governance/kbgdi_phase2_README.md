@@ -12,7 +12,26 @@ Status values: scored, partial, blank_no_report, blank_2026_interim_only, not_ye
 
 ## Progress
 - Zenith: done. FY2014-FY2025 scored (FY2025 carried over from the pilot). FY2013 marked partial. FY2009-2012 and FY2026 left blank.
-- Next: GTCO, then Access, UBA, First, Fidelity, Stanbic, FCMB, Union, Sterling, then the expansion banks.
+- GTCO: done. FY2009-FY2025 scored (FY2025 carried over from the pilot). FY2026 left blank (interim only). No GTCO year is partial or missing.
+  - Documents: 2025 pilot AR; 2021-2024 integrated reports; 2011-2020 annual reports / FS packs that include corporate governance; 2009-2010 FS packs with corporate governance (the only full-year documents available).
+- Next: Access, then UBA, First, Fidelity, Stanbic, FCMB, Union, Sterling, then the expansion banks.
+
+## GTCO consistency issues (for review)
+- ETH-03: FY2009-FY2015 describe a Code of Professional Conduct for employees only, with no statement that a code applies to directors. Marked unclear (counts as 0).
+- BSI-09: FY2017 and FY2018 consultant reports comment only on compliance with the appraisal requirement (s.2.8.3), "largely complied" / "except as noted below". Marked unclear. FY2009 consultant says the Board structure conforms with the CBN Code but gives no overall compliance statement. Marked unclear. FY2010, FY2011, FY2014-FY2016 have only "ensures compliance" or a performance rating. Scored 0.
+- BSI-03: GTCO often profiles only new or retiring directors. Scored 0 when not every director is profiled (e.g. 2018-2020, 2023-2024, 2009-2015).
+- BSI-04: appointment dates are rarely given for every director. Mostly 0 in earlier years.
+- RPT-01: FY2021 and FY2023 have only a general AGM mandate for related party transactions, with no approval procedure. Marked unclear. FY2022 scored 1 on an abstention provision ("Voting by Interested Persons").
+- BCM-06: HoldCo years (FY2021 onward) have no HoldCo board credit committee, scored 0. Bank years FY2009-FY2020 have a Board Credit Committee, scored 1.
+- BCM-04: FY2009-FY2010 have a Board Human Resources and Remuneration Committee with no stated nomination mandate. Scored 0. From FY2011 the committee is "Human Resources and Nominations", scored 1.
+- BCM-02/BCM-03: FY2022 has a combined Board Risk Management and Audit Committee. Scored 1 for both.
+- ETH-05: FY2024 integrated report has no complaints statistics (pilot scored 0). The FY2024 FS pack gtco_2024_c0 does have them. The pilot document (integrated report) was kept, so 0. Other years include complaints tables.
+- REM-02: GTCO's combined "Fees as directors" is not split into NED fees. Scored 0, following the pilot.
+- ESG-02: FY2013 says it abides by the NSBP but does not describe how E&S risk is assessed in lending. Scored 0. FY2011-FY2012 describe E&S due diligence on credit requests, scored 1.
+- FIN-04: FY2009-FY2011 say sensitivity analysis is used but give no results. Scored 0.
+- ETH-04: FY2009 has no securities trading policy. Scored 0.
+- Image-only pages (auditor reports, 2012 complaints page) were read by OCR or visually before scoring.
+
 
 ## Consistency issues so far (for review)
 - OWN-03: Zenith gives a shareholding analysis by range but never states the free float. Scored 1, following the FY2025 pilot, which scored the same analysis 1.
