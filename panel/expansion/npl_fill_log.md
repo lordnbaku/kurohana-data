@@ -16,7 +16,7 @@ Backup of the panel before Phase 2: kept outside the repo.
 | access | 6 (2009, 2010, 2011, 2017, 2019, 2023) | 6 | 0 | done |
 | gtco | 15 (2009-2023) | 15 | 0 | done |
 | uba | 14 (2009-2019, 2021-2023) | 13 | 1 (2017) | done except 2017 |
-| sterling | 14 | | | not started |
+| sterling | 14 (2009-2011, 2013-2023) | 14 | 0 | done |
 | wema | 15 | | | not started |
 | first | 12 | | | not started |
 | fidelity | 9 | | | not started |
@@ -94,3 +94,30 @@ Conflicts flagged:
 - UBA 2010: FY2012 annual report p27 says the ratio dropped 'from 5.7% in 2010', against 8.8 in the FY2010 and FY2011 reports. 8.8 kept (two agreeing reports).
 - UBA 2011: FY2013 annual report p27 chart labels FY11 = 3.0%, against 3.7 in the FY2011 report. 3.7 stored as single source.
 - UBA 2022: 3.1 as reported vs 2.95 in the FY2023 comparative. Restated rule applied, 2.95 stored.
+
+## Sterling (done)
+
+All 14 NPLR gaps filled. Sterling prints "Total non-performing loan(s) as % of gross loan(s)" in the directors' report highlights. For 2011-2015 those highlights are headed "Bank's operating results"; from 2016 they show Group and Bank columns, which are equal. The existing verified 2012 value (3.8) comes from the same highlights series.
+
+| Year | NPLR | Status | Source |
+|---|---|---|---|
+| 2009 | 23.61 | verified twice | sterling_2009_c0 p9; sterling_2010_c0 p20 comparative 24% (rounded). FY2009 was a 15-month period |
+| 2010 | 10.7 | restated | sterling_2011_c0 p44 comparative (FY2010 prints 12%) |
+| 2011 | 4.8 | verified twice | sterling_2011_c0 p44; sterling_2012_c0 p32 comparative |
+| 2013 | 2.1 | verified twice | sterling_2013_c0 p32; sterling_2014_c0 p39 comparative |
+| 2014 | 3.1 | verified twice | sterling_2014_c0 p39; sterling_2015_c0 p67 comparative |
+| 2015 | 4.8 | verified twice | sterling_2015_c0 p67; sterling_2016_c0 p4 comparative |
+| 2016 | 9.9 | verified twice | sterling_2016_c0 p4; sterling_2017_c0 p85 comparative |
+| 2017 | 6.2 | verified twice | sterling_2017_c0 p85; sterling_2018_c0 p4 comparative |
+| 2018 | 8.69 | verified twice | sterling_2018_c0 p4; sterling_2019_c0 p5 comparative 8.7 |
+| 2019 | 2.2 | verified twice | sterling_2019_c0 p5; sterling_2020_c0 p4 comparative |
+| 2020 | 1.9 | verified twice | sterling_2020_c0 p4; sterling_2021_c1 p1 |
+| 2021 | 0.7 | single source | sterling_2021_c1 p1 (highlights round to 1%) |
+| 2022 | 3.9 | single source | sterling_2022_c0 p46 (highlights round to 4%) |
+| 2023 | 5 | verified twice | sterling_2023_c0 p4; sterling_2024_c2 p4 comparative (whole number as printed) |
+
+NPLV filled: 2009 22.842806, 2010 12.888439, 2017 38.5.
+
+Conflicts flagged:
+- Sterling 2010: FY2010 prints 12% (Group; Bank 11%), FY2011 comparative prints 10.7%. Restated rule applied, 10.7 stored.
+- Existing Sterling 2024 value (5.4, from the FY2025 report) vs FY2024 annual report sterling_2024_c0 p34, which says "the Group's non-performing loan (NPL) ratio stood at 5.00%". Not changed; flagged for review.
