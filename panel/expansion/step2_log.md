@@ -189,3 +189,10 @@ Rule applied for ratios: pre-2024 NPLR, TCAR and T1C are entered only when verif
 - TCAR: not entered. Printed Unity CAR figures conflict between highlights, regulatory capital notes and going-concern notes. Candidates recorded: 2017 -198.07/-198.37, 2018 -198.18/-198.40, 2019 -200.88, 2020 -101.47, 2021 -86.18, 2022 -86.55/-89.69, 2023 -76.14/-63.93.
 - T1C: not entered. The FY2017/FY2018 ICAAP pages print "Tier 1 Risk Based Capital" equal to the CAR; not reviewed.
 - PENT (NGN m): 2009 0, 2010 0, 2012 8.513, 2013 24.799, 2014 7.25, 2015 6.995, 2016 20.075, 2017 18.588, 2018 7, 2019 18, 2020 35, 2021 17, 2022 0, 2023 9. 2011 not extracted.
+
+## Jaiz (done for TCAR and PENT; NPLV 2016-2017 only)
+- NPLV (NGN bn, Investment Classification (IFRS) non-performing total): 2016 0.263 (single source), 2017 3.349 (verified twice; FY2018 note headed 2017). 2018-2025 not found (classification note no longer printed; IFRS 9 stage analyses not yet reviewed).
+- NPLR: not printed.
+- TCAR: 2018 21.13, 2019 16.44, 2020 20.02 (verified twice); 2021 23.66 restated (original 22.91); 2022 18.81 restated (original 19.50); 2023 17.96, 2024 23.87 (verified twice); 2025 26.89 (single source, 2025). 2017 27.00 single source, candidate only. 2016 not printed. FY2025 p6 highlights prints 2024 CAR 29.78%, conflicting with the 23.87 in the FY2024 and FY2025 regulatory notes; flagged in Sources.
+- T1C: not printed.
+- PENT (NGN m): 2016 22.175, 2017 8.05, 2018 0, 2019 34, 2020 0, 2022 11.25 (verified twice); 2021 0, 2024 45, 2025 495 (single source); 2023 3.85 restated (original 3.725; SEC amount 1.125m vs 1.25m).
