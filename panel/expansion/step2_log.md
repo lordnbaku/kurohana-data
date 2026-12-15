@@ -182,3 +182,10 @@ Rule applied for ratios: pre-2024 NPLR, TCAR and T1C are entered only when verif
 - TCAR: 2010 -9.51, 2012 22, 2014 16.39, 2015 15.3, 2016 13.3, 2017 17.8, 2018 16.4, 2019 19.73, 2020 17.46, 2021 14.61 (verified twice); 2009 -13.30 restated (original -13.04); 2011 21 restated (original 20.79); 2013 24.80 restated (original 25). Group 2009-2013, Bank basis from 2014 as printed. 2022 14.42 single source, candidate only.
 - T1C: not printed.
 - PENT (NGN m): 2009 0, 2010 0, 2011 351.25, 2012 4, 2013 135, 2014 9, 2015 46, 2016 27.72, 2017 12.04, 2018 12, 2019 124.25, 2020 10, 2021 207, 2022 20 (single source).
+
+## Unity (done for NPLV, NPLR, PENT; CAR candidates only)
+- NPLV (NGN bn, IFRS impaired loans from the IFRS vs PG comparison note): 2009 59.396 (NGAAP classification, single source), 2015 109.910 (single source), 2016 211.847, 2017 0, 2018 0, 2019 0.967, 2020 0.069, 2022 0.473 (verified twice); 2021 0.014 restated (original 0.106, 86% lower, flagged); 2023 7.110 (single source). 2010-2014 not extracted (OCR / note not found).
+- NPLR (IFRS NPL ratio): 2017 0.00, 2018 0.00, 2019 0.90, 2020 0.03, 2022 0.16 (verified twice); 2021 0.01 restated (original 0.04). Candidates: 2016 56% (IFRS; the FY2016 report prints only the PG ratio 97%), 2023 1.97%.
+- TCAR: not entered. Printed Unity CAR figures conflict between highlights, regulatory capital notes and going-concern notes. Candidates recorded: 2017 -198.07/-198.37, 2018 -198.18/-198.40, 2019 -200.88, 2020 -101.47, 2021 -86.18, 2022 -86.55/-89.69, 2023 -76.14/-63.93.
+- T1C: not entered. The FY2017/FY2018 ICAAP pages print "Tier 1 Risk Based Capital" equal to the CAR; not reviewed.
+- PENT (NGN m): 2009 0, 2010 0, 2012 8.513, 2013 24.799, 2014 7.25, 2015 6.995, 2016 20.075, 2017 18.588, 2018 7, 2019 18, 2020 35, 2021 17, 2022 0, 2023 9. 2011 not extracted.
