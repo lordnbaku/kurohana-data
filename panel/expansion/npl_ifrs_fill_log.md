@@ -140,3 +140,6 @@ NPLR filled: 196 of 258 (was 202). The switch removed 6 ratios: Union 2009-2013 
 - 0d5fdfd: Diamond 2018
 - c477212: Union
 - 832fac1: Zenith
+
+## 15 Dec 2026: Zenith 2023 left blank
+Seun chose blank: FY2024 restatement beyond the 25% band. Candidates (restated 4.40%, as-reported 3.93%) in Notes.
