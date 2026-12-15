@@ -15,7 +15,7 @@ Backup of the panel before Phase 2: kept outside the repo.
 |---|---|---|---|---|
 | access | 6 (2009, 2010, 2011, 2017, 2019, 2023) | 6 | 0 | done |
 | gtco | 15 (2009-2023) | 15 | 0 | done |
-| uba | 16 | | | not started |
+| uba | 14 (2009-2019, 2021-2023) | 13 | 1 (2017) | done except 2017 |
 | sterling | 14 | | | not started |
 | wema | 15 | | | not started |
 | first | 12 | | | not started |
@@ -67,3 +67,30 @@ Conflicts flagged:
 - GTCO 2014: the FY2014 press release bullet says 3.18%, but its own ratio table and the summary statements say 3.15. 3.15 stored.
 - GTCO 2021: prudential-guideline NPL ratio 6.92% vs IFRS 6.0%. IFRS basis used, matching the existing 2024-2026 GTCO values.
 - Not GTCO's own figures: the 4.85%/6.01% NPL figures in the FY2021 and FY2020 annual reports (chairman's statement) are banking-industry ratios and were not used.
+
+## UBA (done except 2017)
+
+13 of 14 NPLR gaps filled; 2017 left blank. UBA NPLV not filled for these years (the highlights pages print an 'NPL' amount whose definition is unclear; not used).
+
+| Year | NPLR | Status | Source |
+|---|---|---|---|
+| 2009 | 7.9 | restated | uba_2010_c0 p29 comparative (as reported 8.3 in uba_2009_c0 p28) |
+| 2010 | 8.8 | verified twice | uba_2010_c0 p29; uba_2011_c0 p39 |
+| 2011 | 3.7 | single source | uba_2011_c0 p39 and p21 (Group) |
+| 2012 | 1.9 | verified twice | uba_2012_c0 p27; uba_2013_c0 p27 |
+| 2013 | 1.2 | verified twice | uba_2013_c0 p27 (page image); uba_2014_d0 p1 comparative 1.20 |
+| 2014 | 1.55 | verified twice | uba_2014_d0 p1; uba_2014_c0 p25 |
+| 2015 | 1.7 | verified twice | uba_2015_c0 p3, p31 |
+| 2016 | 3.9 | verified twice | uba_2016_c1 p23; uba_2016_c2 p1 |
+| 2017 | blank | missing | no Group NPL ratio found |
+| 2018 | 6.4 | single source | uba_2018_c2 p2 |
+| 2019 | 5.3 | verified twice | uba_2019_c1 p2 (Group); uba_2020_c1 p28 comparative |
+| 2021 | 3.6 | verified twice | uba_2021_c1 p42; uba_2022_c2 p1 comparative |
+| 2022 | 2.95 | restated | uba_2023_c2 p1 comparative (as reported 3.1) |
+| 2023 | 5.85 | single source | uba_2023_c2 p1; uba_2023_c1 p36 |
+
+Conflicts flagged:
+- UBA 2009: 8.3 as reported vs 7.9 in the FY2010 comparative. Restated rule applied, 7.9 stored.
+- UBA 2010: FY2012 annual report p27 says the ratio dropped 'from 5.7% in 2010', against 8.8 in the FY2010 and FY2011 reports. 8.8 kept (two agreeing reports).
+- UBA 2011: FY2013 annual report p27 chart labels FY11 = 3.0%, against 3.7 in the FY2011 report. 3.7 stored as single source.
+- UBA 2022: 3.1 as reported vs 2.95 in the FY2023 comparative. Restated rule applied, 2.95 stored.
