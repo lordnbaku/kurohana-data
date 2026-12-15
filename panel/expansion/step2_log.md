@@ -10,7 +10,7 @@ Same as the verified panel: group consolidated figures; TLV = net loans and adva
 Build script: `/workspace/kurohana-data/step2/exp.py` (outside the repo), with one JSON spec per bank.
 
 ## OCR
-- Union FY2012 (`af_ng-ubn-2012-ar-00.pdf`): OCR done with `ocrmypdf --skip-text --output-type pdf`. Output: `/workspace/kurohana-data/expansion/ocr_expansion/union/af_ng-ubn-2012-ar-00.pdf/.txt`.
+- Union FY2012 (af_ng-ubn-2012-ar-00.pdf): the first OCR (--skip-text) left the statement pages blank because those pages are rotated 90 degrees. Union FY2012 figures were taken instead from the NSE FY2012 audited statements (ngx_2597, text) and the FY2012 'results at a glance' page, then restated to the FY2013 comparatives. A re-OCR with --rotate-pages --deskew --force-ocr was started.
 - Unity FY2014 (`af_ng-unityb-2014-ar-00.pdf`): OCR done the same way. Output in `ocr_expansion/unity/`.
 - Unity FY2013 (`af_ng-unityb-2013-ar-00.pdf`): OCR output already existed from 14 Dec (`ocr_expansion/unity/af_ng-unityb-2013-ar-00.txt`, 807 KB), so it was not re-run.
 - Diamond statement pages that are images (FY2014 p28, FY2015 p26, FY2017 p30, FY2018 p29) were rendered and OCR'd or read as images.
@@ -20,7 +20,7 @@ Build script: `/workspace/kurohana-data/step2/exp.py` (outside the repo), with o
 |---|---|---|---|
 | diamond | 10 (FY2009-FY2018) | 10 | done |
 | skye | 10 | | not started |
-| union | 14 | | not started |
+| union | 14 (FY2009-FY2022) | 14 | done; TA, TLV, OPEX, OI for all 14 |
 | unity | 18 | | not started |
 | jaiz | 11 | | not started |
 | oceanic | 2 | | not started |
@@ -47,3 +47,26 @@ Build script: `/workspace/kurohana-data/step2/exp.py` (outside the repo), with o
 
 Market data: SP 2014-2018; SOUT/MC 2014, 2016-2018 (2015 shares list unavailable, as in the verified panel).
 Not yet extracted for Diamond: NPLR for most years (no ratio printed in text; NPL amounts by classification exist), NPLV, TCAR (printed CAR exists, e.g. 16.6% for 2010, 13.9% for 2011), T1C, PENT.
+
+## Union (done, 14 bank-years)
+NGN bn. OPEX/OI on continuing-operations basis for 2012-2022 (discontinued operations shown separately from FY2013).
+| Year | TA | TLV | OPEX | OI | Notes |
+|---|---|---|---|---|---|
+| 2009 (9 months) | 1160.706 (verified twice) | 469.618 (verified twice) | 145.273 (restated) | 62.984 (restated) | Original OPEX 68.205; FY2010 comparative 145.273, difference 113%, above the 25% band; later figure used and flagged. CIR 230.7 |
+| 2010 | 1000.691 (verified twice) | 202.381 (verified twice) | 81.227 (verified twice) | 93.892 (verified twice) | OI before the exceptional AMCON gain of 59.836 |
+| 2011 | 1047.269 (restated) | 166.172 (restated) | 89.897 (restated) | 50.789 (restated) | Original NGAAP TA 1068.118, loans 158.565, OPEX 89.004. CIR 177.0 |
+| 2012 | 1015.278 (restated) | 160.669 (restated) | 73.004 (restated) | 79.079 (restated) | Original TA 1033.047, loans 164.931, OPEX 77.037 |
+| 2013 | 1002.756 (verified twice) | 229.542 (verified twice) | 58.593 (restated) | 79.662 (restated) | |
+| 2014 | 1008.451 (verified twice) | 312.797 (verified twice) | 59.419 (restated) | 96.195 (restated) | Statement of financial position is an image page (OCR) |
+| 2015 | 1049.731 (verified twice) | 366.721 (verified twice) | 57.850 (restated) | 81.850 (verified twice) | Image page (OCR) |
+| 2016 | 1252.682 (verified twice) | 507.190 (verified twice) | 62.000 (verified twice) | 93.627 (verified twice) | Image page (OCR) |
+| 2017 | 1455.540 (verified twice) | 517.103 (verified twice) | 66.728 (restated) | 105.964 (verified twice) | |
+| 2018 | 1463.858 (verified twice) | 473.462 (verified twice) | 71.362 (restated) | 85.919 (restated) | |
+| 2019 | 1872.231 (verified twice) | 550.613 (verified twice) | 71.017 (verified twice) | 95.357 (verified twice) | Image page (OCR) |
+| 2020 | 2190.746 (verified twice) | 692.803 (verified twice) | 78.467 (verified twice) | 101.881 (verified twice) | |
+| 2021 | 2595.769 (verified twice) | 868.840 (verified twice) | 79.451 (verified twice) | 100.432 (verified twice) | |
+| 2022 | 2795.755 (single source) | 968.888 (single source) | 79.738 (single source) | 115.666 (single source) | |
+
+Market data: SP 2014-2022; SOUT 2014, 2016-2021; MC 2014, 2016-2022 (2015 and 2022 shares lists unavailable, as in the verified panel).
+Not yet extracted for Union: NPLR, NPLV, TCAR, T1C, PENT.
+Plausibility note: Union CIR for 2009 (230.7) and 2011 (177.0) is above the 130 upper filter in the panel Notes. The figures come from the printed statements (large losses and restated expenses), so they are kept and flagged.
