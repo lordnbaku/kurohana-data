@@ -19,7 +19,7 @@ Backup of the panel before Phase 2: kept outside the repo.
 | sterling | 14 (2009-2011, 2013-2023) | 14 | 0 | done |
 | wema | 16 (2009-2017, 2019-2024, 2026) | 12 | 4 (2009, 2010, 2013, 2026) | done except those |
 | first | 15 (2009-2019, 2021-2023, 2026) | 6 | 9 (2009-2011, 2014-2018, 2026) | done except those |
-| fidelity | 9 | | | not started |
+| fidelity | 10 (2009-2016, 2021, 2026) | 8 | 2 (2010, 2026) | done except those |
 | fcmb | 9 | | | not started |
 | stanbic | 7 | | | not started |
 | zenith | 15 | | | not started |
@@ -166,3 +166,22 @@ Conflict flagged: Wema 2016. The FY2016 directors' report p40 says NPL "at 4.01%
 | 2026 | blank | missing | 9M interim, not printed (a news figure of 10.4 was not used) |
 
 Notes: 2012 and 2013 are on a FirstBank (bank) basis, because the FY2013 document is the bank's annual report. p146 of that report gives total NPLs of N53.7bn for 2013 while p62 gives N46.9bn, so NPLV was not filled. The FY2023 p30 phrase "increased to 6.1% from 5.8% in 2022" refers to net interest margin, not NPL, so it is not a conflict with 2022 = 4.3. The covenant-breach figures (12.17% in 2024, 18% in 2025) are lender-covenant figures and were not used.
+
+## Fidelity (done except 2010, 2026)
+
+8 of 10 NPLR gaps filled. Fidelity NPLV not filled.
+
+| Year | NPLR | Status | Source |
+|---|---|---|---|
+| 2009 | 28 | single source | fidelity_2009_c1 p24 (Strategic Profile, May 2010: "jump to 28% from 18% as at June 30 2009"; surrounding pages are Dec 2009) |
+| 2010 | blank | missing | only a 1-page FY2010 balance sheet; FY2011 report prints no ratio |
+| 2011 | 7.8 | single source | fidelity_2012_c1 p2 (FY2012 press release, comparative 31 Dec 2011) |
+| 2012 | 3.9 | verified twice | fidelity_2012_c1 p2; fidelity_2013_c1 p2 comparative |
+| 2013 | 3.7 | single source | fidelity_2013_c1 p2; fidelity_2013_c2 p9 |
+| 2014 | 4.4 | single source | fidelity_2015_c1 p1 key ratios table, 2014 FY column (scanned, read from image) |
+| 2015 | 4.4 | verified twice | fidelity_2015_c1 p1; fidelity_2016_c1 p5 comparative |
+| 2016 | 6.6 | verified twice | fidelity_2016_c1 p5; fidelity_2017_c0 p6 comparative |
+| 2021 | 2.9 | verified twice | fidelity_2021_c0 p6; fidelity_2022_c0 p10 comparative |
+| 2026 | blank | missing | 9M interim, not printed |
+
+No conflicts found. The FY2024 report has 3.0% on p25 against 3.1% on p10; the existing 2024 value 3.1 was not changed.
