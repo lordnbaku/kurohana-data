@@ -20,7 +20,7 @@ Backup of the panel before Phase 2: kept outside the repo.
 | wema | 16 (2009-2017, 2019-2024, 2026) | 12 | 4 (2009, 2010, 2013, 2026) | done except those |
 | first | 15 (2009-2019, 2021-2023, 2026) | 6 | 9 (2009-2011, 2014-2018, 2026) | done except those |
 | fidelity | 10 (2009-2016, 2021, 2026) | 8 | 2 (2010, 2026) | done except those |
-| fcmb | 9 | | | not started |
+| fcmb | 11 (2009-2016, 2019, 2021, 2022) | 7 | 4 (2009-2012) | done except those |
 | stanbic | 8 (2009-2016) | 2 | 6 (2010-2015) | done except those |
 | zenith | 15 | | | not started |
 
@@ -200,3 +200,21 @@ No conflicts found. The FY2024 report has 3.0% on p25 against 3.1% on p10; the e
 | 2016 | 6.33 | single source | stanbic_2017_c0 p42 "Non-performing loan ratio (regulatory) 8.64% 6.33%" (31 Dec 2016 comparative); stanbic_2017_n0 p147 |
 
 No conflicts found.
+
+## FCMB (done except 2009-2012)
+
+7 of 11 NPLR gaps filled. FCMB prints "Total non-performing loans to total gross loans and advances (%)" in the directors' report, which is the line behind the existing verified FCMB values.
+
+| Year | NPLR | Status | Source | NPLV (NGN bn) |
+|---|---|---|---|---|
+| 2009-2011 | blank | missing | no FCMB document |
+| 2012 | blank | missing | NGX result filing only |
+| 2013 | 3.9 | single source | fcmb_2014_c1 p21 (GMD review, "3.6% (2013: 3.9%)") | |
+| 2014 | 3.63 | verified twice | fcmb_2015_c1 p40 comparative; fcmb_2014_c1 p21 prints 3.6 (rounded) | 22.962196 |
+| 2015 | 4.15 | verified twice | fcmb_2015_c1 p40; fcmb_2016_c0 p12 comparative | 25.370162 |
+| 2016 | 3.74 | verified twice | fcmb_2016_c0 p12; fcmb_2017_c0 p43 comparative | 25.474529 |
+| 2019 | 3.67 | verified twice | fcmb_2019_c0 p52; fcmb_2020_c0 p12 comparative | 27.685683 |
+| 2021 | 4.13 | single source | fcmb_2021_c1 p59 | 45.932766 |
+| 2022 | 3.97 | single source | fcmb_2023_c0 p47 comparative | 49.50246 |
+
+Conflict flagged: FCMB 2022. The FY2022 Group Chief Executive's Report p16 says "NPL ratio increased to 6.6%", while the FY2023 directors' report gives the 2022 comparative as 3.97. 3.97 stored, on the directors'-report basis used for the other FCMB years.
