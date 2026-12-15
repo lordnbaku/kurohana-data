@@ -219,3 +219,15 @@ Rule applied for ratios: pre-2024 NPLR, TCAR and T1C are entered only when verif
 ## Bank PHB (done)
 - NPLV 2009 335.597 (Group, single source). NPLR 2009 70% single source, candidate only. CAR, T1C, PENT not printed.
 - Afribank, Intercontinental, Finbank, Spring: no statements, nothing to extract.
+
+## Step 3 (started): NDIC annual reports and CBN publications
+- NDIC annual reports downloaded (copies from the Internet Archive, because ndic.gov.ng returned an HTML page instead of the PDF for the older uploads): 2010, 2013, 2014, 2015, 2020 (two versions), 2021, 2022, 2023 (financial statements only), 2024, 2025, plus the 2012 highlights and 2018 executive summary. Saved in /workspace/kurohana-data/step3/.
+- Checked for pages that list several banks together with NPL or CAR figures. The bank-level tables found are shareholders' funds and ownership structure (for example NDIC 2020 Table 12.3, Bank Shareholders' Funds). Asset quality and capital adequacy tables are industry totals. No bank-level NPL or CAR figures were found in these NDIC reports, so nothing was added.
+- NDIC 2016, 2017, 2018 and 2019 downloads were truncated at 1 MB and not checked. NDIC 2009, 2011 and 2012 full reports were not found.
+- CBN: the December 2025 Financial Stability Report (122 pages) names no individual banks. Older FSRs and banking supervision reports not yet checked; the Internet Archive CDX search returned 503 (temporarily offline) and the guessed CBN document index pages returned 404.
+- No values were added to Data or Expansion_Data in step 3.
+
+## Where to pick up
+- Unity gaps: NPLV 2010-2014, PENT 2011, Tier 1 figures on the FY2017/FY2018 ICAAP pages.
+- Jaiz NPLV 2018-2025 (review IFRS 9 stage analyses for a comparable NPL measure); Jaiz 2024 CAR conflict (FY2025 p6 highlights 29.78% vs 23.87%).
+- Step 3: retry the truncated NDIC reports; find older CBN FSRs and banking supervision reports.
