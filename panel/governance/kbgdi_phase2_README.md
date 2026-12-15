@@ -16,9 +16,9 @@ Status values: scored, partial, blank_no_report, blank_2026_interim_only, not_ye
   - Documents: 2025 pilot AR; 2021-2024 integrated reports; 2011-2020 annual reports / FS packs that include corporate governance; 2009-2010 FS packs with corporate governance (the only full-year documents available).
 - Access: done. FY2009-FY2025 scored (FY2025 carried over from the pilot). FY2026 left blank (interim only). No Access year is partial or missing.
   - Documents: 2025 pilot AR; 2022-2024 Access Holdings annual reports (listed HoldCo from 2022); 2016-2021 Access Bank annual reports; 2014-2015 financial statements packs that include the corporate governance report; 2010-2013 annual reports; 2009 consolidated financial statements with a corporate governance report on pp3-8 (the only full-year document available).
-- UBA: IN PROGRESS. FY2021-FY2025 scored (FY2025 carried over from the pilot). FY2009-FY2020 not yet scored (status not_yet_scored). FY2026 left blank (interim only).
-  - Documents: 2025 pilot AR (uba_fy25_ar); 2024 uba_2024_c0; 2023 uba_2023_c1; 2022 uba_2022_c0; 2021 uba_2021_c1 (full annual reports with governance). FY2020 candidate is uba_2020_c1 (249 pp).
-- Next: finish UBA (FY2020 back to FY2009), then First, Fidelity, Stanbic, FCMB, Union, Sterling, then the expansion banks.
+- UBA: IN PROGRESS. FY2020-FY2025 scored (FY2025 carried over from the pilot). FY2009-FY2019 not yet scored (status not_yet_scored). FY2026 left blank (interim only).
+  - Documents: 2025 pilot AR (uba_fy25_ar); 2024 uba_2024_c0; 2023 uba_2023_c1; 2022 uba_2022_c0; 2021 uba_2021_c1 (full annual reports with governance). 2020 uba_2020_c1 (249 pp annual report).
+- Next: finish UBA (FY2019 back to FY2009), then First, Fidelity, Stanbic, FCMB, Union, Sterling, then the expansion banks.
 
 ## GTCO consistency issues (for review)
 - ETH-03: FY2009-FY2015 describe a Code of Professional Conduct for employees only, with no statement that a code applies to directors. Marked unclear (counts as 0).
@@ -71,3 +71,4 @@ Status values: scored, partial, blank_no_report, blank_2026_interim_only, not_ye
 - AUD-02: FY2021-FY2023 score 1 on the board approving the group audit plan (weak); FY2024 on the external assessment of internal audit by Deloitte. The FY2025 pilot scored 0 on the same kind of passing reference, so AUD-02 is not consistent between years and should be reviewed.
 - AUD-01: UBA reports "Auditors' remuneration" as an expense line, not an audit fee statement. Scored 1 with the auditor named in the governance section.
 - ESG-04: FY2021 scored 1 on the net zero strategy statement (narrative). FY2022 onward have climate narrative or metrics.
+- UBA FY2020: RSK-03 = 0 (no management certification found, only the directors' responsibility statement). RSK-06 and ESG-04 unclear (COVID business continuity plan invoked but no BCM framework; CO2 initiatives narrative only). AUD-02 = 0 (no function description), which conflicts with the weaker FY2021-FY2023 scores of 1 and needs review.
