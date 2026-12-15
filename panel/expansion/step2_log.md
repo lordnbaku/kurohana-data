@@ -21,7 +21,7 @@ Build script: `/workspace/kurohana-data/step2/exp.py` (outside the repo), with o
 | diamond | 10 (FY2009-FY2018) | 10 | done |
 | skye | 10 | | not started |
 | union | 14 (FY2009-FY2022) | 14 | done; TA, TLV, OPEX, OI for all 14 |
-| unity | 18 | | not started |
+| unity | 18 (FY2009-FY2025 + 9M2026) | 15 with statements (FY2009-FY2023); FY2024, FY2025 market data only; 9M2026 missing | done |
 | jaiz | 11 | | not started |
 | oceanic | 2 | | not started |
 | bankphb | 2 | | not started |
@@ -70,3 +70,28 @@ NGN bn. OPEX/OI on continuing-operations basis for 2012-2022 (discontinued opera
 Market data: SP 2014-2022; SOUT 2014, 2016-2021; MC 2014, 2016-2022 (2015 and 2022 shares lists unavailable, as in the verified panel).
 Not yet extracted for Union: NPLR, NPLV, TCAR, T1C, PENT.
 Plausibility note: Union CIR for 2009 (230.7) and 2011 (177.0) is above the 130 upper filter in the panel Notes. The figures come from the printed statements (large losses and restated expenses), so they are kept and flagged.
+
+## Unity (done, 15 bank-years with statements; FY2024-FY2025 market data only; 9M2026 missing)
+Unity statements from 2012 are separate (bank) statements; 2009-2010 are group. NGN bn.
+| Year | TA | TLV | OPEX | OI | Notes |
+|---|---|---|---|---|---|
+| 2009 | 257.936 (verified twice) | 87.823 (verified twice) | 38.183 (verified twice) | 31.316 (verified twice) | Group, NGAAP; CIR 121.9 |
+| 2010 | 305.478 (verified twice) | 113.975 (verified twice) | 32.101 (restated) | 52.306 (restated) | FY2010 statements read from page images; original OPEX 30.784 |
+| 2011 | 372.927 (restated) | 117.875 (restated) | 32.331 (restated) | 37.112 (restated) | IFRS comparatives in FY2012; original NGAAP TA 370.606, loans 114.324 |
+| 2012 | 395.720 (verified twice) | 189.041 (verified twice) | 29.670 (verified twice) | 37.786 (verified twice) | NSE FY2012 statements |
+| 2013 | 403.629 (verified twice) | 195.230 (verified twice) | 51.886 (verified twice) | 40.775 (verified twice) | NSE audited extracts (scanned AR); CIR 127.2 |
+| 2014 | 413.305 (verified twice) | 219.335 (verified twice) | 28.875 (restated) | 59.884 (restated) | Original OPEX 31.193 |
+| 2015 | 443.321 (verified twice) | 246.143 (verified twice) | 29.090 (restated) | 58.555 (restated) | |
+| 2016 | 492.682 (verified twice) | 277.215 (verified twice) | 26.346 (verified twice) | 64.111 (verified twice) | |
+| 2017 | 156.507 (verified twice) | 8.958 (verified twice) | 24.461 (verified twice) | 54.473 (verified twice) | FY2019 later restated 1 Jan 2018 TA to 134.957; next-year comparative used per rule |
+| 2018 | 210.801 (restated) | 44.097 (restated) | 20.713 (restated) | 19.118 (restated) | Original TA 235.979; FY2018 loans line for 2018 is blank in the printed statement; restated PBT differs >25%, flagged |
+| 2019 | 293.052 (verified twice) | 104.018 (verified twice) | 19.569 (verified twice) | 25.133 (verified twice) | |
+| 2020 | 492.020 (verified twice) | 202.081 (verified twice) | 23.241 (verified twice) | 21.337 (verified twice) | |
+| 2021 | 538.869 (verified twice) | 269.270 (verified twice) | 25.081 (verified twice) | 25.850 (verified twice) | |
+| 2022 | 510.144 (verified twice) | 289.356 (verified twice) | 27.087 (verified twice) | 27.269 (verified twice) | |
+| 2023 | 472.585 (single source) | 221.976 (single source) | 33.750 (single source) | -26.889 (single source) | Negative OI (net trading loss 50.069); CIR -125.5 not meaningful |
+| 2024, 2025 | statements missing | | | | SP, SOUT, MC filled from NGX lists (price 1.51 both years) |
+| 9M2026 | missing | | | | merged into ProvidusUnity |
+
+Market data: SP 2014-2025; SOUT 2014, 2016-2021, 2023-2025; MC 2014, 2016-2025.
+Not yet extracted for Unity: NPLR, NPLV, TCAR, T1C, PENT.
