@@ -231,3 +231,14 @@ Rule applied for ratios: pre-2024 NPLR, TCAR and T1C are entered only when verif
 - Unity gaps: NPLV 2010-2014, PENT 2011, Tier 1 figures on the FY2017/FY2018 ICAAP pages.
 - Jaiz NPLV 2018-2025 (review IFRS 9 stage analyses for a comparable NPL measure); Jaiz 2024 CAR conflict (FY2025 p6 highlights 29.78% vs 23.87%).
 - Step 3: retry the truncated NDIC reports; find older CBN FSRs and banking supervision reports.
+
+## Unity gaps (follow-up)
+- NPLV 2010 19.630 and 2011 7.077 (NGN bn, Group, NGAAP classification Substandard + Doubtful + Lost), verified twice: FY2011 loans note p113 (read from the page image, OCR garbled) and the 2011 abridged statement key financial information (2010 classification sum 19,624,886 vs printed 19,630,442, 0.03% apart).
+- NPLV 2012 6.941 (single source), 2013 49.905 (verified twice), 2014 44.045 (single source): gross individually impaired loans from the industry analysis of individually assessed loans. This is narrower than the later "Impaired Loans (IFRS)" series (2015 onwards), and the 2014 abridged statement prints broader totals (2013 57.575, 2014 46.789). Flagged in Sources as not strictly comparable.
+- NPLR candidates added: 2010 14.73%, 2011 5.39% (2011 abridged statement, single source).
+- PENT 2011 0: auditors' report p93 says the bank did not contravene BOFIA or CBN circulars in 2011 (single source).
+- Unity Tier 1 figures on the FY2017/FY2018 ICAAP pages still not reviewed.
+
+## Step 3 continued
+- NDIC 2017 annual report retrieved in full from the Internet Archive: bank-level table is shareholders' funds (Table 12.3), no bank-level NPL/CAR. NDIC 2016, 2018 and 2019 files are still truncated at 1 MB in the archive.
+- CBN: publication list from the CBN publications API. Downloaded Financial Stability Reports (June 2010 to December 2025, most editions), Banking Supervision Annual Reports (2007, 2008, 2015-2019, consolidated 2009-2014) and CBN annual reports (2007, 2008, 2011, 2014, 2015, 2018, 2019), saved in /workspace/kurohana-data/step3/cbn/. Searched for pages naming four or more banks together with NPL or CAR. None found; bank names appear only in licensing or ownership text. Nothing added to Data or Expansion_Data.
