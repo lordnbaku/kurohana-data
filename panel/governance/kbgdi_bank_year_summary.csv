@@ -1,0 +1,19 @@
+bank,year,status,document,doc_flag,items_total,items_scored_1,items_unclear,unclear_items,KBGDI_T,KBGDI_C_applicable_items,KBGDI_C,KBGDI_CGDI_topics_proxy,proxy_items_unclear,proxy_label,cat_AUD,cat_BCM,cat_BSI,cat_ESG,cat_ETH,cat_FIN,cat_OWN,cat_REM,cat_RPT,cat_RSK
+zenith,2009,blank_no_report,,,,,,,,,,,,,,,,,,,,,,
+zenith,2010,blank_no_report,,,,,,,,,,,,,,,,,,,,,,
+zenith,2011,blank_no_report,,,,,,,,,,,,,,,,,,,,,,
+zenith,2012,blank_no_report,,,,,,,,,,,,,,,,,,,,,,
+zenith,2013,partial,,,,,,,,,,,,,,,,,,,,,,
+zenith,2014,scored,zenith_2014_n0,,52,36,1,OWN-02,69.23,42,80.95,71.43,0,"PROXY: KBGDI items in CGDI topic areas (board, risk, audit, remuneration, stakeholder engagement, related party/conflicts). NOT the thesis CGDI.",75.0,100.0,44.44,100.0,40.0,83.33,75.0,50.0,66.67,66.67
+zenith,2015,scored,zenith_2015_n0,,52,42,1,OWN-02,80.77,45,86.67,82.86,0,"PROXY: KBGDI items in CGDI topic areas (board, risk, audit, remuneration, stakeholder engagement, related party/conflicts). NOT the thesis CGDI.",75.0,100.0,66.67,100.0,60.0,83.33,75.0,100.0,66.67,83.33
+zenith,2016,scored,zenith_2016_n0,,52,40,3,OWN-02 RPT-01 ESG-01,76.92,46,82.61,85.71,1,"PROXY: KBGDI items in CGDI topic areas (board, risk, audit, remuneration, stakeholder engagement, related party/conflicts). NOT the thesis CGDI.",100.0,100.0,66.67,40.0,60.0,83.33,75.0,100.0,66.67,83.33
+zenith,2017,scored,zenith_2017_c0,,52,42,2,RPT-01 ESG-01,80.77,46,84.78,85.71,1,"PROXY: KBGDI items in CGDI topic areas (board, risk, audit, remuneration, stakeholder engagement, related party/conflicts). NOT the thesis CGDI.",100.0,100.0,66.67,40.0,60.0,100.0,100.0,100.0,66.67,83.33
+zenith,2018,scored,zenith_2018_n0,,52,43,1,RPT-01,82.69,47,87.23,85.71,1,"PROXY: KBGDI items in CGDI topic areas (board, risk, audit, remuneration, stakeholder engagement, related party/conflicts). NOT the thesis CGDI.",100.0,100.0,66.67,40.0,80.0,100.0,100.0,100.0,66.67,83.33
+zenith,2019,scored,zenith_2019_n0,,52,42,1,RPT-01,80.77,47,85.11,82.86,1,"PROXY: KBGDI items in CGDI topic areas (board, risk, audit, remuneration, stakeholder engagement, related party/conflicts). NOT the thesis CGDI.",100.0,100.0,66.67,40.0,80.0,100.0,100.0,100.0,66.67,66.67
+zenith,2020,scored,zenith_2020_c0,,52,43,1,RPT-01,82.69,51,84.31,85.71,1,"PROXY: KBGDI items in CGDI topic areas (board, risk, audit, remuneration, stakeholder engagement, related party/conflicts). NOT the thesis CGDI.",100.0,100.0,66.67,40.0,80.0,100.0,100.0,100.0,66.67,83.33
+zenith,2021,scored,zenith_2021_c0,,52,42,1,RPT-01,80.77,51,82.35,85.71,1,"PROXY: KBGDI items in CGDI topic areas (board, risk, audit, remuneration, stakeholder engagement, related party/conflicts). NOT the thesis CGDI.",100.0,100.0,66.67,40.0,80.0,100.0,100.0,100.0,66.67,66.67
+zenith,2022,scored,zenith_2022_c0,,52,48,1,RPT-01,92.31,51,92.16,94.29,1,"PROXY: KBGDI items in CGDI topic areas (board, risk, audit, remuneration, stakeholder engagement, related party/conflicts). NOT the thesis CGDI.",100.0,100.0,100.0,100.0,80.0,100.0,100.0,100.0,66.67,66.67
+zenith,2023,scored,zenith_2023_c0,,52,49,2,RPT-01 ESG-02,94.23,51,94.12,97.14,1,"PROXY: KBGDI items in CGDI topic areas (board, risk, audit, remuneration, stakeholder engagement, related party/conflicts). NOT the thesis CGDI.",100.0,100.0,100.0,80.0,100.0,100.0,100.0,100.0,66.67,83.33
+zenith,2024,scored,zenith_2024_c0,,52,45,0,,86.54,51,88.24,91.43,0,"PROXY: KBGDI items in CGDI topic areas (board, risk, audit, remuneration, stakeholder engagement, related party/conflicts). NOT the thesis CGDI.",100.0,100.0,77.78,40.0,80.0,100.0,100.0,100.0,66.67,100.0
+zenith,2025,scored,zenith_ar2025,,52,52,0,,100.0,51,100.0,100.0,0,"PROXY: KBGDI items in CGDI topic areas (board, risk, audit, remuneration, stakeholder engagement, related party/conflicts). NOT the thesis CGDI.",100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0
+zenith,2026,blank_2026_interim_only,,,,,,,,,,,,,,,,,,,,,,
