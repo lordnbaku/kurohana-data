@@ -163,3 +163,15 @@ NGN bn. Group consolidated, from the abridged audited FY2009 statement.
 
 ## Step 2 status
 All 78 universe bank-years across the 12 new banks now have rows in Expansion_Data / Expansion_Sources. The verified Data, Sources, Coverage and Notes sheets were checked against the pre-step-2 backup after each bank and are unchanged.
+
+# Phase 2 continuation: ratios and amounts (NPLR, NPLV, TCAR, T1C, PENT), Diamond 2011 OI, step 3
+
+Rule applied for ratios: pre-2024 NPLR, TCAR and T1C are entered only when verified twice or restated. Pre-2024 single-source ratios are left blank and listed as candidates in Expansion_Notes with the printed value, document, page and line. NPLV and PENT are amounts and follow the ordinary status rules, as in step 1. Existing filled cells are never overwritten. Fills are made with step2/patch.py, which only writes into blank cells.
+
+## Diamond (done)
+- 2011 OI reconciled: 93.921091 (restated). IFRS comparative in the FY2012 income statement p77: PBT (17,964,929) + OPEX 56,472,133 + impairment 55,408,691 + associate loss 5,196 = 93,921,091, which equals printed Total operating income 38,512,400 + impairment. Originally reported (FY2011 p79, NGAAP) Operating income 83,444,295; difference 12.6%, within the 25% band. CIR 60.13, OPEFF 39.87.
+- NPLV (NGN bn): 2009 68.141, 2010 51.122, 2011 39.391, 2012 28.683, 2013 25.445, 2014 42.456, 2015 56.684, 2016 100.412 (all verified twice); 2017 119.976, 2018 154.819 (single source). Basis: NGAAP Substandard + Doubtful + Lost to 2011; IFRS "Individually impaired" 2012-2017; IFRS 9 Stage 3 for 2018. The FY2018 Stage 3 comparative for 2017 (281.966) is not comparable and was not used.
+- TCAR: 2009 19.5, 2010 16.6, 2012 17.3, 2013 17.29, 2014 17.48, 2016 15.01 (Bank), 2017 16.74 (Bank), all verified twice; 2011 13.5 restated (original 13.9). 2015 (16.3 Group, single source) and 2018 (2.51 after IFRS 9, single source) are candidates only.
+- NPLR: no new entries. Candidates: 2011 9.8% (FY2011, including technical write-off) vs 9.3% (FY2012 CEO letter); 2014 5.0%.
+- T1C: not printed in any Diamond report (only Tier 1 capital amounts).
+- PENT (NGN m): 2009 0, 2010 0, 2011 0 (no contraventions stated); 2012 2.765; 2013 7.995; 2014 8; 2015 76; 2016 31; 2017 30.025; 2018 274.831. All single source.
