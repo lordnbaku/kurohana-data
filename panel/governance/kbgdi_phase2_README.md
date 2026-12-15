@@ -16,7 +16,9 @@ Status values: scored, partial, blank_no_report, blank_2026_interim_only, not_ye
   - Documents: 2025 pilot AR; 2021-2024 integrated reports; 2011-2020 annual reports / FS packs that include corporate governance; 2009-2010 FS packs with corporate governance (the only full-year documents available).
 - Access: done. FY2009-FY2025 scored (FY2025 carried over from the pilot). FY2026 left blank (interim only). No Access year is partial or missing.
   - Documents: 2025 pilot AR; 2022-2024 Access Holdings annual reports (listed HoldCo from 2022); 2016-2021 Access Bank annual reports; 2014-2015 financial statements packs that include the corporate governance report; 2010-2013 annual reports; 2009 consolidated financial statements with a corporate governance report on pp3-8 (the only full-year document available).
-- Next: UBA, First, Fidelity, Stanbic, FCMB, Union, Sterling, then the expansion banks.
+- UBA: IN PROGRESS. FY2021-FY2025 scored (FY2025 carried over from the pilot). FY2009-FY2020 not yet scored (status not_yet_scored). FY2026 left blank (interim only).
+  - Documents: 2025 pilot AR (uba_fy25_ar); 2024 uba_2024_c0; 2023 uba_2023_c1; 2022 uba_2022_c0; 2021 uba_2021_c1 (full annual reports with governance). FY2020 candidate is uba_2020_c1 (249 pp).
+- Next: finish UBA (FY2020 back to FY2009), then First, Fidelity, Stanbic, FCMB, Union, Sterling, then the expansion banks.
 
 ## GTCO consistency issues (for review)
 - ETH-03: FY2009-FY2015 describe a Code of Professional Conduct for employees only, with no statement that a code applies to directors. Marked unclear (counts as 0).
@@ -58,3 +60,14 @@ Status values: scored, partial, blank_no_report, blank_2026_interim_only, not_ye
 - FIN-05: 0 for IAS 39 and Nigerian GAAP years (FY2016 and earlier).
 - AUD-01: FY2009 financial statements show only "Professional fees" with no audit fee. Scored 0.
 - FY2009 is a financial statements pack with no directors' report, so OWN-01, OWN-02, OWN-03, ESG-05 are 0.
+
+## UBA consistency issues so far (for review)
+- RSK-05: FY2021 and FY2022 reports have no fraud and forgeries report or fraud count (0). FY2023-FY2024 have a fraud and forgeries table (1), as in the FY2025 pilot.
+- RPT-01: only FY2023 (NGX related party general mandate in the proxy form notes) and FY2025 (pilot) score 1. FY2021, FY2022 and FY2024 have no mandate or approval procedure found (0).
+- ETH-03: FY2023-FY2024 scored 1 because the board directors are listed as attending the Code of Professional Conduct and Ethics attestation (weak, same as the FY2025 pilot). FY2022 has only a training topic "Ethics & Code of Conduct" (0). FY2021 mentions the Code of Professional Conduct and Ethics only in a staff grievance context (unclear).
+- ETH-01: the whistleblowing platform is listed as a customer feedback channel (FY2022-FY2025). Scored 1, same as the pilot (weak).
+- ESG-02: from FY2022 the sustainability report describes an Environmental and Social Risk Management team (scored 1, as in the pilot); FY2021 describes a review of the E&S risk management policy (1).
+- BSI-04: only appointment dates of directors who joined or left in the year are given (0 every year).
+- AUD-02: FY2021-FY2023 score 1 on the board approving the group audit plan (weak); FY2024 on the external assessment of internal audit by Deloitte. The FY2025 pilot scored 0 on the same kind of passing reference, so AUD-02 is not consistent between years and should be reviewed.
+- AUD-01: UBA reports "Auditors' remuneration" as an expense line, not an audit fee statement. Scored 1 with the auditor named in the governance section.
+- ESG-04: FY2021 scored 1 on the net zero strategy statement (narrative). FY2022 onward have climate narrative or metrics.

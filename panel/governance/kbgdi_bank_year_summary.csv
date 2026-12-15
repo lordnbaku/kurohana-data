@@ -53,3 +53,21 @@ access,2023,scored,access_2023_c1,,52,51,0,,98.08,51,98.04,100.0,0,"PROXY: KBGDI
 access,2024,scored,access_2024_c1,,52,49,1,BSI-09,94.23,51,94.12,94.29,1,"PROXY: KBGDI items in CGDI topic areas (board, risk, audit, remuneration, stakeholder engagement, related party/conflicts). NOT the thesis CGDI.",100.0,100.0,77.78,100.0,80.0,100.0,100.0,100.0,100.0,100.0
 access,2025,scored,access_fy25_ar_full,,52,50,0,,96.15,51,96.08,97.14,0,"PROXY: KBGDI items in CGDI topic areas (board, risk, audit, remuneration, stakeholder engagement, related party/conflicts). NOT the thesis CGDI.",100.0,100.0,88.89,100.0,80.0,100.0,100.0,100.0,100.0,100.0
 access,2026,blank_2026_interim_only,,,,,,,,,,,,,,,,,,,,,,
+uba,2009,not_yet_scored,,,,,,,,,,,,,,,,,,,,,,
+uba,2010,not_yet_scored,,,,,,,,,,,,,,,,,,,,,,
+uba,2011,not_yet_scored,,,,,,,,,,,,,,,,,,,,,,
+uba,2012,not_yet_scored,,,,,,,,,,,,,,,,,,,,,,
+uba,2013,not_yet_scored,,,,,,,,,,,,,,,,,,,,,,
+uba,2014,not_yet_scored,,,,,,,,,,,,,,,,,,,,,,
+uba,2015,not_yet_scored,,,,,,,,,,,,,,,,,,,,,,
+uba,2016,not_yet_scored,,,,,,,,,,,,,,,,,,,,,,
+uba,2017,not_yet_scored,,,,,,,,,,,,,,,,,,,,,,
+uba,2018,not_yet_scored,,,,,,,,,,,,,,,,,,,,,,
+uba,2019,not_yet_scored,,,,,,,,,,,,,,,,,,,,,,
+uba,2020,not_yet_scored,,,,,,,,,,,,,,,,,,,,,,
+uba,2021,scored,uba_2021_c1,,52,47,1,ETH-03,90.38,51,90.2,91.43,1,"PROXY: KBGDI items in CGDI topic areas (board, risk, audit, remuneration, stakeholder engagement, related party/conflicts). NOT the thesis CGDI.",100.0,100.0,88.89,100.0,60.0,100.0,100.0,100.0,66.67,83.33
+uba,2022,scored,uba_2022_c0,,52,47,0,,90.38,51,90.2,91.43,0,"PROXY: KBGDI items in CGDI topic areas (board, risk, audit, remuneration, stakeholder engagement, related party/conflicts). NOT the thesis CGDI.",100.0,100.0,88.89,100.0,60.0,100.0,100.0,100.0,66.67,83.33
+uba,2023,scored,uba_2023_c1,,52,50,0,,96.15,51,96.08,97.14,0,"PROXY: KBGDI items in CGDI topic areas (board, risk, audit, remuneration, stakeholder engagement, related party/conflicts). NOT the thesis CGDI.",100.0,100.0,88.89,100.0,80.0,100.0,100.0,100.0,100.0,100.0
+uba,2024,scored,uba_2024_c0,,52,49,0,,94.23,51,94.12,94.29,0,"PROXY: KBGDI items in CGDI topic areas (board, risk, audit, remuneration, stakeholder engagement, related party/conflicts). NOT the thesis CGDI.",100.0,100.0,88.89,100.0,80.0,100.0,100.0,100.0,66.67,100.0
+uba,2025,scored,uba_fy25_ar,,52,48,0,,92.31,51,92.16,91.43,0,"PROXY: KBGDI items in CGDI topic areas (board, risk, audit, remuneration, stakeholder engagement, related party/conflicts). NOT the thesis CGDI.",75.0,100.0,88.89,100.0,60.0,100.0,100.0,100.0,100.0,100.0
+uba,2026,blank_2026_interim_only,,,,,,,,,,,,,,,,,,,,,,

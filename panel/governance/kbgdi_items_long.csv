@@ -2807,3 +2807,939 @@ access,2026,,ETH-02,ETH,2014,,,,2026: interim only; left blank.,no,,
 access,2026,,ETH-03,ETH,2006,,,,2026: interim only; left blank.,yes,related_party_conflicts,
 access,2026,,ETH-04,ETH,2015,,,,2026: interim only; left blank.,no,,
 access,2026,,ETH-05,ETH,2011,,,,2026: interim only; left blank.,yes,stakeholder,
+uba,2009,,BSI-01,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2009,,BSI-02,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2009,,BSI-03,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2009,,BSI-04,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2009,,BSI-05,BSI,2014,,,,Not yet scored.,yes,board,
+uba,2009,,BSI-06,BSI,2013,,,,Not yet scored.,yes,board,
+uba,2009,,BSI-07,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2009,,BSI-08,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2009,,BSI-09,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2009,,BCM-01,BCM,2014,,,,Not yet scored.,yes,board,
+uba,2009,,BCM-02,BCM,2006,,,,Not yet scored.,yes,audit,
+uba,2009,,BCM-03,BCM,2006,,,,Not yet scored.,yes,risk,
+uba,2009,,BCM-04,BCM,2014,,,,Not yet scored.,yes,board,
+uba,2009,,BCM-05,BCM,2006,,,,Not yet scored.,yes,remuneration,
+uba,2009,,BCM-06,BCM,2006,,,,Not yet scored.,yes,risk,
+uba,2009,,OWN-01,OWN,2009,,,,Not yet scored.,no,,
+uba,2009,,OWN-02,OWN,2009,,,,Not yet scored.,no,,
+uba,2009,,OWN-03,OWN,2015,,,,Not yet scored.,no,,
+uba,2009,,OWN-04,OWN,2014,,,,Not yet scored.,yes,stakeholder,
+uba,2009,,REM-01,REM,2014,,,,Not yet scored.,yes,remuneration,
+uba,2009,,REM-02,REM,2014,,,,Not yet scored.,yes,remuneration,
+uba,2009,,REM-03,REM,2012,,,,Not yet scored.,yes,remuneration,
+uba,2009,,REM-04,REM,2020,,,,Not yet scored.,yes,remuneration,
+uba,2009,,RSK-01,RSK,2006,,,,Not yet scored.,yes,risk,
+uba,2009,,RSK-02,RSK,2012,,,,Not yet scored.,yes,risk,
+uba,2009,,RSK-03,RSK,2009,,,,Not yet scored.,yes,risk,
+uba,2009,,RSK-04,RSK,2012,,,,Not yet scored.,yes,risk,
+uba,2009,,RSK-05,RSK,2014,,,,Not yet scored.,no,,
+uba,2009,,RSK-06,RSK,2014,,,,Not yet scored.,yes,risk,
+uba,2009,,AUD-01,AUD,2009,,,,Not yet scored.,yes,audit,
+uba,2009,,AUD-02,AUD,2006,,,,Not yet scored.,yes,audit,
+uba,2009,,AUD-03,AUD,2009,,,,Not yet scored.,yes,audit,
+uba,2009,,AUD-04,AUD,2016,,,,Not yet scored.,yes,audit,
+uba,2009,,RPT-01,RPT,2015,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2009,,RPT-02,RPT,2012,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2009,,RPT-03,RPT,2009,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2009,,FIN-01,FIN,2012,,,,Not yet scored.,no,,
+uba,2009,,FIN-02,FIN,2012,,,,Not yet scored.,no,,
+uba,2009,,FIN-03,FIN,2012,,,,Not yet scored.,no,,
+uba,2009,,FIN-04,FIN,2012,,,,Not yet scored.,no,,
+uba,2009,,FIN-05,FIN,2018,,,,Not yet scored.,no,,
+uba,2009,,FIN-06,FIN,2014,,,,Not yet scored.,no,,
+uba,2009,,ESG-01,ESG,2013,,,,Not yet scored.,no,,
+uba,2009,,ESG-02,ESG,2013,,,,Not yet scored.,no,,
+uba,2009,,ESG-03,ESG,2009,,,,Not yet scored.,no,,
+uba,2009,,ESG-04,ESG,,,,,Not yet scored.,no,,
+uba,2009,,ESG-05,ESG,2009,,,,Not yet scored.,yes,stakeholder,
+uba,2009,,ETH-01,ETH,2006,,,,Not yet scored.,no,,
+uba,2009,,ETH-02,ETH,2014,,,,Not yet scored.,no,,
+uba,2009,,ETH-03,ETH,2006,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2009,,ETH-04,ETH,2015,,,,Not yet scored.,no,,
+uba,2009,,ETH-05,ETH,2011,,,,Not yet scored.,yes,stakeholder,
+uba,2010,,BSI-01,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2010,,BSI-02,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2010,,BSI-03,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2010,,BSI-04,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2010,,BSI-05,BSI,2014,,,,Not yet scored.,yes,board,
+uba,2010,,BSI-06,BSI,2013,,,,Not yet scored.,yes,board,
+uba,2010,,BSI-07,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2010,,BSI-08,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2010,,BSI-09,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2010,,BCM-01,BCM,2014,,,,Not yet scored.,yes,board,
+uba,2010,,BCM-02,BCM,2006,,,,Not yet scored.,yes,audit,
+uba,2010,,BCM-03,BCM,2006,,,,Not yet scored.,yes,risk,
+uba,2010,,BCM-04,BCM,2014,,,,Not yet scored.,yes,board,
+uba,2010,,BCM-05,BCM,2006,,,,Not yet scored.,yes,remuneration,
+uba,2010,,BCM-06,BCM,2006,,,,Not yet scored.,yes,risk,
+uba,2010,,OWN-01,OWN,2009,,,,Not yet scored.,no,,
+uba,2010,,OWN-02,OWN,2009,,,,Not yet scored.,no,,
+uba,2010,,OWN-03,OWN,2015,,,,Not yet scored.,no,,
+uba,2010,,OWN-04,OWN,2014,,,,Not yet scored.,yes,stakeholder,
+uba,2010,,REM-01,REM,2014,,,,Not yet scored.,yes,remuneration,
+uba,2010,,REM-02,REM,2014,,,,Not yet scored.,yes,remuneration,
+uba,2010,,REM-03,REM,2012,,,,Not yet scored.,yes,remuneration,
+uba,2010,,REM-04,REM,2020,,,,Not yet scored.,yes,remuneration,
+uba,2010,,RSK-01,RSK,2006,,,,Not yet scored.,yes,risk,
+uba,2010,,RSK-02,RSK,2012,,,,Not yet scored.,yes,risk,
+uba,2010,,RSK-03,RSK,2009,,,,Not yet scored.,yes,risk,
+uba,2010,,RSK-04,RSK,2012,,,,Not yet scored.,yes,risk,
+uba,2010,,RSK-05,RSK,2014,,,,Not yet scored.,no,,
+uba,2010,,RSK-06,RSK,2014,,,,Not yet scored.,yes,risk,
+uba,2010,,AUD-01,AUD,2009,,,,Not yet scored.,yes,audit,
+uba,2010,,AUD-02,AUD,2006,,,,Not yet scored.,yes,audit,
+uba,2010,,AUD-03,AUD,2009,,,,Not yet scored.,yes,audit,
+uba,2010,,AUD-04,AUD,2016,,,,Not yet scored.,yes,audit,
+uba,2010,,RPT-01,RPT,2015,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2010,,RPT-02,RPT,2012,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2010,,RPT-03,RPT,2009,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2010,,FIN-01,FIN,2012,,,,Not yet scored.,no,,
+uba,2010,,FIN-02,FIN,2012,,,,Not yet scored.,no,,
+uba,2010,,FIN-03,FIN,2012,,,,Not yet scored.,no,,
+uba,2010,,FIN-04,FIN,2012,,,,Not yet scored.,no,,
+uba,2010,,FIN-05,FIN,2018,,,,Not yet scored.,no,,
+uba,2010,,FIN-06,FIN,2014,,,,Not yet scored.,no,,
+uba,2010,,ESG-01,ESG,2013,,,,Not yet scored.,no,,
+uba,2010,,ESG-02,ESG,2013,,,,Not yet scored.,no,,
+uba,2010,,ESG-03,ESG,2009,,,,Not yet scored.,no,,
+uba,2010,,ESG-04,ESG,,,,,Not yet scored.,no,,
+uba,2010,,ESG-05,ESG,2009,,,,Not yet scored.,yes,stakeholder,
+uba,2010,,ETH-01,ETH,2006,,,,Not yet scored.,no,,
+uba,2010,,ETH-02,ETH,2014,,,,Not yet scored.,no,,
+uba,2010,,ETH-03,ETH,2006,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2010,,ETH-04,ETH,2015,,,,Not yet scored.,no,,
+uba,2010,,ETH-05,ETH,2011,,,,Not yet scored.,yes,stakeholder,
+uba,2011,,BSI-01,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2011,,BSI-02,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2011,,BSI-03,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2011,,BSI-04,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2011,,BSI-05,BSI,2014,,,,Not yet scored.,yes,board,
+uba,2011,,BSI-06,BSI,2013,,,,Not yet scored.,yes,board,
+uba,2011,,BSI-07,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2011,,BSI-08,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2011,,BSI-09,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2011,,BCM-01,BCM,2014,,,,Not yet scored.,yes,board,
+uba,2011,,BCM-02,BCM,2006,,,,Not yet scored.,yes,audit,
+uba,2011,,BCM-03,BCM,2006,,,,Not yet scored.,yes,risk,
+uba,2011,,BCM-04,BCM,2014,,,,Not yet scored.,yes,board,
+uba,2011,,BCM-05,BCM,2006,,,,Not yet scored.,yes,remuneration,
+uba,2011,,BCM-06,BCM,2006,,,,Not yet scored.,yes,risk,
+uba,2011,,OWN-01,OWN,2009,,,,Not yet scored.,no,,
+uba,2011,,OWN-02,OWN,2009,,,,Not yet scored.,no,,
+uba,2011,,OWN-03,OWN,2015,,,,Not yet scored.,no,,
+uba,2011,,OWN-04,OWN,2014,,,,Not yet scored.,yes,stakeholder,
+uba,2011,,REM-01,REM,2014,,,,Not yet scored.,yes,remuneration,
+uba,2011,,REM-02,REM,2014,,,,Not yet scored.,yes,remuneration,
+uba,2011,,REM-03,REM,2012,,,,Not yet scored.,yes,remuneration,
+uba,2011,,REM-04,REM,2020,,,,Not yet scored.,yes,remuneration,
+uba,2011,,RSK-01,RSK,2006,,,,Not yet scored.,yes,risk,
+uba,2011,,RSK-02,RSK,2012,,,,Not yet scored.,yes,risk,
+uba,2011,,RSK-03,RSK,2009,,,,Not yet scored.,yes,risk,
+uba,2011,,RSK-04,RSK,2012,,,,Not yet scored.,yes,risk,
+uba,2011,,RSK-05,RSK,2014,,,,Not yet scored.,no,,
+uba,2011,,RSK-06,RSK,2014,,,,Not yet scored.,yes,risk,
+uba,2011,,AUD-01,AUD,2009,,,,Not yet scored.,yes,audit,
+uba,2011,,AUD-02,AUD,2006,,,,Not yet scored.,yes,audit,
+uba,2011,,AUD-03,AUD,2009,,,,Not yet scored.,yes,audit,
+uba,2011,,AUD-04,AUD,2016,,,,Not yet scored.,yes,audit,
+uba,2011,,RPT-01,RPT,2015,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2011,,RPT-02,RPT,2012,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2011,,RPT-03,RPT,2009,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2011,,FIN-01,FIN,2012,,,,Not yet scored.,no,,
+uba,2011,,FIN-02,FIN,2012,,,,Not yet scored.,no,,
+uba,2011,,FIN-03,FIN,2012,,,,Not yet scored.,no,,
+uba,2011,,FIN-04,FIN,2012,,,,Not yet scored.,no,,
+uba,2011,,FIN-05,FIN,2018,,,,Not yet scored.,no,,
+uba,2011,,FIN-06,FIN,2014,,,,Not yet scored.,no,,
+uba,2011,,ESG-01,ESG,2013,,,,Not yet scored.,no,,
+uba,2011,,ESG-02,ESG,2013,,,,Not yet scored.,no,,
+uba,2011,,ESG-03,ESG,2009,,,,Not yet scored.,no,,
+uba,2011,,ESG-04,ESG,,,,,Not yet scored.,no,,
+uba,2011,,ESG-05,ESG,2009,,,,Not yet scored.,yes,stakeholder,
+uba,2011,,ETH-01,ETH,2006,,,,Not yet scored.,no,,
+uba,2011,,ETH-02,ETH,2014,,,,Not yet scored.,no,,
+uba,2011,,ETH-03,ETH,2006,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2011,,ETH-04,ETH,2015,,,,Not yet scored.,no,,
+uba,2011,,ETH-05,ETH,2011,,,,Not yet scored.,yes,stakeholder,
+uba,2012,,BSI-01,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2012,,BSI-02,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2012,,BSI-03,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2012,,BSI-04,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2012,,BSI-05,BSI,2014,,,,Not yet scored.,yes,board,
+uba,2012,,BSI-06,BSI,2013,,,,Not yet scored.,yes,board,
+uba,2012,,BSI-07,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2012,,BSI-08,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2012,,BSI-09,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2012,,BCM-01,BCM,2014,,,,Not yet scored.,yes,board,
+uba,2012,,BCM-02,BCM,2006,,,,Not yet scored.,yes,audit,
+uba,2012,,BCM-03,BCM,2006,,,,Not yet scored.,yes,risk,
+uba,2012,,BCM-04,BCM,2014,,,,Not yet scored.,yes,board,
+uba,2012,,BCM-05,BCM,2006,,,,Not yet scored.,yes,remuneration,
+uba,2012,,BCM-06,BCM,2006,,,,Not yet scored.,yes,risk,
+uba,2012,,OWN-01,OWN,2009,,,,Not yet scored.,no,,
+uba,2012,,OWN-02,OWN,2009,,,,Not yet scored.,no,,
+uba,2012,,OWN-03,OWN,2015,,,,Not yet scored.,no,,
+uba,2012,,OWN-04,OWN,2014,,,,Not yet scored.,yes,stakeholder,
+uba,2012,,REM-01,REM,2014,,,,Not yet scored.,yes,remuneration,
+uba,2012,,REM-02,REM,2014,,,,Not yet scored.,yes,remuneration,
+uba,2012,,REM-03,REM,2012,,,,Not yet scored.,yes,remuneration,
+uba,2012,,REM-04,REM,2020,,,,Not yet scored.,yes,remuneration,
+uba,2012,,RSK-01,RSK,2006,,,,Not yet scored.,yes,risk,
+uba,2012,,RSK-02,RSK,2012,,,,Not yet scored.,yes,risk,
+uba,2012,,RSK-03,RSK,2009,,,,Not yet scored.,yes,risk,
+uba,2012,,RSK-04,RSK,2012,,,,Not yet scored.,yes,risk,
+uba,2012,,RSK-05,RSK,2014,,,,Not yet scored.,no,,
+uba,2012,,RSK-06,RSK,2014,,,,Not yet scored.,yes,risk,
+uba,2012,,AUD-01,AUD,2009,,,,Not yet scored.,yes,audit,
+uba,2012,,AUD-02,AUD,2006,,,,Not yet scored.,yes,audit,
+uba,2012,,AUD-03,AUD,2009,,,,Not yet scored.,yes,audit,
+uba,2012,,AUD-04,AUD,2016,,,,Not yet scored.,yes,audit,
+uba,2012,,RPT-01,RPT,2015,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2012,,RPT-02,RPT,2012,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2012,,RPT-03,RPT,2009,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2012,,FIN-01,FIN,2012,,,,Not yet scored.,no,,
+uba,2012,,FIN-02,FIN,2012,,,,Not yet scored.,no,,
+uba,2012,,FIN-03,FIN,2012,,,,Not yet scored.,no,,
+uba,2012,,FIN-04,FIN,2012,,,,Not yet scored.,no,,
+uba,2012,,FIN-05,FIN,2018,,,,Not yet scored.,no,,
+uba,2012,,FIN-06,FIN,2014,,,,Not yet scored.,no,,
+uba,2012,,ESG-01,ESG,2013,,,,Not yet scored.,no,,
+uba,2012,,ESG-02,ESG,2013,,,,Not yet scored.,no,,
+uba,2012,,ESG-03,ESG,2009,,,,Not yet scored.,no,,
+uba,2012,,ESG-04,ESG,,,,,Not yet scored.,no,,
+uba,2012,,ESG-05,ESG,2009,,,,Not yet scored.,yes,stakeholder,
+uba,2012,,ETH-01,ETH,2006,,,,Not yet scored.,no,,
+uba,2012,,ETH-02,ETH,2014,,,,Not yet scored.,no,,
+uba,2012,,ETH-03,ETH,2006,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2012,,ETH-04,ETH,2015,,,,Not yet scored.,no,,
+uba,2012,,ETH-05,ETH,2011,,,,Not yet scored.,yes,stakeholder,
+uba,2013,,BSI-01,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2013,,BSI-02,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2013,,BSI-03,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2013,,BSI-04,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2013,,BSI-05,BSI,2014,,,,Not yet scored.,yes,board,
+uba,2013,,BSI-06,BSI,2013,,,,Not yet scored.,yes,board,
+uba,2013,,BSI-07,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2013,,BSI-08,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2013,,BSI-09,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2013,,BCM-01,BCM,2014,,,,Not yet scored.,yes,board,
+uba,2013,,BCM-02,BCM,2006,,,,Not yet scored.,yes,audit,
+uba,2013,,BCM-03,BCM,2006,,,,Not yet scored.,yes,risk,
+uba,2013,,BCM-04,BCM,2014,,,,Not yet scored.,yes,board,
+uba,2013,,BCM-05,BCM,2006,,,,Not yet scored.,yes,remuneration,
+uba,2013,,BCM-06,BCM,2006,,,,Not yet scored.,yes,risk,
+uba,2013,,OWN-01,OWN,2009,,,,Not yet scored.,no,,
+uba,2013,,OWN-02,OWN,2009,,,,Not yet scored.,no,,
+uba,2013,,OWN-03,OWN,2015,,,,Not yet scored.,no,,
+uba,2013,,OWN-04,OWN,2014,,,,Not yet scored.,yes,stakeholder,
+uba,2013,,REM-01,REM,2014,,,,Not yet scored.,yes,remuneration,
+uba,2013,,REM-02,REM,2014,,,,Not yet scored.,yes,remuneration,
+uba,2013,,REM-03,REM,2012,,,,Not yet scored.,yes,remuneration,
+uba,2013,,REM-04,REM,2020,,,,Not yet scored.,yes,remuneration,
+uba,2013,,RSK-01,RSK,2006,,,,Not yet scored.,yes,risk,
+uba,2013,,RSK-02,RSK,2012,,,,Not yet scored.,yes,risk,
+uba,2013,,RSK-03,RSK,2009,,,,Not yet scored.,yes,risk,
+uba,2013,,RSK-04,RSK,2012,,,,Not yet scored.,yes,risk,
+uba,2013,,RSK-05,RSK,2014,,,,Not yet scored.,no,,
+uba,2013,,RSK-06,RSK,2014,,,,Not yet scored.,yes,risk,
+uba,2013,,AUD-01,AUD,2009,,,,Not yet scored.,yes,audit,
+uba,2013,,AUD-02,AUD,2006,,,,Not yet scored.,yes,audit,
+uba,2013,,AUD-03,AUD,2009,,,,Not yet scored.,yes,audit,
+uba,2013,,AUD-04,AUD,2016,,,,Not yet scored.,yes,audit,
+uba,2013,,RPT-01,RPT,2015,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2013,,RPT-02,RPT,2012,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2013,,RPT-03,RPT,2009,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2013,,FIN-01,FIN,2012,,,,Not yet scored.,no,,
+uba,2013,,FIN-02,FIN,2012,,,,Not yet scored.,no,,
+uba,2013,,FIN-03,FIN,2012,,,,Not yet scored.,no,,
+uba,2013,,FIN-04,FIN,2012,,,,Not yet scored.,no,,
+uba,2013,,FIN-05,FIN,2018,,,,Not yet scored.,no,,
+uba,2013,,FIN-06,FIN,2014,,,,Not yet scored.,no,,
+uba,2013,,ESG-01,ESG,2013,,,,Not yet scored.,no,,
+uba,2013,,ESG-02,ESG,2013,,,,Not yet scored.,no,,
+uba,2013,,ESG-03,ESG,2009,,,,Not yet scored.,no,,
+uba,2013,,ESG-04,ESG,,,,,Not yet scored.,no,,
+uba,2013,,ESG-05,ESG,2009,,,,Not yet scored.,yes,stakeholder,
+uba,2013,,ETH-01,ETH,2006,,,,Not yet scored.,no,,
+uba,2013,,ETH-02,ETH,2014,,,,Not yet scored.,no,,
+uba,2013,,ETH-03,ETH,2006,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2013,,ETH-04,ETH,2015,,,,Not yet scored.,no,,
+uba,2013,,ETH-05,ETH,2011,,,,Not yet scored.,yes,stakeholder,
+uba,2014,,BSI-01,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2014,,BSI-02,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2014,,BSI-03,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2014,,BSI-04,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2014,,BSI-05,BSI,2014,,,,Not yet scored.,yes,board,
+uba,2014,,BSI-06,BSI,2013,,,,Not yet scored.,yes,board,
+uba,2014,,BSI-07,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2014,,BSI-08,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2014,,BSI-09,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2014,,BCM-01,BCM,2014,,,,Not yet scored.,yes,board,
+uba,2014,,BCM-02,BCM,2006,,,,Not yet scored.,yes,audit,
+uba,2014,,BCM-03,BCM,2006,,,,Not yet scored.,yes,risk,
+uba,2014,,BCM-04,BCM,2014,,,,Not yet scored.,yes,board,
+uba,2014,,BCM-05,BCM,2006,,,,Not yet scored.,yes,remuneration,
+uba,2014,,BCM-06,BCM,2006,,,,Not yet scored.,yes,risk,
+uba,2014,,OWN-01,OWN,2009,,,,Not yet scored.,no,,
+uba,2014,,OWN-02,OWN,2009,,,,Not yet scored.,no,,
+uba,2014,,OWN-03,OWN,2015,,,,Not yet scored.,no,,
+uba,2014,,OWN-04,OWN,2014,,,,Not yet scored.,yes,stakeholder,
+uba,2014,,REM-01,REM,2014,,,,Not yet scored.,yes,remuneration,
+uba,2014,,REM-02,REM,2014,,,,Not yet scored.,yes,remuneration,
+uba,2014,,REM-03,REM,2012,,,,Not yet scored.,yes,remuneration,
+uba,2014,,REM-04,REM,2020,,,,Not yet scored.,yes,remuneration,
+uba,2014,,RSK-01,RSK,2006,,,,Not yet scored.,yes,risk,
+uba,2014,,RSK-02,RSK,2012,,,,Not yet scored.,yes,risk,
+uba,2014,,RSK-03,RSK,2009,,,,Not yet scored.,yes,risk,
+uba,2014,,RSK-04,RSK,2012,,,,Not yet scored.,yes,risk,
+uba,2014,,RSK-05,RSK,2014,,,,Not yet scored.,no,,
+uba,2014,,RSK-06,RSK,2014,,,,Not yet scored.,yes,risk,
+uba,2014,,AUD-01,AUD,2009,,,,Not yet scored.,yes,audit,
+uba,2014,,AUD-02,AUD,2006,,,,Not yet scored.,yes,audit,
+uba,2014,,AUD-03,AUD,2009,,,,Not yet scored.,yes,audit,
+uba,2014,,AUD-04,AUD,2016,,,,Not yet scored.,yes,audit,
+uba,2014,,RPT-01,RPT,2015,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2014,,RPT-02,RPT,2012,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2014,,RPT-03,RPT,2009,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2014,,FIN-01,FIN,2012,,,,Not yet scored.,no,,
+uba,2014,,FIN-02,FIN,2012,,,,Not yet scored.,no,,
+uba,2014,,FIN-03,FIN,2012,,,,Not yet scored.,no,,
+uba,2014,,FIN-04,FIN,2012,,,,Not yet scored.,no,,
+uba,2014,,FIN-05,FIN,2018,,,,Not yet scored.,no,,
+uba,2014,,FIN-06,FIN,2014,,,,Not yet scored.,no,,
+uba,2014,,ESG-01,ESG,2013,,,,Not yet scored.,no,,
+uba,2014,,ESG-02,ESG,2013,,,,Not yet scored.,no,,
+uba,2014,,ESG-03,ESG,2009,,,,Not yet scored.,no,,
+uba,2014,,ESG-04,ESG,,,,,Not yet scored.,no,,
+uba,2014,,ESG-05,ESG,2009,,,,Not yet scored.,yes,stakeholder,
+uba,2014,,ETH-01,ETH,2006,,,,Not yet scored.,no,,
+uba,2014,,ETH-02,ETH,2014,,,,Not yet scored.,no,,
+uba,2014,,ETH-03,ETH,2006,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2014,,ETH-04,ETH,2015,,,,Not yet scored.,no,,
+uba,2014,,ETH-05,ETH,2011,,,,Not yet scored.,yes,stakeholder,
+uba,2015,,BSI-01,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2015,,BSI-02,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2015,,BSI-03,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2015,,BSI-04,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2015,,BSI-05,BSI,2014,,,,Not yet scored.,yes,board,
+uba,2015,,BSI-06,BSI,2013,,,,Not yet scored.,yes,board,
+uba,2015,,BSI-07,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2015,,BSI-08,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2015,,BSI-09,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2015,,BCM-01,BCM,2014,,,,Not yet scored.,yes,board,
+uba,2015,,BCM-02,BCM,2006,,,,Not yet scored.,yes,audit,
+uba,2015,,BCM-03,BCM,2006,,,,Not yet scored.,yes,risk,
+uba,2015,,BCM-04,BCM,2014,,,,Not yet scored.,yes,board,
+uba,2015,,BCM-05,BCM,2006,,,,Not yet scored.,yes,remuneration,
+uba,2015,,BCM-06,BCM,2006,,,,Not yet scored.,yes,risk,
+uba,2015,,OWN-01,OWN,2009,,,,Not yet scored.,no,,
+uba,2015,,OWN-02,OWN,2009,,,,Not yet scored.,no,,
+uba,2015,,OWN-03,OWN,2015,,,,Not yet scored.,no,,
+uba,2015,,OWN-04,OWN,2014,,,,Not yet scored.,yes,stakeholder,
+uba,2015,,REM-01,REM,2014,,,,Not yet scored.,yes,remuneration,
+uba,2015,,REM-02,REM,2014,,,,Not yet scored.,yes,remuneration,
+uba,2015,,REM-03,REM,2012,,,,Not yet scored.,yes,remuneration,
+uba,2015,,REM-04,REM,2020,,,,Not yet scored.,yes,remuneration,
+uba,2015,,RSK-01,RSK,2006,,,,Not yet scored.,yes,risk,
+uba,2015,,RSK-02,RSK,2012,,,,Not yet scored.,yes,risk,
+uba,2015,,RSK-03,RSK,2009,,,,Not yet scored.,yes,risk,
+uba,2015,,RSK-04,RSK,2012,,,,Not yet scored.,yes,risk,
+uba,2015,,RSK-05,RSK,2014,,,,Not yet scored.,no,,
+uba,2015,,RSK-06,RSK,2014,,,,Not yet scored.,yes,risk,
+uba,2015,,AUD-01,AUD,2009,,,,Not yet scored.,yes,audit,
+uba,2015,,AUD-02,AUD,2006,,,,Not yet scored.,yes,audit,
+uba,2015,,AUD-03,AUD,2009,,,,Not yet scored.,yes,audit,
+uba,2015,,AUD-04,AUD,2016,,,,Not yet scored.,yes,audit,
+uba,2015,,RPT-01,RPT,2015,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2015,,RPT-02,RPT,2012,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2015,,RPT-03,RPT,2009,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2015,,FIN-01,FIN,2012,,,,Not yet scored.,no,,
+uba,2015,,FIN-02,FIN,2012,,,,Not yet scored.,no,,
+uba,2015,,FIN-03,FIN,2012,,,,Not yet scored.,no,,
+uba,2015,,FIN-04,FIN,2012,,,,Not yet scored.,no,,
+uba,2015,,FIN-05,FIN,2018,,,,Not yet scored.,no,,
+uba,2015,,FIN-06,FIN,2014,,,,Not yet scored.,no,,
+uba,2015,,ESG-01,ESG,2013,,,,Not yet scored.,no,,
+uba,2015,,ESG-02,ESG,2013,,,,Not yet scored.,no,,
+uba,2015,,ESG-03,ESG,2009,,,,Not yet scored.,no,,
+uba,2015,,ESG-04,ESG,,,,,Not yet scored.,no,,
+uba,2015,,ESG-05,ESG,2009,,,,Not yet scored.,yes,stakeholder,
+uba,2015,,ETH-01,ETH,2006,,,,Not yet scored.,no,,
+uba,2015,,ETH-02,ETH,2014,,,,Not yet scored.,no,,
+uba,2015,,ETH-03,ETH,2006,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2015,,ETH-04,ETH,2015,,,,Not yet scored.,no,,
+uba,2015,,ETH-05,ETH,2011,,,,Not yet scored.,yes,stakeholder,
+uba,2016,,BSI-01,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2016,,BSI-02,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2016,,BSI-03,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2016,,BSI-04,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2016,,BSI-05,BSI,2014,,,,Not yet scored.,yes,board,
+uba,2016,,BSI-06,BSI,2013,,,,Not yet scored.,yes,board,
+uba,2016,,BSI-07,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2016,,BSI-08,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2016,,BSI-09,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2016,,BCM-01,BCM,2014,,,,Not yet scored.,yes,board,
+uba,2016,,BCM-02,BCM,2006,,,,Not yet scored.,yes,audit,
+uba,2016,,BCM-03,BCM,2006,,,,Not yet scored.,yes,risk,
+uba,2016,,BCM-04,BCM,2014,,,,Not yet scored.,yes,board,
+uba,2016,,BCM-05,BCM,2006,,,,Not yet scored.,yes,remuneration,
+uba,2016,,BCM-06,BCM,2006,,,,Not yet scored.,yes,risk,
+uba,2016,,OWN-01,OWN,2009,,,,Not yet scored.,no,,
+uba,2016,,OWN-02,OWN,2009,,,,Not yet scored.,no,,
+uba,2016,,OWN-03,OWN,2015,,,,Not yet scored.,no,,
+uba,2016,,OWN-04,OWN,2014,,,,Not yet scored.,yes,stakeholder,
+uba,2016,,REM-01,REM,2014,,,,Not yet scored.,yes,remuneration,
+uba,2016,,REM-02,REM,2014,,,,Not yet scored.,yes,remuneration,
+uba,2016,,REM-03,REM,2012,,,,Not yet scored.,yes,remuneration,
+uba,2016,,REM-04,REM,2020,,,,Not yet scored.,yes,remuneration,
+uba,2016,,RSK-01,RSK,2006,,,,Not yet scored.,yes,risk,
+uba,2016,,RSK-02,RSK,2012,,,,Not yet scored.,yes,risk,
+uba,2016,,RSK-03,RSK,2009,,,,Not yet scored.,yes,risk,
+uba,2016,,RSK-04,RSK,2012,,,,Not yet scored.,yes,risk,
+uba,2016,,RSK-05,RSK,2014,,,,Not yet scored.,no,,
+uba,2016,,RSK-06,RSK,2014,,,,Not yet scored.,yes,risk,
+uba,2016,,AUD-01,AUD,2009,,,,Not yet scored.,yes,audit,
+uba,2016,,AUD-02,AUD,2006,,,,Not yet scored.,yes,audit,
+uba,2016,,AUD-03,AUD,2009,,,,Not yet scored.,yes,audit,
+uba,2016,,AUD-04,AUD,2016,,,,Not yet scored.,yes,audit,
+uba,2016,,RPT-01,RPT,2015,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2016,,RPT-02,RPT,2012,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2016,,RPT-03,RPT,2009,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2016,,FIN-01,FIN,2012,,,,Not yet scored.,no,,
+uba,2016,,FIN-02,FIN,2012,,,,Not yet scored.,no,,
+uba,2016,,FIN-03,FIN,2012,,,,Not yet scored.,no,,
+uba,2016,,FIN-04,FIN,2012,,,,Not yet scored.,no,,
+uba,2016,,FIN-05,FIN,2018,,,,Not yet scored.,no,,
+uba,2016,,FIN-06,FIN,2014,,,,Not yet scored.,no,,
+uba,2016,,ESG-01,ESG,2013,,,,Not yet scored.,no,,
+uba,2016,,ESG-02,ESG,2013,,,,Not yet scored.,no,,
+uba,2016,,ESG-03,ESG,2009,,,,Not yet scored.,no,,
+uba,2016,,ESG-04,ESG,,,,,Not yet scored.,no,,
+uba,2016,,ESG-05,ESG,2009,,,,Not yet scored.,yes,stakeholder,
+uba,2016,,ETH-01,ETH,2006,,,,Not yet scored.,no,,
+uba,2016,,ETH-02,ETH,2014,,,,Not yet scored.,no,,
+uba,2016,,ETH-03,ETH,2006,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2016,,ETH-04,ETH,2015,,,,Not yet scored.,no,,
+uba,2016,,ETH-05,ETH,2011,,,,Not yet scored.,yes,stakeholder,
+uba,2017,,BSI-01,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2017,,BSI-02,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2017,,BSI-03,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2017,,BSI-04,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2017,,BSI-05,BSI,2014,,,,Not yet scored.,yes,board,
+uba,2017,,BSI-06,BSI,2013,,,,Not yet scored.,yes,board,
+uba,2017,,BSI-07,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2017,,BSI-08,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2017,,BSI-09,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2017,,BCM-01,BCM,2014,,,,Not yet scored.,yes,board,
+uba,2017,,BCM-02,BCM,2006,,,,Not yet scored.,yes,audit,
+uba,2017,,BCM-03,BCM,2006,,,,Not yet scored.,yes,risk,
+uba,2017,,BCM-04,BCM,2014,,,,Not yet scored.,yes,board,
+uba,2017,,BCM-05,BCM,2006,,,,Not yet scored.,yes,remuneration,
+uba,2017,,BCM-06,BCM,2006,,,,Not yet scored.,yes,risk,
+uba,2017,,OWN-01,OWN,2009,,,,Not yet scored.,no,,
+uba,2017,,OWN-02,OWN,2009,,,,Not yet scored.,no,,
+uba,2017,,OWN-03,OWN,2015,,,,Not yet scored.,no,,
+uba,2017,,OWN-04,OWN,2014,,,,Not yet scored.,yes,stakeholder,
+uba,2017,,REM-01,REM,2014,,,,Not yet scored.,yes,remuneration,
+uba,2017,,REM-02,REM,2014,,,,Not yet scored.,yes,remuneration,
+uba,2017,,REM-03,REM,2012,,,,Not yet scored.,yes,remuneration,
+uba,2017,,REM-04,REM,2020,,,,Not yet scored.,yes,remuneration,
+uba,2017,,RSK-01,RSK,2006,,,,Not yet scored.,yes,risk,
+uba,2017,,RSK-02,RSK,2012,,,,Not yet scored.,yes,risk,
+uba,2017,,RSK-03,RSK,2009,,,,Not yet scored.,yes,risk,
+uba,2017,,RSK-04,RSK,2012,,,,Not yet scored.,yes,risk,
+uba,2017,,RSK-05,RSK,2014,,,,Not yet scored.,no,,
+uba,2017,,RSK-06,RSK,2014,,,,Not yet scored.,yes,risk,
+uba,2017,,AUD-01,AUD,2009,,,,Not yet scored.,yes,audit,
+uba,2017,,AUD-02,AUD,2006,,,,Not yet scored.,yes,audit,
+uba,2017,,AUD-03,AUD,2009,,,,Not yet scored.,yes,audit,
+uba,2017,,AUD-04,AUD,2016,,,,Not yet scored.,yes,audit,
+uba,2017,,RPT-01,RPT,2015,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2017,,RPT-02,RPT,2012,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2017,,RPT-03,RPT,2009,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2017,,FIN-01,FIN,2012,,,,Not yet scored.,no,,
+uba,2017,,FIN-02,FIN,2012,,,,Not yet scored.,no,,
+uba,2017,,FIN-03,FIN,2012,,,,Not yet scored.,no,,
+uba,2017,,FIN-04,FIN,2012,,,,Not yet scored.,no,,
+uba,2017,,FIN-05,FIN,2018,,,,Not yet scored.,no,,
+uba,2017,,FIN-06,FIN,2014,,,,Not yet scored.,no,,
+uba,2017,,ESG-01,ESG,2013,,,,Not yet scored.,no,,
+uba,2017,,ESG-02,ESG,2013,,,,Not yet scored.,no,,
+uba,2017,,ESG-03,ESG,2009,,,,Not yet scored.,no,,
+uba,2017,,ESG-04,ESG,,,,,Not yet scored.,no,,
+uba,2017,,ESG-05,ESG,2009,,,,Not yet scored.,yes,stakeholder,
+uba,2017,,ETH-01,ETH,2006,,,,Not yet scored.,no,,
+uba,2017,,ETH-02,ETH,2014,,,,Not yet scored.,no,,
+uba,2017,,ETH-03,ETH,2006,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2017,,ETH-04,ETH,2015,,,,Not yet scored.,no,,
+uba,2017,,ETH-05,ETH,2011,,,,Not yet scored.,yes,stakeholder,
+uba,2018,,BSI-01,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2018,,BSI-02,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2018,,BSI-03,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2018,,BSI-04,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2018,,BSI-05,BSI,2014,,,,Not yet scored.,yes,board,
+uba,2018,,BSI-06,BSI,2013,,,,Not yet scored.,yes,board,
+uba,2018,,BSI-07,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2018,,BSI-08,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2018,,BSI-09,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2018,,BCM-01,BCM,2014,,,,Not yet scored.,yes,board,
+uba,2018,,BCM-02,BCM,2006,,,,Not yet scored.,yes,audit,
+uba,2018,,BCM-03,BCM,2006,,,,Not yet scored.,yes,risk,
+uba,2018,,BCM-04,BCM,2014,,,,Not yet scored.,yes,board,
+uba,2018,,BCM-05,BCM,2006,,,,Not yet scored.,yes,remuneration,
+uba,2018,,BCM-06,BCM,2006,,,,Not yet scored.,yes,risk,
+uba,2018,,OWN-01,OWN,2009,,,,Not yet scored.,no,,
+uba,2018,,OWN-02,OWN,2009,,,,Not yet scored.,no,,
+uba,2018,,OWN-03,OWN,2015,,,,Not yet scored.,no,,
+uba,2018,,OWN-04,OWN,2014,,,,Not yet scored.,yes,stakeholder,
+uba,2018,,REM-01,REM,2014,,,,Not yet scored.,yes,remuneration,
+uba,2018,,REM-02,REM,2014,,,,Not yet scored.,yes,remuneration,
+uba,2018,,REM-03,REM,2012,,,,Not yet scored.,yes,remuneration,
+uba,2018,,REM-04,REM,2020,,,,Not yet scored.,yes,remuneration,
+uba,2018,,RSK-01,RSK,2006,,,,Not yet scored.,yes,risk,
+uba,2018,,RSK-02,RSK,2012,,,,Not yet scored.,yes,risk,
+uba,2018,,RSK-03,RSK,2009,,,,Not yet scored.,yes,risk,
+uba,2018,,RSK-04,RSK,2012,,,,Not yet scored.,yes,risk,
+uba,2018,,RSK-05,RSK,2014,,,,Not yet scored.,no,,
+uba,2018,,RSK-06,RSK,2014,,,,Not yet scored.,yes,risk,
+uba,2018,,AUD-01,AUD,2009,,,,Not yet scored.,yes,audit,
+uba,2018,,AUD-02,AUD,2006,,,,Not yet scored.,yes,audit,
+uba,2018,,AUD-03,AUD,2009,,,,Not yet scored.,yes,audit,
+uba,2018,,AUD-04,AUD,2016,,,,Not yet scored.,yes,audit,
+uba,2018,,RPT-01,RPT,2015,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2018,,RPT-02,RPT,2012,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2018,,RPT-03,RPT,2009,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2018,,FIN-01,FIN,2012,,,,Not yet scored.,no,,
+uba,2018,,FIN-02,FIN,2012,,,,Not yet scored.,no,,
+uba,2018,,FIN-03,FIN,2012,,,,Not yet scored.,no,,
+uba,2018,,FIN-04,FIN,2012,,,,Not yet scored.,no,,
+uba,2018,,FIN-05,FIN,2018,,,,Not yet scored.,no,,
+uba,2018,,FIN-06,FIN,2014,,,,Not yet scored.,no,,
+uba,2018,,ESG-01,ESG,2013,,,,Not yet scored.,no,,
+uba,2018,,ESG-02,ESG,2013,,,,Not yet scored.,no,,
+uba,2018,,ESG-03,ESG,2009,,,,Not yet scored.,no,,
+uba,2018,,ESG-04,ESG,,,,,Not yet scored.,no,,
+uba,2018,,ESG-05,ESG,2009,,,,Not yet scored.,yes,stakeholder,
+uba,2018,,ETH-01,ETH,2006,,,,Not yet scored.,no,,
+uba,2018,,ETH-02,ETH,2014,,,,Not yet scored.,no,,
+uba,2018,,ETH-03,ETH,2006,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2018,,ETH-04,ETH,2015,,,,Not yet scored.,no,,
+uba,2018,,ETH-05,ETH,2011,,,,Not yet scored.,yes,stakeholder,
+uba,2019,,BSI-01,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2019,,BSI-02,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2019,,BSI-03,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2019,,BSI-04,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2019,,BSI-05,BSI,2014,,,,Not yet scored.,yes,board,
+uba,2019,,BSI-06,BSI,2013,,,,Not yet scored.,yes,board,
+uba,2019,,BSI-07,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2019,,BSI-08,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2019,,BSI-09,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2019,,BCM-01,BCM,2014,,,,Not yet scored.,yes,board,
+uba,2019,,BCM-02,BCM,2006,,,,Not yet scored.,yes,audit,
+uba,2019,,BCM-03,BCM,2006,,,,Not yet scored.,yes,risk,
+uba,2019,,BCM-04,BCM,2014,,,,Not yet scored.,yes,board,
+uba,2019,,BCM-05,BCM,2006,,,,Not yet scored.,yes,remuneration,
+uba,2019,,BCM-06,BCM,2006,,,,Not yet scored.,yes,risk,
+uba,2019,,OWN-01,OWN,2009,,,,Not yet scored.,no,,
+uba,2019,,OWN-02,OWN,2009,,,,Not yet scored.,no,,
+uba,2019,,OWN-03,OWN,2015,,,,Not yet scored.,no,,
+uba,2019,,OWN-04,OWN,2014,,,,Not yet scored.,yes,stakeholder,
+uba,2019,,REM-01,REM,2014,,,,Not yet scored.,yes,remuneration,
+uba,2019,,REM-02,REM,2014,,,,Not yet scored.,yes,remuneration,
+uba,2019,,REM-03,REM,2012,,,,Not yet scored.,yes,remuneration,
+uba,2019,,REM-04,REM,2020,,,,Not yet scored.,yes,remuneration,
+uba,2019,,RSK-01,RSK,2006,,,,Not yet scored.,yes,risk,
+uba,2019,,RSK-02,RSK,2012,,,,Not yet scored.,yes,risk,
+uba,2019,,RSK-03,RSK,2009,,,,Not yet scored.,yes,risk,
+uba,2019,,RSK-04,RSK,2012,,,,Not yet scored.,yes,risk,
+uba,2019,,RSK-05,RSK,2014,,,,Not yet scored.,no,,
+uba,2019,,RSK-06,RSK,2014,,,,Not yet scored.,yes,risk,
+uba,2019,,AUD-01,AUD,2009,,,,Not yet scored.,yes,audit,
+uba,2019,,AUD-02,AUD,2006,,,,Not yet scored.,yes,audit,
+uba,2019,,AUD-03,AUD,2009,,,,Not yet scored.,yes,audit,
+uba,2019,,AUD-04,AUD,2016,,,,Not yet scored.,yes,audit,
+uba,2019,,RPT-01,RPT,2015,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2019,,RPT-02,RPT,2012,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2019,,RPT-03,RPT,2009,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2019,,FIN-01,FIN,2012,,,,Not yet scored.,no,,
+uba,2019,,FIN-02,FIN,2012,,,,Not yet scored.,no,,
+uba,2019,,FIN-03,FIN,2012,,,,Not yet scored.,no,,
+uba,2019,,FIN-04,FIN,2012,,,,Not yet scored.,no,,
+uba,2019,,FIN-05,FIN,2018,,,,Not yet scored.,no,,
+uba,2019,,FIN-06,FIN,2014,,,,Not yet scored.,no,,
+uba,2019,,ESG-01,ESG,2013,,,,Not yet scored.,no,,
+uba,2019,,ESG-02,ESG,2013,,,,Not yet scored.,no,,
+uba,2019,,ESG-03,ESG,2009,,,,Not yet scored.,no,,
+uba,2019,,ESG-04,ESG,,,,,Not yet scored.,no,,
+uba,2019,,ESG-05,ESG,2009,,,,Not yet scored.,yes,stakeholder,
+uba,2019,,ETH-01,ETH,2006,,,,Not yet scored.,no,,
+uba,2019,,ETH-02,ETH,2014,,,,Not yet scored.,no,,
+uba,2019,,ETH-03,ETH,2006,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2019,,ETH-04,ETH,2015,,,,Not yet scored.,no,,
+uba,2019,,ETH-05,ETH,2011,,,,Not yet scored.,yes,stakeholder,
+uba,2020,,BSI-01,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2020,,BSI-02,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2020,,BSI-03,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2020,,BSI-04,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2020,,BSI-05,BSI,2014,,,,Not yet scored.,yes,board,
+uba,2020,,BSI-06,BSI,2013,,,,Not yet scored.,yes,board,
+uba,2020,,BSI-07,BSI,2020,,,,Not yet scored.,yes,board,
+uba,2020,,BSI-08,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2020,,BSI-09,BSI,2006,,,,Not yet scored.,yes,board,
+uba,2020,,BCM-01,BCM,2014,,,,Not yet scored.,yes,board,
+uba,2020,,BCM-02,BCM,2006,,,,Not yet scored.,yes,audit,
+uba,2020,,BCM-03,BCM,2006,,,,Not yet scored.,yes,risk,
+uba,2020,,BCM-04,BCM,2014,,,,Not yet scored.,yes,board,
+uba,2020,,BCM-05,BCM,2006,,,,Not yet scored.,yes,remuneration,
+uba,2020,,BCM-06,BCM,2006,,,,Not yet scored.,yes,risk,
+uba,2020,,OWN-01,OWN,2009,,,,Not yet scored.,no,,
+uba,2020,,OWN-02,OWN,2009,,,,Not yet scored.,no,,
+uba,2020,,OWN-03,OWN,2015,,,,Not yet scored.,no,,
+uba,2020,,OWN-04,OWN,2014,,,,Not yet scored.,yes,stakeholder,
+uba,2020,,REM-01,REM,2014,,,,Not yet scored.,yes,remuneration,
+uba,2020,,REM-02,REM,2014,,,,Not yet scored.,yes,remuneration,
+uba,2020,,REM-03,REM,2012,,,,Not yet scored.,yes,remuneration,
+uba,2020,,REM-04,REM,2020,,,,Not yet scored.,yes,remuneration,
+uba,2020,,RSK-01,RSK,2006,,,,Not yet scored.,yes,risk,
+uba,2020,,RSK-02,RSK,2012,,,,Not yet scored.,yes,risk,
+uba,2020,,RSK-03,RSK,2009,,,,Not yet scored.,yes,risk,
+uba,2020,,RSK-04,RSK,2012,,,,Not yet scored.,yes,risk,
+uba,2020,,RSK-05,RSK,2014,,,,Not yet scored.,no,,
+uba,2020,,RSK-06,RSK,2014,,,,Not yet scored.,yes,risk,
+uba,2020,,AUD-01,AUD,2009,,,,Not yet scored.,yes,audit,
+uba,2020,,AUD-02,AUD,2006,,,,Not yet scored.,yes,audit,
+uba,2020,,AUD-03,AUD,2009,,,,Not yet scored.,yes,audit,
+uba,2020,,AUD-04,AUD,2016,,,,Not yet scored.,yes,audit,
+uba,2020,,RPT-01,RPT,2015,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2020,,RPT-02,RPT,2012,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2020,,RPT-03,RPT,2009,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2020,,FIN-01,FIN,2012,,,,Not yet scored.,no,,
+uba,2020,,FIN-02,FIN,2012,,,,Not yet scored.,no,,
+uba,2020,,FIN-03,FIN,2012,,,,Not yet scored.,no,,
+uba,2020,,FIN-04,FIN,2012,,,,Not yet scored.,no,,
+uba,2020,,FIN-05,FIN,2018,,,,Not yet scored.,no,,
+uba,2020,,FIN-06,FIN,2014,,,,Not yet scored.,no,,
+uba,2020,,ESG-01,ESG,2013,,,,Not yet scored.,no,,
+uba,2020,,ESG-02,ESG,2013,,,,Not yet scored.,no,,
+uba,2020,,ESG-03,ESG,2009,,,,Not yet scored.,no,,
+uba,2020,,ESG-04,ESG,,,,,Not yet scored.,no,,
+uba,2020,,ESG-05,ESG,2009,,,,Not yet scored.,yes,stakeholder,
+uba,2020,,ETH-01,ETH,2006,,,,Not yet scored.,no,,
+uba,2020,,ETH-02,ETH,2014,,,,Not yet scored.,no,,
+uba,2020,,ETH-03,ETH,2006,,,,Not yet scored.,yes,related_party_conflicts,
+uba,2020,,ETH-04,ETH,2015,,,,Not yet scored.,no,,
+uba,2020,,ETH-05,ETH,2011,,,,Not yet scored.,yes,stakeholder,
+uba,2021,uba_2021_c1,BSI-01,BSI,2006,1,63,"… w Responsibility Statements Information 5 Directors Name Designation Mr. Tony Elumelu, CON Chairman Amb. Joe Keshi, OON Vice-Chairman Mrs. Owanari Duke Independent Non-Executive Director High Chief Samuel Oni, FCA Independent Non-Executive Director Ms. Angela ",,yes,board,Hoppi (phase 2)
+uba,2021,uba_2021_c1,BSI-02,BSI,2006,1,63,"… hi, OON Vice-Chairman Mrs. Owanari Duke Independent Non-Executive Director High Chief Samuel Oni, FCA Independent Non-Executive Director Ms. Angela Aneke Non-Executive Director Erelu Angela Adebayo Non-Executive Director Dr. Kayode Fashola Non-Executive Direct",Directors list gives designation incl. Independent Non-Executive Director.,yes,board,Hoppi (phase 2)
+uba,2021,uba_2021_c1,BSI-03,BSI,2020,1,12,"Board of Directors Tony O. Elumelu is one of Africa’s leading created The Tony Elumelu Foundation (TEF), investors and philanthropists. the pan-African philanthropy empowering a new generation of African entrepreneurs, He is the Founder and Chairman of Heirs c",Profiles of board members pp12-18.,yes,board,Hoppi (phase 2)
+uba,2021,uba_2021_c1,BSI-04,BSI,2020,0,63,"… r, Treasury & International Banking [1] Appointed to the Board on May 18, 2021 [2] Retired from the Board on October 4, 2021 6 Directors’ interests The interest of directors in the Issued share capital of the Bank as recorded in the register of directors’ shar",not found per director; only appointment/retirement dates of directors who joined or left during the year.,yes,board,Hoppi (phase 2)
+uba,2021,uba_2021_c1,BSI-05,BSI,2014,1,73,"… ibility Statements Information Director Number of Meetings Held Number of Meetings Attended Mr. Tony Elumelu, CON 7 7 Amb. Joe Keshi, OON 7 7 Mrs. Owanari Duke 7 7 High Chief Samuel Oni, FCA 7 7 Ms. Angela Aneke 7 7 Erelu Angela Adebayo 7 7 Dr. Kayode Fashola ",,yes,board,Hoppi (phase 2)
+uba,2021,uba_2021_c1,BSI-06,BSI,2013,1,72,"… integrity. There are currently five (5) female Directors of effective corporate governance principles in its on the Board, constituting 31.25% of the Board. This business operations. The Board of Directors of UBA demonstrates commitment by the Board towards Pl",,yes,board,Hoppi (phase 2)
+uba,2021,uba_2021_c1,BSI-07,BSI,2020,1,73,"… Governance Committee, provided suitable induction programs for new members of the Board, and for existing members, continuous/ongoing training as determined by the Board Governance Committee. The training for Board members is included in the annual training pl",,yes,board,Hoppi (phase 2)
+uba,2021,uba_2021_c1,BSI-08,BSI,2006,1,86,"…  Lagos Island, Lagos Nigeria. Dear Sir, Report of the Independent Consultants on the Review of Corporate Governance Framework of United Bank for Africa Plc Deloitte & Touche has performed the annual corporate governance review of the Corporate Governance frame",,yes,board,Hoppi (phase 2)
+uba,2021,uba_2021_c1,BSI-09,BSI,2006,1,73,"… firmed that the Board complied with the requirements of the extant Codes of Corporate Governance in terms of its structure, composition, procedures and responsibilities during the 2021 financial year. Key Board functionaries (Board and Board Committee Chairper",Deloitte evaluation confirmed Board complied with extant Codes.,yes,board,Hoppi (phase 2)
+uba,2021,uba_2021_c1,BCM-01,BCM,2014,1,75,"… late capital and operating expenses. E. Board Committees D. Shareholder Rights The Board of UBA Plc has the following Committees, namely: The Board of UBA Plc has always placed 1. Board Audit Committee considerable emphasis on effective communication with its ",,yes,board,Hoppi (phase 2)
+uba,2021,uba_2021_c1,BCM-02,BCM,2006,1,75,…  are encouraged to reviews at Board and Board Audit Committee continuously communicate their opinions and meetings. recommendations as appropriate to either the Head of Investor Relations or the Company The Board approves the annual budget Secretary. Their con,,yes,audit,Hoppi (phase 2)
+uba,2021,uba_2021_c1,BCM-03,BCM,2006,1,72,"… 20. the Board Governance Committee, the Board Risk Management Committee, and the Finance and United Bank for Africa Plc also successfully completed General Purpose Committee. Through the workings the Corporate Governance Rating System (CGRS) of these committee",,yes,risk,Hoppi (phase 2)
+uba,2021,uba_2021_c1,BCM-04,BCM,2014,1,76,"… he Committee has responsibility for the nomination of Directors, Board composition, nomination of Directors for appointment to the Boards of Subsidiaries, recruitment, promotion, redeployment and disengagement of senior level staff, Board & Board Committee per",Board Governance Committee responsible for nomination of Directors and governance.,yes,board,Hoppi (phase 2)
+uba,2021,uba_2021_c1,BCM-05,BCM,2006,1,76,"… ry Governance oversight, compensation & remuneration of Directors, and Board/Board Committees Inductions and Trainings. The Committee also approves the Human Resources and Governance Policies for the Group, recommends the organisation structure to the Board fo",,yes,remuneration,Hoppi (phase 2)
+uba,2021,uba_2021_c1,BCM-06,BCM,2006,1,76,"… oard Audit Committee on May 31, 2021. 2 Board Credit Committee The Board Credit Committee is responsible for approval of credit facilities in the Bank. The Board Committee also recommends credit facilities to the Board for approval. It reviews all credits gran",,yes,risk,Hoppi (phase 2)
+uba,2021,uba_2021_c1,OWN-01,OWN,2009,1,64,"…  TOTAL 274,129 100 34,199,421,366 100 8 Substantial interest in shares: shareholding of 5% and above Based on the Register of Shareholders as at December 31, 2021, no shareholder held more than 5% of the share capital of the Bank except the following; Sharehol",,no,,Hoppi (phase 2)
+uba,2021,uba_2021_c1,OWN-02,OWN,2009,1,63,"… red from the Board on October 4, 2021 6 Directors’ interests The interest of directors in the Issued share capital of the Bank as recorded in the register of directors’ shareholding and/or as notified by the directors for the purpose of Sections 275 and 276 of",,no,,Hoppi (phase 2)
+uba,2021,uba_2021_c1,OWN-03,OWN,2015,1,64,"… nce Limited 231,086,468 2,185,934,184 7 Analysis of shareholding The details of shareholding of the Bank as at December 31, 2021 is as stated below; Headline Shareholders Holdings Aggregate Commulative Count Aggregate Hold- Commulative Range Count Holdings Cou",,no,,Hoppi (phase 2)
+uba,2021,uba_2021_c1,OWN-04,OWN,2014,1,75,"… ts in the Group. The Group maintains an Investor Relations Unit which routinely attends to shareholders’ enquiries and ensures that shareholders’ views are appropriately escalated to the Management and Board on a continuous basis. In addition, shareholders are",,yes,stakeholder,Hoppi (phase 2)
+uba,2021,uba_2021_c1,REM-01,REM,2014,1,80,(I) Directors’ Compensation Package Type Description Timing Basic salary Fixed This is part of gross salary package for Executive Paid monthly during the financial Directors only year It reflects the banking industry competitive sal- ary package and the extent,,yes,remuneration,Hoppi (phase 2)
+uba,2021,uba_2021_c1,REM-02,REM,2014,1,80,… rs fees Fixed This is paid quarterly to Non-Executive Directors Paid quarterly only Sitting allowances Fixed Sitting allowances are paid to the Non-Exec- Paid after each meeting utive Directors only for attending Board and Board Committee meetings (J) Details ,,yes,remuneration,Hoppi (phase 2)
+uba,2021,uba_2021_c1,REM-03,REM,2012,1,246,… ira Dec 2021 Dec 2020 Dec 2021 Dec 2020 Remuneration paid to the Group's Directors was: Fees and sitting allowances 72 64 72 64 Executive compensation 642 698 642 698 Defined contribution plan 19 20 19 20 733 782 733 782 Fees and other emoluments disclosed abo,,yes,remuneration,Hoppi (phase 2)
+uba,2021,uba_2021_c1,REM-04,REM,2020,1,80,… kage and the extent to which the Bank’s objectives have been met for the financial year. 13th month salary Fixed This is part of gross salary package for Executive Paid in a month during the Directors only financial year It reflects the banking industry compet,,yes,remuneration,Hoppi (phase 2)
+uba,2021,uba_2021_c1,RSK-01,RSK,2006,1,75,"… port. financial integrity and effective management of risks. The Board has ensured that the Group The Group maintains an Investor Relations has in place, robust risk management policies Unit which routinely attends to shareholders’ and mechanisms to ensure ide",,yes,risk,Hoppi (phase 2)
+uba,2021,uba_2021_c1,RSK-02,RSK,2012,1,77,"… isk management strategies, policies and risk tolerance for the Board’s approval; to review management’s periodic reports on risk exposure, risk portfolio composition and risk management activities; and to consider and examine such other matters as the Board re",,yes,risk,Hoppi (phase 2)
+uba,2021,uba_2021_c1,RSK-03,RSK,2009,1,84,"Statement Of Corporate Responsibility STATEMENT OF CORPORATE RESPONSIBILITY FOR THE FINANCIAL STATEMENTS FOR THE YEAR ENDED DECEMBER 31, 2021 In line with the provision of Section 405 of the Companies and Allied Matters Act (CAMA) 2020, we have reviewed the au",,yes,risk,Hoppi (phase 2)
+uba,2021,uba_2021_c1,RSK-04,RSK,2012,1,176,"… 5 Basel II Capital ratios Risk Weighted Capital Adequacy Ratio 24.9% 22.2% 21.8% 19.7% CAPITAL ADEQUACY - BASEL III The Central Bank of Nigeria (CBN), in September 2021, published in-country Basel III Implementation Guidelines, to run concurrently with Basel I",,yes,risk,Hoppi (phase 2)
+uba,2021,uba_2021_c1,RSK-05,RSK,2014,0,68,,"not found; no report on fraud and forgeries or fraud count. Searched fraud, forgeries.",no,,Hoppi (phase 2)
+uba,2021,uba_2021_c1,RSK-06,RSK,2014,1,130,… es using automated loss reporting tool. Business Continuity Management (BCM) – The Bank is BCMS ISO 22301 certified and in compliance with the require- ments of the standard. The Bank has developed and maintains robust business continuity plan that protect sta,,yes,risk,Hoppi (phase 2)
+uba,2021,uba_2021_c1,AUD-01,AUD,2009,1,198,"… 08 927 Bank charges 4,194 2,882 230 747 Auditors' remuneration 1,088 773 320 300 Training and human capital development 1,768 709 450 293 Penalties 513 719 377 636 Loan recovery expenses 453 232 333 232 Directors' fees 72 64 72 64 Loss on disposal of property ",Auditor EY named p74; auditors remuneration p198.,yes,audit,Hoppi (phase 2)
+uba,2021,uba_2021_c1,AUD-02,AUD,2006,1,74,"… most efficient platforms in i. The 2021 Group Audit Plan and Budget was order to ensure accuracy. This procedure involves presented to and approved by the Board the monitoring of performance throughout the before the commencement of the 2021 financial year, in",2021 Group Audit Plan and Budget presented to and approved by the Board.,yes,audit,Hoppi (phase 2)
+uba,2021,uba_2021_c1,AUD-03,AUD,2009,1,82,"Report of the Statutory Audit Committee To members of United Bank for Africa Plc In accordance with the provision of Section 404[7] of the Companies and Allied Matters Act, 2020, we the members of the Audit Committee hereby report as follows: (i) We confirm th",,yes,audit,Hoppi (phase 2)
+uba,2021,uba_2021_c1,AUD-04,AUD,2016,1,3,"… port also includes the communication of key audit matters. Key Services to its over 25 million corporate, commercial and retail customers, served through robust physical and audit matters are those matters that, in our professional judgement, were of most sign",,yes,audit,Hoppi (phase 2)
+uba,2021,uba_2021_c1,RPT-01,RPT,2015,0,65,"… icy, which covers directors, staff, and related parties. The policy prohibits employees, directors and related individuals/companies from insider dealings on the shares of UBA Plc and related parties. The essence of the policy is to prevent the abuse of confid","not found; searched related party policy, mandate, general mandate, arm.s length, interest in contracts.",yes,related_party_conflicts,Hoppi (phase 2)
+uba,2021,uba_2021_c1,RPT-02,RPT,2012,1,241,"… gible assets 1,788 1,789 5,358 5,247 43 RELATED PARTIES AND INSIDER RELATED CREDITS United Bank for Africa Plc (UBA Plc) is the ultimate parent/controlling party of the Group. The shares of UBA Plc are listed on the Nigerian Stock Exchange and held by widely v",,yes,related_party_conflicts,Hoppi (phase 2)
+uba,2021,uba_2021_c1,RPT-03,RPT,2009,1,82,"… ted February 18, 2004 on “Disclosure of Insider-Related Credits in Financial Statements”, we reviewed the insider-related credits of the Bank and found them to be as analysed in the Group Consolidated & Separate Financial Statements for the year ended December",,yes,related_party_conflicts,Hoppi (phase 2)
+uba,2021,uba_2021_c1,FIN-01,FIN,2012,1,143,… ntinued 4.2 Credit risk (continued) (c) Credit Quality The Group manages the credit quality of its financial assets using internal credit ratings. It is the Group’s pol- icy to maintain accurate and consistent risk ratings across the credit portfolio. This fac,,no,,Hoppi (phase 2)
+uba,2021,uba_2021_c1,FIN-02,FIN,2012,1,137,"…  monitors concentrations of credit risk by sector, geographic location and industry. Concentration by lo- cation for loans and advances is measured based on the location of the Group entity holding the asset, which has a high correlation with the location of t",,no,,Hoppi (phase 2)
+uba,2021,uba_2021_c1,FIN-03,FIN,2012,1,155,"… ial liabilities and on the basis of the earliest possible contractual maturity. The Gross nominal inflow/outflow disclosed in the table is the contractual, undiscounted cash flows on the financial liabilities or commitments, except for derivatives assets and l",,no,,Hoppi (phase 2)
+uba,2021,uba_2021_c1,FIN-04,FIN,2012,1,168,… 4 Market risk - continued Interest rate sensitivity analysis of floating rate financial instruments The tables below shows the impact of interest rate changes (increase / decrease) on the Group's floating-rate financial instru- ment portfolios and the effect o,,no,,Hoppi (phase 2)
+uba,2021,uba_2021_c1,FIN-05,FIN,2018,1,143,… nd advances are categorized as follows: Stage 1 Loans and Advances: These are loans and advances that have not deteriorated significantly in credit quality since initial recognition or that have low credit risk (where the optional simplification is applied) at,,no,,Hoppi (phase 2)
+uba,2021,uba_2021_c1,FIN-06,FIN,2014,1,247,"… ther operating expenses” in note 19. 46 Compliance with banking regulations During the year, the bank incurred the following penalties from Central Bank of Nigeria for various contraventions: In millions of Nigerian Naira Description Amount 1 KYC deficiencies ",,no,,Hoppi (phase 2)
+uba,2021,uba_2021_c1,ESG-01,ESG,2013,1,50,"Sustainability and Responsibility 1. SCOPE OF REPORT sustainability policy and framework. Our policies and frameworks are based on local and international principles This report highlights UBA’s sustainability strategy, activities, and guidelines such as the N",,no,,Hoppi (phase 2)
+uba,2021,uba_2021_c1,ESG-02,ESG,2013,1,55,"… ir activities. In 2021, we reviewed our environmental and social risk management policy to ensure that it remained relevant to • UBA continued to provide numerous supports the level of environmental and social risk associated with (technical and operational) t",E&S risk management policy reviewed to ensure relevance to level of E&S risk in portfolio.,no,,Hoppi (phase 2)
+uba,2021,uba_2021_c1,ESG-03,ESG,2009,1,66,"… tails of the employee demographics; (a) Staff distribution by gender during the year ended 31 December 2021 Description Gender Head Count % of Total Male 5,666 56% Group Female 4,533 44% Total 10,199 100% Male 3,697 56% Bank Female 2,937 44% Total 6,634 100% A",,no,,Hoppi (phase 2)
+uba,2021,uba_2021_c1,ESG-04,ESG,,1,52,"… ability objectives. • We are pursuing a net zero strategy to increase our commitment to supporting a transition to a low carbon economy. • In addition to the French version of our annual report and accounts, we have started translating to Portuguese, in order ",,no,,Hoppi (phase 2)
+uba,2021,uba_2021_c1,ESG-05,ESG,2009,1,65,"… tion within the period under review. 11 Donations As a part of our commitment to the development of host communities, the environment and broader economy within which we operate, across the Group, a total of N1,405,142,292 (One Billion, Four Hundred and Five M",,yes,stakeholder,Hoppi (phase 2)
+uba,2021,uba_2021_c1,ETH-01,ETH,2006,1,53,"… S THROUGH THE PERIOD 5. CUSTOMERS • The whistleblowing process is constantly being refreshed to provide staff members a platform The Bank’s Customer Satisfaction (CSAT) score was 72% as to air their grievances, as well as give valuable against a target of 90% ",Whistleblowing process for staff described.,no,,Hoppi (phase 2)
+uba,2021,uba_2021_c1,ETH-02,ETH,2014,0,53,"…  THROUGH THE PERIOD 5. CUSTOMERS • The whistleblowing process is constantly being refreshed to provide staff members a platform The Bank’s Customer Satisfaction (CSAT) score was 72% as to air their grievances, as well as give valuable against a target of 90% f",not found; no whistleblowing statistics.,no,,Hoppi (phase 2)
+uba,2021,uba_2021_c1,ETH-03,ETH,2006,unclear,53,"… 00 customers were empowered by granting Code of Professional Conduct and Ethics. It is part them access to loans. Total complaints resolved in 2021 is of the grievance mechanism in place to address 429,945, compared to 7,563 in 2020 as we continue to focus sta",Code of Professional Conduct and Ethics mentioned as part of staff grievance mechanism; does not say whether it applies to directors. Compare GTCO employees-only treatment.,yes,related_party_conflicts,Hoppi (phase 2)
+uba,2021,uba_2021_c1,ETH-04,ETH,2015,1,248,"… have not been adjusted or disclosed. 49 Securities Trading Policy In compliance with Rule 17.15 Disclosure of Dealings in Issuers’ Shares, Rulebook of the Exchange 2015 (Issuers Rule)Unit- ed Bank for Africa Plc maintains a Security Trading Policy which guides",,no,,Hoppi (phase 2)
+uba,2021,uba_2021_c1,ETH-05,ETH,2011,1,68,… ice as External Auditors of UBA Plc. 17 Disclosure of Customer Complaints in the Financial Statements for the Period Ended 31 December 2021 Amount Amount Amount Amount claimed Amount refunded Number Claimed Refunded Refunded Description (N’Million) (N’Million),,yes,stakeholder,Hoppi (phase 2)
+uba,2022,uba_2022_c0,BSI-01,BSI,2006,1,57,"… ents Information Information Governance 5. Directors Name Designation Mr. Tony Elumelu, CFR Chairman Amb. Joe Keshi, OON (1) Vice-Chairman Mrs. Owanari Duke Independent Non-Executive Director High Chief Samuel Oni, FCA (2) Independent Non-Executive Director Ms",,yes,board,Hoppi (phase 2)
+uba,2022,uba_2022_c0,BSI-02,BSI,2006,1,57,"… OON (1) Vice-Chairman Mrs. Owanari Duke Independent Non-Executive Director High Chief Samuel Oni, FCA (2) Independent Non-Executive Director Ms. Angela Aneke Independent Non-Executive Director Erelu Angela Adebayo Non-Executive Director Dr. Kayode Fasola Non-E",Directors list gives designation incl. Independent Non-Executive Director.,yes,board,Hoppi (phase 2)
+uba,2022,uba_2022_c0,BSI-03,BSI,2020,1,12,"BOARD OF DIRECTORS Tony O. Elumelu, CFR CHAIRMAN Tony O. Elumelu is an Tony is the most prominent champion of entrepreneurship in African leading investor Africa. In 2010, he created The Tony Elumelu Foundation (TEF), and philanthropist. the leading philanthro",Profiles of board members pp12-19.,yes,board,Hoppi (phase 2)
+uba,2022,uba_2022_c0,BSI-04,BSI,2020,0,57,"… merly the Deputy Managing Director. (4) Appointed to the Board on August 01, 2022 (5) Appointed to the Board on January 3, 2023 6. Directors’ interests The interest of directors in the Issued share capital of the Bank as recorded in the register of directors’ ",not found per director; only appointment/retirement dates of directors who joined or left during the year.,yes,board,Hoppi (phase 2)
+uba,2022,uba_2022_c0,BSI-05,BSI,2014,1,67,"… 022, the Board met seven (7) times. The record of attendance for Board Meetings for the year ended Deloitte & Touché conducted the annual evaluation of December 31, 2022 is presented below: the Board of Directors of UBA Plc for the year ended December 31, 2022",,yes,board,Hoppi (phase 2)
+uba,2022,uba_2022_c0,BSI-06,BSI,2013,1,66,"… Council (FRC), effective January 1, (7) female Directors on the Board, constituting 47% of 2020. UBA Plc is also on the Premium Board of NGX, the Board. This demonstrates the Board’s commitment a listing segment for the elite group of issuers that towards gend",,yes,board,Hoppi (phase 2)
+uba,2022,uba_2022_c0,BSI-07,BSI,2020,1,67,"… hers, were Committee, provided suitable induction programs for adequately monitored by the Board. In addition, new members of the Board, and for existing members, external consultants were engaged to assist in continuous/ongoing training as determined by the c",,yes,board,Hoppi (phase 2)
+uba,2022,uba_2022_c0,BSI-08,BSI,2006,1,82,… 1 2717800 ThFebruary 08 e Chai m2023 an Report of the Independent Consultants on the Performance Evalu+234 Fax: ation1o2717801 f the Board of Directors UBA Group PLC www.deloitte.com/ng The Chairman 57 Marina Road Deloitte & Touche has performed the annual eva,,yes,board,Hoppi (phase 2)
+uba,2022,uba_2022_c0,BSI-09,BSI,2006,1,67,"… omplied with Mr. Oliver Alawuba 7 7 the requirements of the extant Codes of Corporate Mrs. Owanari Duke 7 7 Governance in terms of its structure, composition, High Chief Samuel Oni, FCA 7 7 procedures and responsibilities during the 2022 Ms. Angela Aneke 7 7 f",Deloitte evaluation confirmed Board complied with extant Codes.,yes,board,Hoppi (phase 2)
+uba,2022,uba_2022_c0,BCM-01,BCM,2014,1,69,"…  & remuneration of Directors, and Board/Board Committees are always protected. Notice of meetings and all other Inductions and Trainings. The Committee also approves the statutory notices and information are communicated Human Resources and Governance Policies",,yes,board,Hoppi (phase 2)
+uba,2022,uba_2022_c0,BCM-02,BCM,2006,1,69,"… s, namely: 2. Board Credit Committee 1. Board Audit and Governance Committee The Board Credit Committee is responsible for approval 2. Board Credit Committee of credit facilities in the Bank. The Board Committee also recommends credit facilities to the Board f",,yes,audit,Hoppi (phase 2)
+uba,2022,uba_2022_c0,BCM-03,BCM,2006,1,66,"… y the Nigerian Exchange Limited and the Board Risk Management Committee. Through the (NGX) and the Convention on Business Integrity workings of these committees, the Board sets broad policy (CBI) Nigeria. UBA is one of the companies on NGX’s guidelines and ens",,yes,risk,Hoppi (phase 2)
+uba,2022,uba_2022_c0,BCM-04,BCM,2014,1,69,"… oves country risks exposure limits. the nomination of Directors, Board composition, nomination UNITED BANK FOR AFRICA PLC 2022 ANNUAL REPORT AND ACCOUNTS 69",Board Audit and Governance Committee responsible for nomination of Directors and governance.,yes,board,Hoppi (phase 2)
+uba,2022,uba_2022_c0,BCM-05,BCM,2006,1,69,"… sures that the rights of shareholders & remuneration of Directors, and Board/Board Committees are always protected. Notice of meetings and all other Inductions and Trainings. The Committee also approves the statutory notices and information are communicated Hu",,yes,remuneration,Hoppi (phase 2)
+uba,2022,uba_2022_c0,BCM-06,BCM,2006,1,69,"… as the following Committees, namely: 2. Board Credit Committee 1. Board Audit and Governance Committee The Board Credit Committee is responsible for approval 2. Board Credit Committee of credit facilities in the Bank. The Board Committee also recommends credit",,yes,risk,Hoppi (phase 2)
+uba,2022,uba_2022_c0,OWN-01,OWN,2009,1,59,"… s Information Information Governance 8. Substantial interest in shares: shareholding of 5% and above According to the Register of Shareholders as at 31 December, 2022, no shareholder held more than 5% of the share capital of the Bank except the following; Shar",,no,,Hoppi (phase 2)
+uba,2022,uba_2022_c0,OWN-02,OWN,2009,1,57,"… nted to the Board on January 3, 2023 6. Directors’ interests The interest of directors in the Issued share capital of the Bank as recorded in the register of directors’ shareholding and/or as notified by the directors for the purpose of Sections 275 and 276 of",,no,,Hoppi (phase 2)
+uba,2022,uba_2022_c0,OWN-03,OWN,2015,1,58,"… ce Limited 231,086,468 2,185,934,184 7. Analysis of shareholding The details of shareholding of the Bank as at 31 December, 2022 is as stated below; Headline Shareholders Holdings Cumulative Count Aggregate Cumulative ""Aggregate Range Count Count (%) Holdings ",,no,,Hoppi (phase 2)
+uba,2022,uba_2022_c0,OWN-04,OWN,2014,1,69,… utive Directors: The Group maintains an Investor Relations Unit which routinely attends to shareholders’enquiries and ensures 1. Ms. Angela Aneke – Chairman that shareholders’ views are appropriately escalated to 2. Mrs. Owanari Duke – Member the Management an,,yes,stakeholder,Hoppi (phase 2)
+uba,2022,uba_2022_c0,REM-01,REM,2014,1,74,…  the Bank’s Annual General Meetings. I. Directors’ Compensation Package Type Description Timing Basic salary Fixed This is part of gross salary package for Executive Directors Paid monthly during the financial only year It reflects the banking industry competi,,yes,remuneration,Hoppi (phase 2)
+uba,2022,uba_2022_c0,REM-02,REM,2014,1,74,… rs fees Fixed This is paid quarterly to Non-Executive Directors only Paid quarterly Sitting allowances Fixed Sitting allowances are paid to the Non-Executive Directors Paid after each meeting. only for attending Board and Board Committee meetings. J. Details o,,yes,remuneration,Hoppi (phase 2)
+uba,2022,uba_2022_c0,REM-03,REM,2012,1,239,… Dec. 2022 Dec. 2021 Dec. 2022 Dec. 2021 Remuneration paid to the Group's Directors was: Fees and sitting allowances 108 72 108 72 Executive compensation 457 642 457 642 Defined contribution plan 14 19 14 19 579 733 579 733 Fees and other emoluments disclosed a,,yes,remuneration,Hoppi (phase 2)
+uba,2022,uba_2022_c0,REM-04,REM,2020,1,74,… kage and the extent to which the Bank’s objectives have been met for the financial year 13th month salary Fixed This is part of gross salary package for Executive Directors Paid in a month during the only financial year It reflects the banking industry competi,,yes,remuneration,Hoppi (phase 2)
+uba,2022,uba_2022_c0,RSK-01,RSK,2006,1,68,"… waghodoh - Executive Director effective management of risks. The Board has ensured 3. Alex Alozie - Executive Director that the Group has in place, robust risk management policies and mechanisms for identification of risk and 4. Emem Usoro - Executive Director",,yes,risk,Hoppi (phase 2)
+uba,2022,uba_2022_c0,RSK-02,RSK,2012,1,70,"… isk management strategies, policies and risk tolerance for the Board’s approval; to review management’s periodic reports on risk exposure, risk portfolio composition 3 Board Risk Management Committee and risk management activities; and to consider and As of De",,yes,risk,Hoppi (phase 2)
+uba,2022,uba_2022_c0,RSK-03,RSK,2009,1,79,"… ents Information Information Governance Statement of Corporate Responsibility STATEMENT OF CORPORATE RESPONSIBILITY FOR THE FINANCIAL STATEMENTS FOR THE YEAR ENDED DECEMBER 31, 2022 In line with the provision of Section 405 of the Companies and Allied Matters ",,yes,risk,Hoppi (phase 2)
+uba,2022,uba_2022_c0,RSK-04,RSK,2012,1,170,"…  1,543,338 Capital ratios Risk Weighted Capital Adequacy Ratio 28.3% 26.6% 21.9% 21.8% 5.3 Capital allocation The allocation of capital between specific operations and activities is to a large extent, driven by optimisation of the return achieved on the capita",,yes,risk,Hoppi (phase 2)
+uba,2022,uba_2022_c0,RSK-05,RSK,2014,0,63,,"not found; no report on fraud and forgeries or fraud count in the annual report or the FS pack. Searched fraud, forgeries.",no,,Hoppi (phase 2)
+uba,2022,uba_2022_c0,RSK-06,RSK,2014,1,124,… es using automated loss reporting tool. Business Continuity Management (BCM) – The Bank is BCMS ISO 22301 certified and in compliance with the re- quirements of the standard. The Bank has developed and maintains robust business continuity plan that protect sta,,yes,risk,Hoppi (phase 2)
+uba,2022,uba_2022_c0,AUD-01,AUD,2009,1,191,"…  908 Bank charges 6,329 4,194 1,050 230 Auditors' remuneration 1,225 1,088 352 320 Training and human capital development 3,907 1,768 1,109 450 Penalties 1,142 513 - 377 Loan recovery expenses 542 453 537 333 Directors' fees 72 72 72 72 209,885 163,042 152,095",Auditor EY named p68; auditors remuneration p191.,yes,audit,Hoppi (phase 2)
+uba,2022,uba_2022_c0,AUD-02,AUD,2006,1,68,… ng Director/Chief Executive i. The 2022 Group Audit Plan and Budget was Officer. presented to and approved by the Board before B. Accountability and Audit the commencement of the 2022 calendar year. Financial Reporting The Report of the Board Evaluation Consul,2022 Group Audit Plan and Budget presented to and approved by the Board.,yes,audit,Hoppi (phase 2)
+uba,2022,uba_2022_c0,AUD-03,AUD,2009,1,77,"… ents Information Information Governance Report of the Statutory Audit Committee REPORT OF THE STATUTORY AUDIT COMMITTEE FOR THE YEAR ENDED DECEMBER 31, 2022 To members of United Bank for Africa Plc In accordance with the provision of Section 404[7] of the Comp",,yes,audit,Hoppi (phase 2)
+uba,2022,uba_2022_c0,AUD-04,AUD,2016,1,3,"… port also includes the communication of key audit matters. Key audit matters are those matters that, in our professional judgement, were of most significance in our audit of the financial statements of the current year. Anthony Oputa Directors’ responsibility ",,yes,audit,Hoppi (phase 2)
+uba,2022,uba_2022_c0,RPT-01,RPT,2015,0,59,"… icy, which covers directors, staff, and related parties. The policy prohibits employees, directors and related individuals/companies from insider dealings on the shares of UBA Plc and related parties. The essence of the policy is to prevent the abuse of confid","not found; searched related party policy, mandate, general mandate, arm.s length, interest in contracts; proxy form has no general mandate.",yes,related_party_conflicts,Hoppi (phase 2)
+uba,2022,uba_2022_c0,RPT-02,RPT,2012,1,235,… For the year ended 31 December 2022 44. RELATED PARTIES AND INSIDER RELATED CREDITS United Bank for Africa Plc (UBA Plc) is the ultimate parent/controlling party of the Group. The shares of UBA Plc are listed on the Nigerian Stock Exchange and held by widely v,,yes,related_party_conflicts,Hoppi (phase 2)
+uba,2022,uba_2022_c0,RPT-03,RPT,2009,1,77,"… ted February 18, 2004 on “Disclosure of Insider-Related Credits in Financial Statements”, we reviewed the insider-related credits of the Bank and found them to be as analysed in the Consolidated & Separate Financial Statements for the year ended December 31, 2",,yes,related_party_conflicts,Hoppi (phase 2)
+uba,2022,uba_2022_c0,FIN-01,FIN,2012,1,137,… NTINUED 4.2 Credit risk - Continued (c) Credit Quality The Group manages the credit quality of its financial assets using internal credit ratings. It is the Group’s policy to maintain accurate and consistent risk ratings across the credit portfolio. This facil,,no,,Hoppi (phase 2)
+uba,2022,uba_2022_c0,FIN-02,FIN,2012,1,131,"…  monitors concentrations of credit risk by sector, geographic location and industry. Concentration by location for loans and advances is measured based on the location of the Group entity holding the asset, which has a high correlation with the location of the",,no,,Hoppi (phase 2)
+uba,2022,uba_2022_c0,FIN-03,FIN,2012,1,149,"… ial liabilities and on the basis of the earliest possible contractual maturity. The Gross nominal inflow/outflow disclosed in the table is the contractual, undiscounted cash flows on the financial liabilities or commitments, except for derivatives assets and l",,no,,Hoppi (phase 2)
+uba,2022,uba_2022_c0,FIN-04,FIN,2012,1,162,… 4 Market risk - Continued Interest rate sensitivity analysis of floating rate financial instruments The tables below shows the impact of interest rate changes (increase / decrease) on the Group’s floating-rate financial instru- ment portfolios and the effect o,,no,,Hoppi (phase 2)
+uba,2022,uba_2022_c0,FIN-05,FIN,2018,1,137,… nd advances are categorized as follows: Stage 1 Loans and Advances: These are loans and advances that have not deteriorated significantly in credit quality since initial recognition or that have low credit risk (where the optional simplification is applied) at,,no,,Hoppi (phase 2)
+uba,2022,uba_2022_c0,FIN-06,FIN,2014,1,241,"… her operating expenses” in note 19. 48. COMPLIANCE WITH BANKING REGULATIONS During 2022FY, the bank did not incur any penalty from the Central Bank of Nigeria. UNITED BANK FOR AFRICA PLC 2022 ANNUAL REPORT AND ACCOUNTS 241",,no,,Hoppi (phase 2)
+uba,2022,uba_2022_c0,ESG-01,ESG,2013,1,42,"Sustainability and Responsibility Scope of Report Executive Management Committee This report highlights UBA’s sustainability strategy, activities, The Executive Director in charge of Risk Management and programmes during the 2022 financial year. It presents th",,no,,Hoppi (phase 2)
+uba,2022,uba_2022_c0,ESG-02,ESG,2013,1,42,"… senior management of UBA view ESG as an Environmental and Social Risk management team important, shared responsibility, with ESG updates as a part of the quarterly Board meeting agenda. ESG matters are part The Environmental and Social Risk Management team is ",ESRM team described; same level as FY2025 pilot.,no,,Hoppi (phase 2)
+uba,2022,uba_2022_c0,ESG-03,ESG,2009,1,60,"… tails of the employee demographics; (a) Staff distribution by gender during the year ended 31 December 2022 Description Gender Head Count % of Total Male 5,399 56% Group Female 4,198 44% Total 9,597 100% Male 3,265 56% Bank Female 2,541 44% Total 5,806 100% UN",,no,,Hoppi (phase 2)
+uba,2022,uba_2022_c0,ESG-04,ESG,,1,45,"… eports, and 2 Shareholders and Meetings climate change quarterly Board reports were published in 2022 Investors • Annual and quarterly initiatives vs 12 and 1 respectively in 2021. reports • ESG disclosures • Our disclosure is based on GRI methodology and • In",,no,,Hoppi (phase 2)
+uba,2022,uba_2022_c0,ESG-05,ESG,2009,1,59,"… ion within the period under review. 11. Donations As a part of our commitment to the development of host communities, the environment and broader economy within which we operate, across the Group, a total of N1,337,000,000 (One Billion Three Hundred and Thirty",,yes,stakeholder,Hoppi (phase 2)
+uba,2022,uba_2022_c0,ETH-01,ETH,2006,1,65,"… s are available at all our branches 7. Whistleblowing platform for customers to provide feedback and suggestions to improve service 8. Ombudsman Once received, feedback is reviewed, and actionable insight shared with the relevant teams in the bank to improve P",,no,,Hoppi (phase 2)
+uba,2022,uba_2022_c0,ETH-02,ETH,2014,0,65,"… s are available at all our branches 7. Whistleblowing platform for customers to provide feedback and suggestions to improve service 8. Ombudsman Once received, feedback is reviewed, and actionable insight shared with the relevant teams in the bank to improve P",not found; no whistleblowing statistics.,no,,Hoppi (phase 2)
+uba,2022,uba_2022_c0,ETH-03,ETH,2006,0,75,"… ntals of Corporate Governance, Ethics & Code of Conduct. To also create awareness on Money Laundering & Terrorist Financing, understand and highlight the implications of Compliance Risks and cost of non-compliance. Wellness Session for Sales The session focuse","not found as a statement; only a director training topic ""Ethics & Code of Conduct"". Searched code of conduct, code of ethics.",yes,related_party_conflicts,Hoppi (phase 2)
+uba,2022,uba_2022_c0,ETH-04,ETH,2015,1,243,"… ave not been adjusted or disclosed. 51. SECURITIES TRADING POLICY In compliance with Rule 17.15 Disclosure of Dealings in Issuers’ Shares, Rulebook of the Exchange 2015 (Issuers Rule)Unit- ed Bank for Africa Plc maintains a Security Trading Policy which guides",,no,,Hoppi (phase 2)
+uba,2022,uba_2022_c0,ETH-05,ETH,2011,1,63,… ce as External Auditors of UBA Plc. 18. Disclosure of Customer Complaints in the Financial Statements for the Year Ended 31 December 2022 Amount Amount Amount Amount Amount Amount claimed Number Refunded Claimed Refunded Refunded Refunded Description (N’Millio,,yes,stakeholder,Hoppi (phase 2)
+uba,2023,uba_2023_c1,BSI-01,BSI,2006,1,51,"5. Directors Corporate Profile Name Designation Mr. Tony Elumelu, CFR Chairman Mrs. Owanari Duke Independent Non-Executive Director Ms. Angela Aneke Independent Non-Executive Director Erelu Angela Adebayo Non-Executive Director Dr. Kayode Fasola Non-Executive ",,yes,board,Hoppi (phase 2)
+uba,2023,uba_2023_c1,BSI-02,BSI,2006,1,51,"… Elumelu, CFR Chairman Mrs. Owanari Duke Independent Non-Executive Director Ms. Angela Aneke Independent Non-Executive Director Erelu Angela Adebayo Non-Executive Director Dr. Kayode Fasola Non-Executive Director Mr. Abdulqadir J. Bello Non-Executive Director B",Directors list gives designation incl. Independent Non-Executive Director.,yes,board,Hoppi (phase 2)
+uba,2023,uba_2023_c1,BSI-03,BSI,2020,1,12,"BOARD OF DIRECTORS consumer banking services to more than 35 million customers globally. He also chairs Nigeria’s largest quoted conglomerate, Transcorp whose subsidiaries include Transcorp Power, one of the leading producers of electricity in Nigeria and Tran",Profiles of board members pp12-15.,yes,board,Hoppi (phase 2)
+uba,2023,uba_2023_c1,BSI-04,BSI,2020,0,51,… from the Board on 20 September 2023 (2) Appointed to the Board on 3 January 2023 6. Directors’ interests Governance The interest of directors in the Issued share capital of the Bank as recorded in the register of directors’ shareholding and/or as notified by t,not found per director; only appointment/retirement dates of directors who joined or left during the year.,yes,board,Hoppi (phase 2)
+uba,2023,uba_2023_c1,BSI-05,BSI,2014,1,61,"…  2023, the Board met six (6) times. The record of attendance for Board Meetings for the year ended December 31 2023 is presented below: Board Evaluation Number Number of Business Review Director of Meet- Meetings Deloitte & Touché conducted the annual evaluati",,yes,board,Hoppi (phase 2)
+uba,2023,uba_2023_c1,BSI-06,BSI,2013,1,60,"… ective January 1, 2020. UBA Plc is also female Directors on the Board, constituting 50.0% of on the Premium Board of NGX, a listing segment for the the Board. This demonstrates the Board’s commitment elite group of issuers that meet the Nigerian Exchange’s tow",,yes,board,Hoppi (phase 2)
+uba,2023,uba_2023_c1,BSI-07,BSI,2020,1,61,"… footprint, Committee, provided suitable induction programs for Executive Management presented regular updates Information Investor new members of the Board, and for existing members, on the performance of these entities to the BAGC continuous/ongoing training ",,yes,board,Hoppi (phase 2)
+uba,2023,uba_2023_c1,BSI-08,BSI,2006,1,72,… 717800 Fax: +234 1 2717801 The Chairman Report of the Independent Consultants on the Perwww.deloitte.com/ng formance Evaluation of the Board of Directors UBA Group 2024 02 February PLC 57 Marina Road Deloitte & Touche has performed the annual evaluation of the,Consultant report pages have overlapping text layers.,yes,board,Hoppi (phase 2)
+uba,2023,uba_2023_c1,BSI-09,BSI,2006,1,61,"… ility Mr. Abdulqadir J. Bello (FCA) 6 6 requirements of the extant Codes of Corporate Governance Ms. Aisha Hassan Baba, OON 6 6 in terms of its structure, composition, procedures and Mrs. Caroline Anyanwu 6 6 responsibilities during the 2023 financial year. Ke",Deloitte evaluation confirmed Board complied with extant Codes.,yes,board,Hoppi (phase 2)
+uba,2023,uba_2023_c1,BCM-01,BCM,2014,1,63,"…  & remuneration of Directors, and Board/Board Committees statutory notices and information are communicated Inductions and Trainings. The Committee also approves the to the shareholders regularly. The Bank ensures Human Resources and Governance Policies for th",,yes,board,Hoppi (phase 2)
+uba,2023,uba_2023_c1,BCM-02,BCM,2006,1,63,"…  quarter. The Board Credit Committee 1. Board Audit and Governance Committee was set up to assist the Board of Directors to discharge its responsibility to exercise due care, diligence and skill 2. Board Credit Committee to oversee, direct and review the manag",,yes,audit,Hoppi (phase 2)
+uba,2023,uba_2023_c1,BCM-03,BCM,2006,1,64,"… hairman b. Mrs. Owanari Duke – Member 3 Board Risk Management Committee As of December 31 2023, the Board Risk Management Committee comprised the following Directors: 1. Mrs. Caroline Anyanwu – Chairman 2. Ms. Angela Aneke – Member 3. Mr. Abdulqadir Bello – Me",,yes,risk,Hoppi (phase 2)
+uba,2023,uba_2023_c1,BCM-04,BCM,2014,1,63,"… nsibility for D. Shareholder Rights the nomination of Directors, Board composition, nomination of Directors for appointment to the Boards of Subsidiaries, The Board of UBA Plc has always placed considerable recruitment, promotion, redeployment and disengagemen",Board Audit and Governance Committee responsible for nomination of Directors and governance.,yes,board,Hoppi (phase 2)
+uba,2023,uba_2023_c1,BCM-05,BCM,2006,1,63,"… ted. Notice of meetings and all other & remuneration of Directors, and Board/Board Committees statutory notices and information are communicated Inductions and Trainings. The Committee also approves the to the shareholders regularly. The Bank ensures Human Res",,yes,remuneration,Hoppi (phase 2)
+uba,2023,uba_2023_c1,BCM-06,BCM,2006,1,63,"… he back cover of this Annual Report. 2. Board Credit Committee The Board Credit Committee is responsible for approval E. Board Committees of credit facilities in the Bank. The Board Committee also The Board of UBA Plc has the following Committees, recommends c",,yes,risk,Hoppi (phase 2)
+uba,2023,uba_2023_c1,OWN-01,OWN,2009,1,52,"… AL 277,361 100.00 34,199,421,366 100 8. Substantial interest in shares: shareholding of 5% and above According to the Register of Shareholders as at 31 December, 2023, no shareholder held more than 5% of the share capital of the Bank except the following; Shar",,no,,Hoppi (phase 2)
+uba,2023,uba_2023_c1,OWN-02,OWN,2009,1,51,… inted to the Board on 3 January 2023 6. Directors’ interests Governance The interest of directors in the Issued share capital of the Bank as recorded in the register of directors’ shareholding and/or as notified by the directors for the purpose of Sections 275,,no,,Hoppi (phase 2)
+uba,2023,uba_2023_c1,OWN-03,OWN,2015,1,52,"… ce Limited 231,086,468 2,347,387,243 7. Analysis of shareholding The details of shareholding of the Bank as at 31 December, 2023 is as stated below; Headline Shareholders Holdings Cumulative Count Aggregate Cumulative ""Aggregate Range Count Count (%) Holdings ",,no,,Hoppi (phase 2)
+uba,2023,uba_2023_c1,OWN-04,OWN,2014,1,63,… ts in the Group. The Group maintains an Investor Relations Unit which 1. Ms. Angela Aneke – Chairman routinely attends to shareholders’ enquiries and ensures that shareholders’ views are appropriately escalated to 2. Mrs. Owanari Duke – Member the Management a,,yes,stakeholder,Hoppi (phase 2)
+uba,2023,uba_2023_c1,REM-01,REM,2014,1,66,… litation (Misc Provisions) Act 2022. I. Directors’ Compensation Package Type Description Timing Basic salary Fixed This is part of gross salary package for Executive Directors only Paid monthly during the financial year It reflects the banking industry competi,,yes,remuneration,Hoppi (phase 2)
+uba,2023,uba_2023_c1,REM-02,REM,2014,1,66,…  fees Fixed This is paid bi-annually to Non-Executive Directors only Paid bi-annually Sitting allowances Fixed Sitting allowances are paid to the Non-Executive Directors Paid after each meeting. only for attending Board and Board Committee meetings. 66 UNITED ,,yes,remuneration,Hoppi (phase 2)
+uba,2023,uba_2023_c1,REM-03,REM,2012,1,242,"… Dec. 2023 Dec. 2022 Dec. 2023 Dec. 2022 Remuneration paid to the Group's Directors was: Fees and sitting allowances 493 497 493 497 Executive compensation 1,335 457 1,335 457 Defined contribution plan 33 14 33 14 1,861 968 1,861 968 Fees and other emoluments d",,yes,remuneration,Hoppi (phase 2)
+uba,2023,uba_2023_c1,REM-04,REM,2020,1,66,… kage and the extent to which the Bank’s objectives have been met for the financial year 13th month salary Fixed This is part of gross salary package for Executive Directors only Paid in a month during the financial year It reflects the banking industry competi,,yes,remuneration,Hoppi (phase 2)
+uba,2023,uba_2023_c1,RSK-01,RSK,2006,1,62,"…  the CBN Corporate C. Risk Management & Control Environment Governance Guidelines for Commercial, Merchant, Non- The Group has consistently improved its internal Interest, and Payment Service Banks (CBN CG Guidelines control environment to ensure financial int",,yes,risk,Hoppi (phase 2)
+uba,2023,uba_2023_c1,RSK-02,RSK,2012,1,64,"… isk management strategies, policies and risk tolerance for the Board’s approval; to review management’s periodic reports on risk exposure, risk portfolio composition and risk management activities; and to consider and examine such other matters as the Board re",,yes,risk,Hoppi (phase 2)
+uba,2023,uba_2023_c1,RSK-03,RSK,2009,1,71,"Corporate Profile Statement of Corporate Responsibility Business Review Strategy & STATEMENT OF CORPORATE RESPONSIBILITY FOR THE FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 DECEMBER, 2023 In line with the provision of Section 405 of the Companies and Allied Mat",,yes,risk,Hoppi (phase 2)
+uba,2023,uba_2023_c1,RSK-04,RSK,2012,1,172,"…  1,690,930 Capital ratios Risk Weighted Capital Adequacy Ratio 32.6% 29.6% 28.5% 21.9% 5.3 Capital allocation The allocation of capital between specific operations and activities is to a large extent, driven by optimisation of the return achieved on the capita",,yes,risk,Hoppi (phase 2)
+uba,2023,uba_2023_c1,RSK-05,RSK,2014,1,57,"19. Report on Fraud and Forgeries for the year ended 31 December 2023 Corporate Profile Jan - Dec 2023 Attempted Amount Involved Actual Loss S/N Category Frequency % Loss (N’M) (N’M) 1 Electronic Fraud 55279 6,425.00 707.50 11% 2 Cash Theft/Suppression 28 13.7",,no,,Hoppi (phase 2)
+uba,2023,uba_2023_c1,RSK-06,RSK,2014,1,126,… es using automated loss reporting tool. Business Continuity Management (BCM) – The Bank is BCMS ISO 22301 certified and in compliance with the re- quirements of the standard. The Bank has developed and maintains robust business continuity plan that protect sta,,yes,risk,Hoppi (phase 2)
+uba,2023,uba_2023_c1,AUD-01,AUD,2009,1,194,"…  Bank charges 22,887 6,329 10,824 1,050 Auditors' remuneration 2,563 1,225 436 352 Training and human capital development 6,458 3,907 1,474 1,109 Penalties 110 1,142 - - Loan recovery expenses 1,125 542 1,111 537 Directors' fees 101 72 101 72 372,232 209,885 2",Auditor EY named p62; auditors remuneration p194.,yes,audit,Hoppi (phase 2)
+uba,2023,uba_2023_c1,AUD-02,AUD,2006,1,62,… . Financial Reporting i. The 2023 Group Risk Based Internal Audit Plan The Board has presented a balanced assessment of the was considered by the BAGC and approved by the Company’s position and prospects. The Board is mindful Board for the financial year. of i,Group Risk Based Internal Audit Plan approved by the Board; Audit Transformation Plan presented to BAGC.,yes,audit,Hoppi (phase 2)
+uba,2023,uba_2023_c1,AUD-03,AUD,2009,1,69,"Corporate Profile Report of the Statutory Audit Committee Business Review Strategy & REPORT OF THE STATUTORY AUDIT COMMITTEE FOR THE YEAR ENDED 31 DECEMBER, 2023 & Responsibility Sustainability To members of United Bank for Africa Plc In accordance with the pr",,yes,audit,Hoppi (phase 2)
+uba,2023,uba_2023_c1,AUD-04,AUD,2016,1,82,"… ate to provide a basis for our opinion. Key Audit Matters Key audit matters are those matters that, in our professional judgement, were of most significance in our audit of the consolidated and separate financial statements of the current period. These matters",,yes,audit,Hoppi (phase 2)
+uba,2023,uba_2023_c1,RPT-01,RPT,2015,1,267,… The Group”) be and are hereby granted a General Mandate in respect of all recurrent transactions en- tered with a related party or interested person provided such transac- tions are of a revenue or trading nature or are necessary for the Compa- ny’s day-to-day,NGX related party general mandate in proxy form notes.,yes,related_party_conflicts,Hoppi (phase 2)
+uba,2023,uba_2023_c1,RPT-02,RPT,2012,1,237,… For the year ended 31 December 2023 44. RELATED PARTIES AND INSIDER RELATED CREDITS United Bank for Africa Plc (UBA Plc) is the ultimate parent/controlling party of the Group. The shares of UBA Plc are listed on the Nigerian Business Review Stock Exchange and ,,yes,related_party_conflicts,Hoppi (phase 2)
+uba,2023,uba_2023_c1,RPT-03,RPT,2009,1,69,"… ated February 18, 2004 on Disclosure of Insider-Related Credits in Financial Statements”, we reviewed the insider-related credits of the Bank and found them to be as analysed in the Interim Consolidated & Separate Financial Statements for the year ended 31 Dec",,yes,related_party_conflicts,Hoppi (phase 2)
+uba,2023,uba_2023_c1,FIN-01,FIN,2012,1,139,… NTINUED 4.2 Credit risk - Continued (c) Credit Quality Business Review Strategy & The Group manages the credit quality of its financial assets using internal credit ratings. It is the Group’s policy to maintain accurate and consistent risk ratings across the c,,no,,Hoppi (phase 2)
+uba,2023,uba_2023_c1,FIN-02,FIN,2012,1,133,"…  monitors concentrations of credit risk by sector, geographic location and industry. Concentration by location for loans and advances is measured based on the location of the Group entity holding the asset, which has a high correlation with the location of the",,no,,Hoppi (phase 2)
+uba,2023,uba_2023_c1,FIN-03,FIN,2012,1,151,"… ial liabilities and on the basis of the earliest possible contractual maturity. The Gross nominal inflow/outflow disclosed in the table is the contractual, undiscounted cash flows on the financial liabilities or commitments, except for derivatives assets and l",,no,,Hoppi (phase 2)
+uba,2023,uba_2023_c1,FIN-04,FIN,2012,1,164,… 4 Market risk - Continued Interest rate sensitivity analysis of floating rate financial instruments The tables below shows the impact of interest rate changes (increase / decrease) on the Group’s floating-rate financial instru- ment portfolios and the effect o,,no,,Hoppi (phase 2)
+uba,2023,uba_2023_c1,FIN-05,FIN,2018,1,139,…  categorized as follows: Sustainability Stage 1 Loans and Advances: These are loans and advances that have not deteriorated significantly in credit quality since initial recognition or that have low credit risk (where the optional simplification is applied) at,,no,,Hoppi (phase 2)
+uba,2023,uba_2023_c1,FIN-06,FIN,2014,1,246,"… her operating expenses” in note 19. 48. COMPLIANCE WITH BANKING REGULATIONS For the reporing date, the bank did not incur any penalty from the Central Bank of Nigeria. 49. EVENTS AFTER THE REPORTING DATE There were no events after the reporting date that could",,no,,Hoppi (phase 2)
+uba,2023,uba_2023_c1,ESG-01,ESG,2013,1,40,"Sustainability and Responsibility Scope of Report Executive Management Committee This report highlights UBA’s sustainability strategy, activities, The Executive Management Committee (EMC) supports and programmes during the 2023 financial year. It presents the ",,no,,Hoppi (phase 2)
+uba,2023,uba_2023_c1,ESG-02,ESG,2013,1,40,… Board of Directors and Board Committees Environmental and Social Risk management team The Board of Directors has oversight function over the ESG governance of the group. The board sets the strategic The Environmental and social risk management team is directio,ESRM team described; same level as FY2025 pilot.,no,,Hoppi (phase 2)
+uba,2023,uba_2023_c1,ESG-03,ESG,2009,1,54,"… tails of the employee demographics; (a) Staff distribution by gender for the year ended 31 December 2023 Description Gender Head Count % of Total Male 5,438 54% Group Female 4,569 46% Total 10,007 100% Male 3,123 53% Bank Female 2,819 47% Total 5,942 100% Aver",,no,,Hoppi (phase 2)
+uba,2023,uba_2023_c1,ESG-04,ESG,,1,32,"… cy rates by at least 100bps in 2023. on climate change. As a sustainable business, it is our respon- sibility to reduce our carbon emissions as swiftly as possible, Currency volatility also marked the year, with the Zambian meeting our target of reaching net-z",,no,,Hoppi (phase 2)
+uba,2023,uba_2023_c1,ESG-05,ESG,2009,1,53,"…  review. Business Review Strategy & 11. Donations As a part of our commitment to the development of host communities, the environment and broader economy within which we operate, across the Group, a total of N608,416,109.51 (Six hundred and eight million four ",,yes,stakeholder,Hoppi (phase 2)
+uba,2023,uba_2023_c1,ETH-01,ETH,2006,1,59,"… s are available at all our branches 7. Whistleblowing platform for customers to provide feedback and suggestions to & Responsibility Sustainability improve service 8. Ombudsman Once received, feedback is reviewed, and actionable insight shared with the relevan",,no,,Hoppi (phase 2)
+uba,2023,uba_2023_c1,ETH-02,ETH,2014,0,59,"… s are available at all our branches 7. Whistleblowing platform for customers to provide feedback and suggestions to & Responsibility Sustainability improve service 8. Ombudsman Once received, feedback is reviewed, and actionable insight shared with the relevan",not found; no whistleblowing statistics.,no,,Hoppi (phase 2)
+uba,2023,uba_2023_c1,ETH-03,ETH,2006,1,67,… e 2023 Code of Professional The Code of Professional Conduct and Ethics course is designed to serve • Elumelu Tony Information Conduct & Ethics Attestation as a gudeline to the standards that should govern all employee deelings • Alawuba Oliver Investor for Bo,Board directors listed as attending Code of Professional Conduct & Ethics attestation; same treatment as FY2025 pilot.,yes,related_party_conflicts,Hoppi (phase 2)
+uba,2023,uba_2023_c1,ETH-04,ETH,2015,1,246,"… ave not been adjusted or disclosed. 50. SECURITIES TRADING POLICY In compliance with Rule 17.15 Disclosure of Dealings in Issuers’ Shares, Rulebook of the Exchange 2015 (Issuers Rule)United Bank for Africa Plc maintains a Security Trading Policy which guides D",,no,,Hoppi (phase 2)
+uba,2023,uba_2023_c1,ETH-05,ETH,2011,1,56,… ce as External Auditors of UBA Plc. 18. Disclosure of Customer Complaints in the Financial Statements for the year ended 31 December 2023 Amount Amount Amount Amount Amount Amount claimed Number Refunded Claimed Refunded Refunded Refunded Description (N’Millio,,yes,stakeholder,Hoppi (phase 2)
+uba,2024,uba_2024_c0,BSI-01,BSI,2006,1,43,"Directors’ Report | continued 5. DIRECTORS Governance Name Designation Mr. Tony Elumelu, CFR Chairman Mrs. Owanari Duke [1] Independent Non-Executive Director Ms. Angela Aneke Independent Non-Executive Director Erelu Angela Adebayo Non-Executive Director Dr. K",,yes,board,Hoppi (phase 2)
+uba,2024,uba_2024_c0,BSI-02,BSI,2006,1,43,"… elu, CFR Chairman Mrs. Owanari Duke [1] Independent Non-Executive Director Ms. Angela Aneke Independent Non-Executive Director Erelu Angela Adebayo Non-Executive Director Dr. Kayode Fasola [2] Non-Executive Director Mr. Abdulqadir J. Bello Non-Executive Direct",Directors list gives designation incl. Independent Non-Executive Director.,yes,board,Hoppi (phase 2)
+uba,2024,uba_2024_c0,BSI-03,BSI,2020,1,16,"… D EXECUTIVE MANAGEMENT T ony O. Elumelu is an African investor and philanthropist, and one of the world’s most prominent voices on Africa’s transformation agenda. He is the founder and Chairman of Heirs Holdings, his family-owned investment company, which inve",Profiles of board members pp16-21.,yes,board,Hoppi (phase 2)
+uba,2024,uba_2024_c0,BSI-04,BSI,2020,0,43,"… rom the Board on September 30, 2024 [3] Appointed to the Board on April 30, 2024 [4] Appointed to the Board on October 17, 2024 [5] Appointed to the Board on October 1, 2024 6. DIRECTORS’ INTERESTS The interest of directors in the Issued share capital of the B","not found per director; only appointment dates of directors appointed/retired during the year. Searched appointed, tenure.",yes,board,Hoppi (phase 2)
+uba,2024,uba_2024_c0,BSI-05,BSI,2014,1,53,"Corporate Governance | continued Number of Number of Board of Directors of UBA Plc for the year ended December Governance Director Meetings Meetings 31, 2024 in compliance with CBN Corporate Governance Held Attended Guidelines for Commercial, Merchant, Non-Int",,yes,board,Hoppi (phase 2)
+uba,2024,uba_2024_c0,BSI-06,BSI,2013,1,52,"… vernance Guidelines 31, 2024, there are seven (7) female Directors on the Board, For Commercial, Merchant, Non-Interest And Payment constituting 46.67% of the Board. This demonstrates the Service Banks In Nigeria 2023 issued by the Central Bank of Board’s comm",,yes,board,Hoppi (phase 2)
+uba,2024,uba_2024_c0,BSI-07,BSI,2020,1,53,"… trols, and Committee, provided suitable induction programs for new/for audit activities. existing members, continuous/ongoing training as determined Internal Audit by the Board Audit, Governance, Nomination & Remuneration Committee. The training for Board memb",,yes,board,Hoppi (phase 2)
+uba,2024,uba_2024_c0,BSI-08,BSI,2006,1,66,"…  Lagos Island Lagos, Nigeria. Dear Sir, Report of the Independent Consultants on the Performance Evaluation of the Board of Directors of United Bank for Africa Plc Deloitte & Touche has performed the annual evaluation of the Board of Directors of UBA Plc for t",,yes,board,Hoppi (phase 2)
+uba,2024,uba_2024_c0,BSI-09,BSI,2006,1,53,"…  that Ugochukwu Nwaghodoh 8 8 the Board complied with the requirements of the extant Alex Alozie 8 8 Codes of Corporate Governance in terms of its structure, procedures and responsibilities during the 2024 financial Sola Yomi-Ajayi 8 8 year. Key Board function",Deloitte evaluation confirmed Board complied with extant Codes.,yes,board,Hoppi (phase 2)
+uba,2024,uba_2024_c0,BCM-01,BCM,2014,1,55,"Corporate Governance | continued E. Board Committees Board Audit and Governance Committee Meetings* Governance The Board of UBA has the following Committees, namely: Members Number of Number of 1. Board Audit, Governance, Nomination and Meetings Meetings Held ",,yes,board,Hoppi (phase 2)
+uba,2024,uba_2024_c0,BCM-02,BCM,2006,1,55,"… 13 Mrs. Aisha Hassan 13 13 Baba, OON 1. Board Audit, Governance, Nomination and Remuneration Committee Dr. Kayode Fasola [2] 13 10 Mr. Abdulqadir J. Bello 13 0 The Board Audit, Governance, Nomination and Remuneration [3] Committee is a Committee of the Board o",,yes,audit,Hoppi (phase 2)
+uba,2024,uba_2024_c0,BCM-03,BCM,2006,1,56,"Corporate Governance | continued 3. Board Risk Management Committee 4. Finance, Operations & Technology Committee As of December 31, 2024, the Board Risk Management The purpose of the Finance, Operations & Technology Committee comprised the following Directors",,yes,risk,Hoppi (phase 2)
+uba,2024,uba_2024_c0,BCM-04,BCM,2014,1,55,"… ponsible for approval of credit for the nomination of Directors, Board Composition, facilities in the Group. The Board Committee also recommends credit nomination of Directors for appointment to the Boards of facilities to the Board for approval. It reviews al",BAGNRC responsible for nomination of Directors and governance.,yes,board,Hoppi (phase 2)
+uba,2024,uba_2024_c0,BCM-05,BCM,2006,1,55,"… igence and skill to oversee, oversight, compensation & remuneration of Directors, and direct and review the management of the credit portfolio of the Board/Board Committees Inductions and Trainings. The Group. Its terms of reference include determining and set",,yes,remuneration,Hoppi (phase 2)
+uba,2024,uba_2024_c0,BCM-06,BCM,2006,1,55,"… Held Attended Remuneration Committee 2. Board Credit Committee Ms. Angela Aneke 13 13 3. Board Risk Management Committee Mrs. Owanari Duke 13 12 [1] 4. Finance, Operations & Technology Committee Erelu Angela Adebayo 13 13 Mrs. Aisha Hassan 13 13 Baba, OON 1. B",,yes,risk,Hoppi (phase 2)
+uba,2024,uba_2024_c0,OWN-01,OWN,2009,1,44,"… TOTAL 287,434 100 34,199,421,366 100 8. SUBSTANTIAL INTEREST IN SHARES: SHAREHOLDING OF 5% AND ABOVE According to the Register of Shareholders as at 31 December, 2024, no shareholder held more than 5% of the share capital of the Bank except the following: Shar",,no,,Hoppi (phase 2)
+uba,2024,uba_2024_c0,OWN-02,OWN,2009,1,43,"… nted to the Board on October 1, 2024 6. DIRECTORS’ INTERESTS The interest of directors in the Issued share capital of the Bank as recorded in the register of directors’ shareholding and/ or as notified by the directors for the purpose of Sections 275 and 276 o",,no,,Hoppi (phase 2)
+uba,2024,uba_2024_c0,OWN-03,OWN,2015,1,44,"… Nnorom Vine Foods Limited 26,352,236 7. ANALYSIS OF SHAREHOLDING The details of shareholding of the Bank as at 31 December, 2024 is as stated below; Headline Shareholders Holdings Cumulative Count Aggregate Cumulative ""Aggregate Range Count Count (%) Holdings ",,no,,Hoppi (phase 2)
+uba,2024,uba_2024_c0,OWN-04,OWN,2014,1,54,… ancial Reporting The Group maintains an Investor Relations Unit which routinely The Board has presented a balanced assessment of the attends to shareholders’ enquiries and ensures that shareholders’ Company’s position and prospects. The Board is mindful of vie,,yes,stakeholder,Hoppi (phase 2)
+uba,2024,uba_2024_c0,REM-01,REM,2014,1,59,"… t the Transcorp Hilton Hotel, Abuja. I. Directors’ Compensation Package Type Description Timing This is part of gross salary package for Executive Directors only Paid monthly It reflects the banking industry competitive Basic salary Fixed during the remunerati","Directors compensation table (basic salary, fees, sitting allowances).",yes,remuneration,Hoppi (phase 2)
+uba,2024,uba_2024_c0,REM-02,REM,2014,1,59,… ncial year Directors fees Fixed This is paid biannually to Non-Executive Directors only Paid biannually Sitting allowances are paid to the Non-Executive Paid after each Sitting allowances Fixed Directors only for attending Board and Board meeting Committee mee,Directors fees stated as paid to NEDs only.,yes,remuneration,Hoppi (phase 2)
+uba,2024,uba_2024_c0,REM-03,REM,2012,1,231,"… Dec. 2024 Dec. 2023 Dec. 2024 Dec. 2023 Remuneration paid to the Group's Directors was: Fees and sitting allowances 571 493 571 493 Executive compensation 891 1,335 891 1,335 Defined contribution plan 32 33 32 33 1,495 1,861 1,495 1,861 Fees and other emolumen",,yes,remuneration,Hoppi (phase 2)
+uba,2024,uba_2024_c0,REM-04,REM,2020,1,59,… ent to which the financial year Group’s objectives have been met for the financial year. This is part of gross salary package for Executive Directors only Paid in a month It reflects the banking industry competitive 13th Month Salary Fixed during the remunerat,Basic salary reflects extent to which Group objectives met; same as FY2025 pilot treatment.,yes,remuneration,Hoppi (phase 2)
+uba,2024,uba_2024_c0,RSK-01,RSK,2006,1,54,… The Group has consistently improved its internal control environment to ensure financial integrity and effective The Report of the Board Evaluation Consultants on the management of risks. The Board ensured that the Group has Performance Evaluation of the Board,,yes,risk,Hoppi (phase 2)
+uba,2024,uba_2024_c0,RSK-02,RSK,2012,1,56,"… isk management strategies, policies and risk tolerance for the Board’s approval; to review management’s 6. Mr. Oliver Alawuba – Member periodic reports on risk exposure, risk portfolio composition 7. Mr. Ugochukwu Nwaghodoh – Member and risk management activit",,yes,risk,Hoppi (phase 2)
+uba,2024,uba_2024_c0,RSK-03,RSK,2009,1,65,"Governance Statement of Corporate Responsibility STATEMENT OF CORPORATE RESPONSIBILITY FOR THE FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 DECEMBER 2024 In line with the provision of Section 405 of the Companies and Allied Matters Act (CAMA) 2020, we have revie",MD and ED Finance certification of financial statements and internal controls.,yes,risk,Hoppi (phase 2)
+uba,2024,uba_2024_c0,RSK-04,RSK,2012,1,164,"…  3,074,259 Capital ratios Risk Weighted Capital Adequacy Ratio 31.0% 32.6% 24.6% 28.5% 5.3 Capital allocation The allocation of capital between specific operations and activities is to a large extent, driven by optimisation of the return achieved on the capita",,yes,risk,Hoppi (phase 2)
+uba,2024,uba_2024_c0,RSK-05,RSK,2014,1,49,"Directors’ Report | continued 19. REPORT ON FRAUD AND FORGERIES FOR THE YEAR ENDED 31 DECEMBER 2024 Governance January - December 2024 Amount Category Frequency Actual Loss (N'M) % Loss Involved (N'M) Electronic Fraud 29,322 4,493 805 18% Cash Theft/Suppressio",,no,,Hoppi (phase 2)
+uba,2024,uba_2024_c0,RSK-06,RSK,2014,1,118,… es using automated loss reporting tool. Business Continuity Management (BCM) – The Bank is BCMS ISO 22301 certified and in compliance with the re- quirements of the standard. The Bank has developed and maintains robust business continuity plan that protect sta,,yes,risk,Hoppi (phase 2)
+uba,2024,uba_2024_c0,AUD-01,AUD,2009,1,185,"… Bank charges 34,763 22,887 4,528 10,824 Auditors' remuneration 3,963 2,563 469 436 Training and human capital development 10,418 6,458 2,904 1,474 Penalties 400 110 150 - Loan recovery expenses 2,211 1,125 1,844 1,111 Directors' fees 703 101 571 101 Loss on di",Auditor EY named p54; auditors remuneration p185.,yes,audit,Hoppi (phase 2)
+uba,2024,uba_2024_c0,AUD-02,AUD,2006,1,53,"… ing of the year with the annual budget. independent assessment of the Internal Audit function was conducted by external evaluators (Deloitte) during the 2024 As stipulated in the Board Governance & Board Committees Financial Year. Governance Charter, the Board",Internal audit function referenced with Chief Internal Auditor reporting to BRMC/BAGNRC and external assessment by Deloitte.,yes,audit,Hoppi (phase 2)
+uba,2024,uba_2024_c0,AUD-03,AUD,2009,1,63,Governance Report of the Statutory Audit Committee REPORT OF THE STATUTORY AUDIT COMMITTEE FOR THE YEAR ENDED 31 DECEMBER 2024 To members of United Bank for Africa Plc In accordance with the provision of Section 404[7] of the Companies and Allied Matters Act o,,yes,audit,Hoppi (phase 2)
+uba,2024,uba_2024_c0,AUD-04,AUD,2016,1,76,"… ate to provide a basis for our opinion. Key Audit Matters Key audit matters are those matters that, in our professional judgement, were of most significance in our audit of the consolidated and separate financial statements of the current period. These matters",check,yes,audit,Hoppi (phase 2)
+uba,2024,uba_2024_c0,RPT-01,RPT,2015,0,254,… mbers of the Statutory Audit Committee. SPECIAL BUSINESS 8. To fix the remuneration of Non-Executive Directors. NOTES 1. Proxy A member entitled to attend and vote at the Annual General Meeting is also entitled to appoint a proxy to attend and vote in his/her ,"not found; AGM notice and proxy form have no related party general mandate; searched related party policy, mandate, arm.s length, interest in contracts.",yes,related_party_conflicts,Hoppi (phase 2)
+uba,2024,uba_2024_c0,RPT-02,RPT,2012,1,226,… For the year ended 31 December 2024 42. RELATED PARTIES AND INSIDER RELATED CREDITS United Bank for Africa Plc (UBA Plc) is the ultimate parent/controlling party of the Group. The shares of UBA Plc are listed on the Nigerian Stock Exchange and held by widely v,,yes,related_party_conflicts,Hoppi (phase 2)
+uba,2024,uba_2024_c0,RPT-03,RPT,2009,1,63,"… ted February 18, 2004 on “Disclosure of Insider-Related Credits in Financial Statements”, we reviewed the insider-related credits of the Bank and found them to be as analysed in the Consolidated & Separate Financial Statements for the year ended 31 December 20",,yes,related_party_conflicts,Hoppi (phase 2)
+uba,2024,uba_2024_c0,FIN-01,FIN,2012,1,131,… NTINUED 4.2 Credit risk - Continued (c) Credit Quality The Group manages the credit quality of its financial assets using internal credit ratings. It is the Group’s policy to maintain accurate and consistent risk ratings across the credit portfolio. This facil,,no,,Hoppi (phase 2)
+uba,2024,uba_2024_c0,FIN-02,FIN,2012,1,125,"…  monitors concentrations of credit risk by sector, geographic location and industry. Concentration by location for loans and advances is measured based on the location of the Group entity holding the asset, which has a high correlation with the location of the",,no,,Hoppi (phase 2)
+uba,2024,uba_2024_c0,FIN-03,FIN,2012,1,143,"… ial liabilities and on the basis of the earliest possible contractual maturity. The Gross nominal inflow/outflow disclosed in the table is the contractual, undiscounted cash flows on the financial liabilities or commitments, except for derivatives assets and l",,no,,Hoppi (phase 2)
+uba,2024,uba_2024_c0,FIN-04,FIN,2012,1,156,… 4 Market risk - Continued Interest rate sensitivity analysis of floating rate financial instruments The tables below shows the impact of interest rate changes (increase / decrease) on the Group’s floating-rate financial instrument portfolios and the effect on ,,no,,Hoppi (phase 2)
+uba,2024,uba_2024_c0,FIN-05,FIN,2018,1,131,… nd advances are categorized as follows: Stage 1 Loans and Advances: These are loans and advances that have not deteriorated significantly in credit quality since initial recognition or that have low credit risk (where the optional simplification is applied) at,,no,,Hoppi (phase 2)
+uba,2024,uba_2024_c0,FIN-06,FIN,2014,1,236,"… For the year ended 31 December 2024 47. COMPLIANCE WITH BANKING REGULATIONS During the year, the bank incurred the following penalties from Central Bank of Nigeria for various contraventions: In millions Description Amount of Nigerian Naira 1 Late Rendition of",,no,,Hoppi (phase 2)
+uba,2024,uba_2024_c0,ESG-01,ESG,2013,1,32,"Abridged Sustainability and Responsibility Report Scope of Report functions, particularly in the implementation of the Group’s ESG strategies and initiatives. Also, the EMC is responsible for This report highlights UBA’s sustainability strategy, activities, mo",,no,,Hoppi (phase 2)
+uba,2024,uba_2024_c0,ESG-02,ESG,2013,1,33,"… osure to transition risk sectors on the environmental and social risk of our debt financing to and we have made assessment of E&S risks the first point facilitate the reduction of our emission contribution. Based in our credit assessment process. on this, 100%",,no,,Hoppi (phase 2)
+uba,2024,uba_2024_c0,ESG-03,ESG,2009,1,46,"… tails of the employee demographics; (a) Staff distribution by gender for the year ended 31 December 2024 Description Gender Head Count % of Total Male 5,007 54% Group Female 4,316 46% Total 9,323 100% Male 2,784 52% Bank Female 2,583 48% Total 5,367 100% Avera",,no,,Hoppi (phase 2)
+uba,2024,uba_2024_c0,ESG-04,ESG,,1,33,"… business, which include: In relation to climate change, we consciously ensure minimum • Measuring Our Risks: We have established a way of contribution to Scope 3 emissions in our financing activities. measuring our greenhouse gas emissions and financed For thi",,no,,Hoppi (phase 2)
+uba,2024,uba_2024_c0,ESG-05,ESG,2009,1,45,"… nk: N1,882,540,241.00) was given out as donations and charitable contributions for the year ended 31 December 2024 (FY2023: Group-N608mn, Bank-N496mn), through The UBA Foundation. The Group sets aside 1% of its annual Profit Before Taxation (PBT) for CSR throu",,yes,stakeholder,Hoppi (phase 2)
+uba,2024,uba_2024_c0,ETH-01,ETH,2006,1,51,"… tforms Leo (UBA Chatbot) 6. Branches 7. Whistleblowing platform Log and track a complaint via Leo. Available on WhatsApp. Facebook Messenger and Apple Business Chat 8. Ombudsman Suggestion/Complaint Box Once received, feedback is reviewed and actionable insigh",Whistleblowing platform listed as feedback channel; same treatment as FY2025 pilot.,no,,Hoppi (phase 2)
+uba,2024,uba_2024_c0,ETH-02,ETH,2014,0,51,"… tforms Leo (UBA Chatbot) 6. Branches 7. Whistleblowing platform Log and track a complaint via Leo. Available on WhatsApp. Facebook Messenger and Apple Business Chat 8. Ombudsman Suggestion/Complaint Box Once received, feedback is reviewed and actionable insigh",not found; no whistleblowing statistics. Searched whistle.,no,,Hoppi (phase 2)
+uba,2024,uba_2024_c0,ETH-03,ETH,2006,1,60,… s 2024 Code of Professional The Code of Professional Conduct and Ethics course • Elumelu Tony Conduct & Ethics Attestation is designed to serve as a gudeline to the standards • Alawuba Oliver for Board that should govern all employee deelings with • Muyiwa Aki,Board directors listed as attending Code of Professional Conduct & Ethics attestation; same treatment as FY2025 pilot.,yes,related_party_conflicts,Hoppi (phase 2)
+uba,2024,uba_2024_c0,ETH-04,ETH,2015,1,236,"… ave not been adjusted or disclosed. 49. SECURITIES TRADING POLICY In compliance with Rule 17.15 Disclosure of Dealings in Issuers’ Shares, Rulebook of the Exchange 2015 (Issuers Rule) United Bank for Africa Plc maintains a Security Trading Policy which guides ",,no,,Hoppi (phase 2)
+uba,2024,uba_2024_c0,ETH-05,ETH,2011,1,48,…  as External Auditors of UBA Group. 18. DISCLOSURE OF CUSTOMER COMPLAINTS IN THE FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 DECEMBER 2024 Amount Amount Amount Amount Amount Amount Claimed Number Refunded Claimed Refunded Refunded Refunded Description (N'Millio,,yes,stakeholder,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,BSI-01,BSI,2006,1,43,"… Governance 5. DIRECTORS Name Designation Mr. Tony Elumelu, CFR Chairman Ms. Angela Aneke Independent Non-Executive Director Erelu Angela Adebayo Non-Executive Director Mr. Abdulqadir J. Bello Non-Executive Director Ms. Aisha Hassan Baba, OON Independent Non-Executive Direc…",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,yes,board,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,BSI-02,BSI,2006,1,52,"… Directors (which convened as the need arises. As of December 31, 2025, include three (3) Independent Non-Executive Directors), and the Board met eight (8) times. The record of attendance for seven (7) Executive Directors (which include the GMD/CEO). Board Meetings for the p…",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,yes,board,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,BSI-03,BSI,2020,1,18,"…es, Harvard Business School Association of Nigeria (HBSAN) and Ziphii Technologies. Hetty holds a Bachelor of Science degree in Economics and Statistics from the University of Benin, Benin City and a Masters of Business Administration from Enugu State Univ…",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,yes,board,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,BSI-04,BSI,2020,0,53,"… (4) into five (5) distinct Board Committees namely the BAGNRC, BCC, BRMC, *The Directors tenure expired December 31, 2025 F&GPC and the BOTC. The Board is responsible for Strategic Direction, Policy Making, Decision Making and Oversight. The Board is al…",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json). Not found per director (only a note that some directors' tenure expired 31 Dec 2025).,yes,board,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,BSI-05,BSI,2014,1,55,"…rs’ enquiries and ensures that shareholders’ views are appropriately escalated to the The record of attendance for Board Audit, Governance, Management and Board on a continuous basis. In addition, Nomination and Remuneration Committee Meetings for shareholders…",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,yes,board,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,BSI-06,BSI,2013,1,52,"…er practice Corporate Governance as stated in the Corporate 31, 2025, there are seven (7) female Directors on the Board, Governance Guidelines For Commercial, Merchant, Non- constituting 46.67% of the Board. This demonstrates the Interest And Payment Servi…",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,yes,board,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,BSI-07,BSI,2020,1,55,"…& remuneration of Directors, and c. Mrs. Caroline Anyanwu - Member Board/Board Committees Inductions and Trainings. The d. Mrs. Henrietta Ugboh – Member Committee also approves the Governance Policies for the Group, recommends the organisation structure to the Boa…",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,yes,board,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,BSI-08,BSI,2006,1,65,"…Chairman United Bank for Africa Plc 57 Marina Road Lagos Island Lagos, Nigeria. Dear Sir, Report of the Independent Consultants on the Performance Evaluation of the Board of Directors of United Bank for Africa Plc Deloitte & Touche has performed the annual evaluation of the Bo…",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,yes,board,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,BSI-09,BSI,2006,1,53,"…he Board Held Attended Evaluation conducted by Deloitte & Touché confirmed that the Board complied with the requirements of the extant Tony O. Elumelu, (CFR) 8 8 Codes of Corporate Governance in terms of its structure, Mr. Oliver Alawuba 8 8 procedures and responsibilit…",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,yes,board,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,BCM-01,BCM,2014,1,55,"…man public, especially as regards the performance, strategy and b. Erelu Angela Adebayo – Member developments in the Group. c. Mr. Abdulqadir J. Bello - Member The Group maintains an Investor Relations Unit which d. Mrs. Aisha Hassan-Baba, OON – …",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,yes,board,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,BCM-02,BCM,2006,1,62,Report of the Statutory Audit Committee FOR THE YEAR ENDED 31 DECEMBER 2025 To members of United Bank for Africa Plc In accordance with the provision of Section 404[7] of the Companies and …,Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,yes,audit,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,BCM-03,BCM,2006,1,151,"…ust system for managing, monitoring and reporting market risk appetite. The Board through Board Risk Management Committee (BRMC) is responsible for the overall governance of market risk as well as defining the terms of reference and delegating responsibilities to both th…",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,yes,risk,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,BCM-04,BCM,2014,1,53,Corporate Governance | continued Governance Number of Number of Service Banks 2023 and Principle 14 of the Nigerian Code Director Meetings Meetings of Corporate Governanc…,Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,yes,board,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,BCM-05,BCM,2006,1,55,"…udit, Governance, as national newspapers. The Group also provides investor Nomination and Remuneration Committee comprised of presentations and other relevant communications that the following Non-Executive Directors: provide requisite information to shareholder…",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,yes,remuneration,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,BCM-06,BCM,2006,1,118,…ation and administration of approved loans. (ii) Credit Risk Governance The Board through Board Credit Committee (BCC) is responsible for the overall governance of credit risk and the man- agement of the credit portfolio of the Group. It reviews and recommends c…,Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,yes,risk,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,OWN-01,OWN,2009,1,44,"…6,175,305 28.89% TOTAL 330,082 100 44,196,175,305 100% 8. SUBSTANTIAL INTEREST IN SHARES: SHAREHOLDING OF 5% AND ABOVE According to the Register of Shareholders as at 31 December, 2025, no shareholder held more than 5% of the share capital of the Bank except the follo…",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,no,,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,OWN-02,OWN,2009,1,43,"…sting requirements of the Nigerian Stock Exchange is as follows: 31-Dec-25 31-Dec-24 Name Direct holding Indirect holding Direct holding Indirect holding Mr. Tony Elumelu, CFR 1,517,654,552 7,181,901,020 194,669,555 2,347,387,243 Mr. Oliver Alawuba 126,4…",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,no,,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,OWN-03,OWN,2015,1,237,"… other insiders and is not aware of any infringement of the policy during the period. 49. FREE FLOAT DECLARATION United Bank for Africa Plc with a free float percentage of 79.33% (and a free float value of N1,365,820,435,956.90 as at 31 December 2025, is complia…",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,no,,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,OWN-04,OWN,2014,1,55,"…ber developments in the Group. c. Mr. Abdulqadir J. Bello - Member The Group maintains an Investor Relations Unit which d. Mrs. Aisha Hassan-Baba, OON – Member routinely attends to shareholders’ enquiries and ensures that shareholders’ views are appropriately esc…",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,yes,stakeholder,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,REM-01,REM,2014,1,60,…extent to which the Bank’s objectives financial year have been met for the financial year Directors fees Fixed This is paid biannually to Non-Executive Directors only Paid biannually Sitting allowances are paid to the Non-Executive Paid after each Sittin…,Carried over from FY2025 pilot (disclosure-index/pilot_rows.json). Remuneration structure table (fixed/variable components) rather than a named policy.,yes,remuneration,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,REM-02,REM,2014,1,188,"…10,418 4,347 2,904 Penalties 923 400 172 150 Loan recovery expenses 1,140 2,211 622 1,844 Directors' fees 1,394 703 1,020 571 Loss on disposal of property and equipment 3 2,759 3 99 - Legal expenses 2 4,070 - 4,070 - 660,930 682,910 395,621 437,841 1. Ban…",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,yes,remuneration,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,REM-03,REM,2012,1,231,"… UBA Mozambique 339 163 UBA Pension 205 67 UBA UK 82 24 UBA Mali 237 117 17,985 6,731 (b) Key management personnel Key management personnel are those persons having authority and responsibility for planning, directing and controlling the activities of UBA Group, d…",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,yes,remuneration,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,REM-04,REM,2020,1,60,…banking industry competitive salary during the package and the extent to which the Bank’s objectives financial year have been met for the financial year This is part of gross salary package for Executive Directors only Paid in a month 13th Month Sala…,Carried over from FY2025 pilot (disclosure-index/pilot_rows.json). Variable pay linked to achievement of objectives (remuneration table); no clawback disclosure found.,yes,remuneration,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,RSK-01,RSK,2006,1,151,… Market Risk Governance The Board of Directors is responsible for determining UBA Group's risk appetite and tolerance limits for all its market risk exposures. Senior management is responsible for supporting the Board in determining market risk appetite…,Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,yes,risk,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,RSK-02,RSK,2012,1,115,"…fice Compliance Group Information Security Credit Risk Recoveries ERM, ESRM & Market Risk Operational Risk Business Internal Management and Remedial Sustainability Management Management Process & Policy Control Management Governance Credit Control Credit M…",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,yes,risk,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,RSK-03,RSK,2009,1,69,Governance Certification of Management’s Assessment on Internal Control over Financial Reporting FOR THE YEAR ENDED 31 DECEMBER 2025 In line with the provision of Section 1.3 of Securities and Exchange Commission’s guidance on implementation of S…,Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,yes,risk,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,RSK-04,RSK,2012,1,166,"…isk-weighted assets 13,881,709 8,309,942 6,302,608 4,853,897 Capital ratios Risk Weighted Capital Adequacy Ratio 23.2% 31.0% 26.2% 24.6% 5.3 Capital allocation The allocation of capital between specific operations and activities is to a large extent, driven by o…",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,yes,risk,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,RSK-05,RSK,2014,1,49,"Directors’ Report | continued Governance 19. REPORT ON FRAUD AND FORGERIES FOR THE YEAR ENDED 31 DECEMBER 2025 January - December 2025 Amount Category Frequency Actual Loss (N'M) % Loss Involved (N'M) Electronic Fraud 26,375…",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,no,,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,RSK-06,RSK,2014,1,116,…nts Reporting – All business functions report losses using automated loss reporting tool. Business Continuity Management (BCM) – The Bank is BCMS ISO 22301 certified and in compliance with the re- quirements of the standard. The Bank has developed and maintai…,Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,yes,risk,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,AUD-01,AUD,2009,1,236,"…te- 1176 0.02 73,108 ments) Group adjustment to opening net -184 - 11,457 asset value 45. NON-AUDIT SERVICES During the year, the Bank’s external auditors (Ernst & Young) rendered the following non-audit service to the Bank: (i) Internal Control over Financi…",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,yes,audit,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,AUD-02,AUD,2006,0,117,…s independently reporting into the Risk management directorate and also reviewed by Group internal audit. 4.4 Group Information Security/Cybersecurity The Bank recognised the importance of managing Cybersecurity Risks as part of its overall business sust…,"Carried over from FY2025 pilot (disclosure-index/pilot_rows.json). Only passing references to Group internal audit; no description of the internal audit function, head or reporting line found in the text layer.",yes,audit,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,AUD-03,AUD,2009,1,62,Report of the Statutory Audit Committee FOR THE YEAR ENDED 31 DECEMBER 2025 To members of United Bank for Africa Plc In accordance with the provision of Section 404[7] of the Companies and …,Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,yes,audit,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,AUD-04,AUD,2016,1,76,[image-only page; verified visually],Carried over from FY2025 pilot (disclosure-index/pilot_rows.json). Auditor's report is an image-only page; KAMs (ECL on loans; derivatives valuation) verified visually on PDF p.76.,yes,audit,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,RPT-01,RPT,2015,1,255,…eting and vote on your behalf instead of the Chairman of the Meeting. entered into with a related party or interested person provided such transactions are of a revenue or trading nature or are necessary for the Company’s day-to-day 5. This proxy will beoperations. This use…,Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,yes,related_party_conflicts,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,RPT-02,RPT,2012,1,231,"…BANK FOR AFRICA PLC Notes to Financial Statements For the year ended 31 December 2025 42. RELATED PARTIES AND INSIDER RELATED CREDITS - CONTINUED (ix) Internal transfer pricing charges from the following subsidiaries are: Dec 2025 Dec 2024 UBA Ghana 2,097…",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,yes,related_party_conflicts,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,RPT-03,RPT,2009,1,62,"…cal practices. (iv) As required by the provisions of the Central Bank of Nigeria circular BSD/1//2004 dated February 18, 2004 on “Disclosure of Insider-Related Credits in Financial Statements”, we reviewed the insider-related credits of the Bank…",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,yes,related_party_conflicts,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,FIN-01,FIN,2012,1,197,"…oans and advances to corporate entities and other organizations Stage 1 - Stage 2 - Life- Stage 3 - In millions of Nigerian Naira 12-month ECL time ECL Lifetime ECL Total Balance, beginning of year 123,074 15,715 62,135 200,924 Impairment charge i…",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,no,,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,FIN-02,FIN,2012,1,115,"…p demands. These are at all times guided by maximum regulatory limit as applicable. (iii) Risk concentration Concentrations arise when a number of counterparties are engaged in similar business activities, or activities in the same geographical region, or ha…",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,no,,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,FIN-03,FIN,2012,1,145,"…s include expected and stressed market conditions as well as Company-specific events. (b) Liquidity ratios The key measure used by the Group for managing liquidity risk is the ratio of net liquid assets to deposits from cus- tomers. For this purpose, net l…",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,no,,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,FIN-04,FIN,2012,1,158,…ded 31 December 2025 4. FINANCIAL RISK MANAGEMENT - CONTINUED 4.4 Market risk - Continued Interest rate sensitivity analysis of floating rate financial instruments The tables below shows the impact of interest rate changes (increase / decrease) on the Group’s float…,Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,no,,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,FIN-05,FIN,2018,1,101,…ence and credit risk mitigation practices requires significant judgment. j. Assessment of significant increase in credit risk The assessment of significant increase in credit risk requires significant judgment. The Bank’s process to assess changes in credit risk is based on …,Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,no,,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,FIN-06,FIN,2014,1,236,"… 46. COMPLIANCE WITH BANKING REGULATIONS During the year, the bank incurred the following penalties from Central Bank of Nigeria for various contraventions: In millions Description Amount of Nigerian Naira 1 Consumer complaint resolved by consumer p…",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,no,,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,ESG-01,ESG,2013,1,31,"… as the Nigerian Sustainable of stakeholders. This pro-active approach aims to manage and Banking Principles (NSBP), Nigerian Stock Exchange respond effectively to sustainability risks and opportunities. Sustainability Disclosure Guidelines, Equator Principl…",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,no,,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,ESG-02,ESG,2013,1,30,"…regard ESG as a shared responsibility, with updates included in quarterly Board meetings. Environmental and Social Risk Management team The Environmental and Social Risk Management (ESRM) Team, Board of Directors and Board Committees led by the ESG Manager, executes th…",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,no,,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,ESG-03,ESG,2009,1,45,"…ficiaries using predetermined allocation keys. 13. EMPLOYMENT AND EMPLOYEES Employment of Physically Challenged Persons The Bank operates a non-discriminatory policy in the consideration of applicants for employment, including those received from physically cha…",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,no,,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,ESG-04,ESG,,1,24,"…nesses, governments, and consumers across regional and international UBA Nigeria recorded Scope 1, 2 and 3 emissions of 39,892.41 markets. Strategic investments in digital payments and cross- tCO₂e, calculated in line with UNFCCC methodology and border tra…",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,no,,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,ESG-05,ESG,2009,1,34,"… safer environment for all. the carbon footprint. This includes promoting green finance • Total CSR donations stood at N1.98 billion in 2025, initiatives and embedding climate resilience into risk unchanged from 2024, including support to the Medicaid managem…",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,yes,stakeholder,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,ETH-01,ETH,2006,1,51,…anch QR Code 6. Branches QR Codes are available at teller and customer service officer 7. Whistleblowing platform points across all branches. Customers can provide real-time 8. Ombudsman feedback on their experience at the branch Transaction Dispute QR Code Once …,Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,no,,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,ETH-02,ETH,2014,0,,,Carried over from FY2025 pilot (disclosure-index/pilot_rows.json). Not found (no whistleblowing statistics).,no,,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,ETH-03,ETH,2006,1,61,"…ttended 2024 Annual Compliance Course Abdulqadir Bello, (FCA) Non-Executive Director 2025 Code of Professional Conduct and Ethics Attestation UBA Subsidiary Board Members Training Programme by Deloitte 2024 Annual Compliance Course Independent Non-Executive Aisha Hassan Baba, (O…",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json). Weak: attestation listed among director trainings.,yes,related_party_conflicts,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,ETH-04,ETH,2015,1,237,"… comprehensive income for the period ended which have not been adjusted or disclosed. 48. SECURITIES TRADING POLICY In compliance with Rule 17.15 Disclosure of Dealings in Issuers’ Shares, Rulebook of the Exchange 2015 (Issuers Rule)United Bank for Africa Plc maint…",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json).,no,,Hoppi (phase 2)
+uba,2025,uba_fy25_ar,ETH-05,ETH,2011,0,51,"…tral Bank of Nigeria (CBN) guidelines, the Live Chat bank renders periodic reports on the complaints received, resolution of complaints and actions taken to avoid A live chat option is available on the UBA website www. recurrence. ubagroup.com, customers can …",Carried over from FY2025 pilot (disclosure-index/pilot_rows.json). Narrative on complaints handling; no table of number/value of complaints found.,yes,stakeholder,Hoppi (phase 2)
+uba,2026,,BSI-01,BSI,2006,,,,2026: interim only; left blank.,yes,board,
+uba,2026,,BSI-02,BSI,2006,,,,2026: interim only; left blank.,yes,board,
+uba,2026,,BSI-03,BSI,2020,,,,2026: interim only; left blank.,yes,board,
+uba,2026,,BSI-04,BSI,2020,,,,2026: interim only; left blank.,yes,board,
+uba,2026,,BSI-05,BSI,2014,,,,2026: interim only; left blank.,yes,board,
+uba,2026,,BSI-06,BSI,2013,,,,2026: interim only; left blank.,yes,board,
+uba,2026,,BSI-07,BSI,2020,,,,2026: interim only; left blank.,yes,board,
+uba,2026,,BSI-08,BSI,2006,,,,2026: interim only; left blank.,yes,board,
+uba,2026,,BSI-09,BSI,2006,,,,2026: interim only; left blank.,yes,board,
+uba,2026,,BCM-01,BCM,2014,,,,2026: interim only; left blank.,yes,board,
+uba,2026,,BCM-02,BCM,2006,,,,2026: interim only; left blank.,yes,audit,
+uba,2026,,BCM-03,BCM,2006,,,,2026: interim only; left blank.,yes,risk,
+uba,2026,,BCM-04,BCM,2014,,,,2026: interim only; left blank.,yes,board,
+uba,2026,,BCM-05,BCM,2006,,,,2026: interim only; left blank.,yes,remuneration,
+uba,2026,,BCM-06,BCM,2006,,,,2026: interim only; left blank.,yes,risk,
+uba,2026,,OWN-01,OWN,2009,,,,2026: interim only; left blank.,no,,
+uba,2026,,OWN-02,OWN,2009,,,,2026: interim only; left blank.,no,,
+uba,2026,,OWN-03,OWN,2015,,,,2026: interim only; left blank.,no,,
+uba,2026,,OWN-04,OWN,2014,,,,2026: interim only; left blank.,yes,stakeholder,
+uba,2026,,REM-01,REM,2014,,,,2026: interim only; left blank.,yes,remuneration,
+uba,2026,,REM-02,REM,2014,,,,2026: interim only; left blank.,yes,remuneration,
+uba,2026,,REM-03,REM,2012,,,,2026: interim only; left blank.,yes,remuneration,
+uba,2026,,REM-04,REM,2020,,,,2026: interim only; left blank.,yes,remuneration,
+uba,2026,,RSK-01,RSK,2006,,,,2026: interim only; left blank.,yes,risk,
+uba,2026,,RSK-02,RSK,2012,,,,2026: interim only; left blank.,yes,risk,
+uba,2026,,RSK-03,RSK,2009,,,,2026: interim only; left blank.,yes,risk,
+uba,2026,,RSK-04,RSK,2012,,,,2026: interim only; left blank.,yes,risk,
+uba,2026,,RSK-05,RSK,2014,,,,2026: interim only; left blank.,no,,
+uba,2026,,RSK-06,RSK,2014,,,,2026: interim only; left blank.,yes,risk,
+uba,2026,,AUD-01,AUD,2009,,,,2026: interim only; left blank.,yes,audit,
+uba,2026,,AUD-02,AUD,2006,,,,2026: interim only; left blank.,yes,audit,
+uba,2026,,AUD-03,AUD,2009,,,,2026: interim only; left blank.,yes,audit,
+uba,2026,,AUD-04,AUD,2016,,,,2026: interim only; left blank.,yes,audit,
+uba,2026,,RPT-01,RPT,2015,,,,2026: interim only; left blank.,yes,related_party_conflicts,
+uba,2026,,RPT-02,RPT,2012,,,,2026: interim only; left blank.,yes,related_party_conflicts,
+uba,2026,,RPT-03,RPT,2009,,,,2026: interim only; left blank.,yes,related_party_conflicts,
+uba,2026,,FIN-01,FIN,2012,,,,2026: interim only; left blank.,no,,
+uba,2026,,FIN-02,FIN,2012,,,,2026: interim only; left blank.,no,,
+uba,2026,,FIN-03,FIN,2012,,,,2026: interim only; left blank.,no,,
+uba,2026,,FIN-04,FIN,2012,,,,2026: interim only; left blank.,no,,
+uba,2026,,FIN-05,FIN,2018,,,,2026: interim only; left blank.,no,,
+uba,2026,,FIN-06,FIN,2014,,,,2026: interim only; left blank.,no,,
+uba,2026,,ESG-01,ESG,2013,,,,2026: interim only; left blank.,no,,
+uba,2026,,ESG-02,ESG,2013,,,,2026: interim only; left blank.,no,,
+uba,2026,,ESG-03,ESG,2009,,,,2026: interim only; left blank.,no,,
+uba,2026,,ESG-04,ESG,,,,,2026: interim only; left blank.,no,,
+uba,2026,,ESG-05,ESG,2009,,,,2026: interim only; left blank.,yes,stakeholder,
+uba,2026,,ETH-01,ETH,2006,,,,2026: interim only; left blank.,no,,
+uba,2026,,ETH-02,ETH,2014,,,,2026: interim only; left blank.,no,,
+uba,2026,,ETH-03,ETH,2006,,,,2026: interim only; left blank.,yes,related_party_conflicts,
+uba,2026,,ETH-04,ETH,2015,,,,2026: interim only; left blank.,no,,
+uba,2026,,ETH-05,ETH,2011,,,,2026: interim only; left blank.,yes,stakeholder,
