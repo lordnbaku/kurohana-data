@@ -14,7 +14,9 @@ Status values: scored, partial, blank_no_report, blank_2026_interim_only, not_ye
 - Zenith: done. FY2014-FY2025 scored (FY2025 carried over from the pilot). FY2013 marked partial. FY2009-2012 and FY2026 left blank.
 - GTCO: done. FY2009-FY2025 scored (FY2025 carried over from the pilot). FY2026 left blank (interim only). No GTCO year is partial or missing.
   - Documents: 2025 pilot AR; 2021-2024 integrated reports; 2011-2020 annual reports / FS packs that include corporate governance; 2009-2010 FS packs with corporate governance (the only full-year documents available).
-- Next: Access, then UBA, First, Fidelity, Stanbic, FCMB, Union, Sterling, then the expansion banks.
+- Access: done. FY2009-FY2025 scored (FY2025 carried over from the pilot). FY2026 left blank (interim only). No Access year is partial or missing.
+  - Documents: 2025 pilot AR; 2022-2024 Access Holdings annual reports (listed HoldCo from 2022); 2016-2021 Access Bank annual reports; 2014-2015 financial statements packs that include the corporate governance report; 2010-2013 annual reports; 2009 consolidated financial statements with a corporate governance report on pp3-8 (the only full-year document available).
+- Next: UBA, First, Fidelity, Stanbic, FCMB, Union, Sterling, then the expansion banks.
 
 ## GTCO consistency issues (for review)
 - ETH-03: FY2009-FY2015 describe a Code of Professional Conduct for employees only, with no statement that a code applies to directors. Marked unclear (counts as 0).
@@ -43,3 +45,16 @@ Status values: scored, partial, blank_no_report, blank_2026_interim_only, not_ye
 - ETH-04: Zenith states that a securities trading policy exists but not that it was complied with. Scored 1, as in the pilot (weak).
 - ETH-03: in 2014-2017 there is no "Codes of Conduct" section. Scored 1 on the committee duty to monitor the code of ethics for directors and staff.
 - BCM-02/BCM-03: in 2014-2015 one combined "Board risk and audit committee" covers both. Scored 1 for both.
+
+
+## Access consistency issues (for review)
+- BSI-09: FY2018, FY2019 and FY2024 consultant says the Board "has largely complied" or comments on specific items only. Marked unclear. FY2010 consultant comments only on board composition complying with the CBN Code. Marked unclear. FY2009 has only a governance rating agency A* award and a general compliance statement. Scored 0.
+- ETH-03: FY2009 Code of Conduct is described for staff only. Marked unclear, following GTCO FY2009-FY2015.
+- REM-02: combined "Fees as directors" scored 0 (FY2010, FY2011, FY2014-FY2016, FY2018, FY2019, FY2009). Separate "Non-executive Directors Fees" scored 1 (FY2012, FY2013, FY2017) and separate NED fees from FY2020 onward scored 1.
+- BSI-04: scored 0 where any director in the report (including directors who retired or resigned during the year) has no appointment date or years of service (FY2016, FY2017 and earlier).
+- ESG-02: a signing or commitment (Equator Principles FY2009, general human-rights due diligence FY2016) without a description of how E&S risk is assessed in lending is 0.
+- ESG-04: a "carbon trading" business opportunity mention (FY2013) is not climate-related governance, risks or metrics. Scored 0.
+- RSK-05: scored 1 only where the number or amount of frauds is given.
+- FIN-05: 0 for IAS 39 and Nigerian GAAP years (FY2016 and earlier).
+- AUD-01: FY2009 financial statements show only "Professional fees" with no audit fee. Scored 0.
+- FY2009 is a financial statements pack with no directors' report, so OWN-01, OWN-02, OWN-03, ESG-05 are 0.
