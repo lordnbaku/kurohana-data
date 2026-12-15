@@ -22,7 +22,7 @@ Backup of the panel before Phase 2: kept outside the repo.
 | fidelity | 10 (2009-2016, 2021, 2026) | 8 | 2 (2010, 2026) | done except those |
 | fcmb | 11 (2009-2016, 2019, 2021, 2022) | 7 | 4 (2009-2012) | done except those |
 | stanbic | 8 (2009-2016) | 2 | 6 (2010-2015) | done except those |
-| zenith | 15 | | | not started |
+| zenith | 15 (2009-2023) | 10 | 5 (2009-2012, 2020) | done except those |
 
 ## Access (done)
 
@@ -218,3 +218,30 @@ No conflicts found.
 | 2022 | 3.97 | single source | fcmb_2023_c0 p47 comparative | 49.50246 |
 
 Conflict flagged: FCMB 2022. The FY2022 Group Chief Executive's Report p16 says "NPL ratio increased to 6.6%", while the FY2023 directors' report gives the 2022 comparative as 3.97. 3.97 stored, on the directors'-report basis used for the other FCMB years.
+
+## Zenith (done except 2009-2012, 2020)
+
+10 of 15 NPLR gaps filled. For 2013-2019 Zenith prints "Non-performing loan ratio %" in the directors' report operating results (Group). From 2022 the "Results at a Glance" key ratios show "Non-performing loans" as a percentage. Zenith NPLV not filled.
+
+| Year | NPLR | Status | Source |
+|---|---|---|---|
+| 2009-2012 | blank | missing | no Zenith document (2013 files are NGX result statements) |
+| 2013 | 3.0 | single source | zenith_2014_n0 p4 comparative 2013 |
+| 2014 | 1.8 | verified twice | zenith_2014_n0 p4; zenith_2015_n0 p4 comparative |
+| 2015 | 2.2 | verified twice | zenith_2015_n0 p4; zenith_2016_n0 p4 comparative |
+| 2016 | 3.02 | verified twice | zenith_2016_n0 p4; zenith_2017_c0 p4 comparative |
+| 2017 | 4.70 | verified twice | zenith_2017_c0 p4; zenith_2018_n0 p4 comparative |
+| 2018 | 4.98 | verified twice | zenith_2018_n0 p4; zenith_2019_n0 p4 comparative |
+| 2019 | 4.30 | single source | zenith_2019_n0 p4 |
+| 2020 | blank | missing | FY2020 and FY2021 directors' reports omit the ratio line; FY2022 glance comparative only for 2021 |
+| 2021 | 4.19 | single source | zenith_2022_c0 p5 comparative 31-Dec-21 |
+| 2022 | 4.30 | verified twice | zenith_2022_c0 p5; zenith_2023_c0 p5 comparative |
+| 2023 | 4.82 | single source | zenith_2023_c0 p5 |
+
+Note: in zenith_2022_c0 p5 the "% Change" column next to the NPL line reads -53%, which does not reconcile with 4.30 vs 4.19. The printed levels were used. No value conflicts found.
+
+## Where this run stopped
+
+All seven banks in this run's list are done: Sterling, Wema, First, Fidelity, Stanbic, FCMB, Zenith. Step 1 is complete for all 10 panel banks. Step 2 (new bank-years) has not been started.
+
+Panel NPLR coverage: 56/180 before Phase 2, now 149/180 (31 missing). NPLV: 37/180.
