@@ -29,7 +29,7 @@ Build script: `/workspace/kurohana-data/step2/exp.py` (outside the repo), with o
 | intercontinental | 2 | | not started |
 | finbank | 2 | | not started |
 | spring | 2 | | not started |
-| ecobankng | 3 | | not started |
+| ecobankng | 3 (FY2009-FY2011) | 3 | done |
 
 ## Diamond (done, 10 bank-years)
 | Year | TA | TLV | OPEX | OI | NPLR | Notes |
@@ -138,3 +138,13 @@ NGN bn. Group consolidated, NGAAP. Source: scanned Wayback copies of the Oceanic
 | 2010 | 978.598 (single source) | 280.271 (single source) | 68.063 (single source) | 57.899 (single source) | 117.6 | Oceanic was merged into Ecobank Nigeria in 2011, so no later report exists. |
 
 Market: 2009-2010 blank (pre-2014). Not yet extracted: NPLR, NPLV, TCAR, T1C, PENT.
+
+## Ecobank Nigeria (done, 3 bank-years)
+NGN bn. The Ecobank Nigeria reports for 2009-2011 print only Bank statements (no group), so the bank figures are used.
+| Year | TA | TLV | OPEX | OI | CIR | Notes |
+|---|---|---|---|---|---|---|
+| 2009 | 355.662 (verified twice) | 183.719 (verified twice) | 30.614 (verified twice) | 40.764 (verified twice) | 75.1 | The balance sheet is on the right half of p22; read from the page image. |
+| 2010 | 454.239 (verified twice) | 231.108 (verified twice) | 30.521 (verified twice) | 43.008 (verified twice) | 71.0 | |
+| 2011 | 1085.058 (restated) | 410.150 (restated) | 43.481 (restated) | 46.244 (restated) | 94.0 | Originals: TA 1,102.027, TLV 401.807, OPEX 43.174, OI 52.288. IFRS comparatives from the FY2012 report are used. Original PBT was -4.249 and the restated PBT is +18.023, far beyond the 25% band, so this is flagged. 2011 includes Oceanic Bank after the merger. |
+
+Market: 2009-2011 blank (pre-2014). Not yet extracted: NPLR, NPLV, TCAR, T1C, PENT.
