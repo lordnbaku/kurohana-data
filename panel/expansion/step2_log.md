@@ -23,7 +23,7 @@ Build script: `/workspace/kurohana-data/step2/exp.py` (outside the repo), with o
 | union | 14 (FY2009-FY2022) | 14 | done; TA, TLV, OPEX, OI for all 14 |
 | unity | 18 (FY2009-FY2025 + 9M2026) | 15 with statements (FY2009-FY2023); FY2024, FY2025 market data only; 9M2026 missing | done |
 | jaiz | 11 (FY2016-FY2025 + 9M2026) | 11 | done |
-| oceanic | 2 | | not started |
+| oceanic | 2 (FY2009-FY2010) | 2 | done |
 | bankphb | 2 | | not started |
 | afribank | 2 | | not started |
 | intercontinental | 2 | | not started |
@@ -129,3 +129,12 @@ NGN bn. Jaiz is a non-interest bank: TLV = net customer Islamic financing assets
 
 Market: SP/MC 2017-2025 and 9M2026; SOUT 2017-2021, 2023, 2024, 9M2026 (2022 and 2025 shares lists unavailable / Jaiz not listed in the 2025 list). 2016: not in NGX lists.
 Not yet extracted: NPLR, NPLV, TCAR, T1C, PENT.
+
+## Oceanic (done, 2 bank-years)
+NGN bn. Group consolidated, NGAAP. Source: scanned Wayback copies of the Oceanic accounts (OCR).
+| Year | TA | TLV | OPEX | OI | CIR | Notes |
+|---|---|---|---|---|---|---|
+| 2009 | 901.090 (verified twice) | 387.804 (verified twice) | 98.797 (verified twice) | 121.477 (verified twice) | 81.3 | 12 months to 31 Dec 2009. FY2010 comparative loans OCR lost the leading digit (87,803,734); confirmed 387,803,734 from the FY2010 group financial summary. |
+| 2010 | 978.598 (single source) | 280.271 (single source) | 68.063 (single source) | 57.899 (single source) | 117.6 | Oceanic was merged into Ecobank Nigeria in 2011, so no later report exists. |
+
+Market: 2009-2010 blank (pre-2014). Not yet extracted: NPLR, NPLV, TCAR, T1C, PENT.
