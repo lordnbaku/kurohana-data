@@ -31,3 +31,6 @@ Backup before any change: /workspace/kurohana-data/merge/panel_before_merge.xlsx
 - Original Sources area: 10 changed cells, row 2552 (Sterling 2024 NPLR citation). Plus new column Q.
 - Appended expansion rows identical to Expansion_Data / Expansion_Sources, except the Jaiz 2024 TCAR Sources note (confirmation sentence added).
 - Existing Notes rows unchanged; new rows appended. Coverage rewritten.
+
+## 15 Dec 2026: Unity NPL basis
+Seun confirmed Unity stays on IFRS impaired-loan (Stage 3) basis for all years, consistent with the panel definition. PG basis not used.
