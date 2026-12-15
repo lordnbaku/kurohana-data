@@ -21,7 +21,7 @@ Backup of the panel before Phase 2: kept outside the repo.
 | first | 15 (2009-2019, 2021-2023, 2026) | 6 | 9 (2009-2011, 2014-2018, 2026) | done except those |
 | fidelity | 10 (2009-2016, 2021, 2026) | 8 | 2 (2010, 2026) | done except those |
 | fcmb | 9 | | | not started |
-| stanbic | 7 | | | not started |
+| stanbic | 8 (2009-2016) | 2 | 6 (2010-2015) | done except those |
 | zenith | 15 | | | not started |
 
 ## Access (done)
@@ -185,3 +185,18 @@ Notes: 2012 and 2013 are on a FirstBank (bank) basis, because the FY2013 documen
 | 2026 | blank | missing | 9M interim, not printed |
 
 No conflicts found. The FY2024 report has 3.0% on p25 against 3.1% on p10; the existing 2024 value 3.1 was not changed.
+
+## Stanbic (done except 2010-2015)
+
+2 of 8 NPLR gaps filled. Stanbic NPLV not filled.
+
+| Year | NPLR | Status | Source |
+|---|---|---|---|
+| 2009 | 14.1 | single source | stanbic_2009_c0 p24 "The NPL to total loan ratio was stable at 14.1%"; also p15, p6 |
+| 2010-2012 | blank | missing | no Stanbic document for these years (2013 files are 2-page NGX filings) |
+| 2013 | blank | missing | 2-page NGX result filings only |
+| 2014 | blank | missing | 2-page NGX result filings; FY2015 report prints no ratio |
+| 2015 | blank | missing | FY2015/FY2016 reports print no ratio; FY2017 comparative only goes back to 2016 |
+| 2016 | 6.33 | single source | stanbic_2017_c0 p42 "Non-performing loan ratio (regulatory) 8.64% 6.33%" (31 Dec 2016 comparative); stanbic_2017_n0 p147 |
+
+No conflicts found.
