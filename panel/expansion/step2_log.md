@@ -10,7 +10,7 @@ Same as the verified panel: group consolidated figures; TLV = net loans and adva
 Build script: `/workspace/kurohana-data/step2/exp.py` (outside the repo), with one JSON spec per bank.
 
 ## OCR
-- Union FY2012 (af_ng-ubn-2012-ar-00.pdf): the first OCR (--skip-text) left the statement pages blank because those pages are rotated 90 degrees. Union FY2012 figures were taken instead from the NSE FY2012 audited statements (ngx_2597, text) and the FY2012 'results at a glance' page, then restated to the FY2013 comparatives. A re-OCR with --rotate-pages --deskew --force-ocr was started.
+- Union FY2012 (af_ng-ubn-2012-ar-00.pdf): the first OCR (--skip-text) left the statement pages blank because those pages are rotated 90 degrees. Union FY2012 figures were taken instead from the NSE FY2012 audited statements (ngx_2597, text) and the FY2012 'results at a glance' page, then restated to the FY2013 comparatives. A re-OCR with --rotate-pages --deskew --force-ocr finished (expansion/ocr_step2/union2012.pdf/.txt) and confirms the FY2012 figures; it also gives the FY2012 comparative for 2011 TA (1,054,734), which replaces the FY2013 opening figure (1,047,269) used at first.
 - Unity FY2014 (`af_ng-unityb-2014-ar-00.pdf`): OCR done the same way. Output in `ocr_expansion/unity/`.
 - Unity FY2013 (`af_ng-unityb-2013-ar-00.pdf`): OCR output already existed from 14 Dec (`ocr_expansion/unity/af_ng-unityb-2013-ar-00.txt`, 807 KB), so it was not re-run.
 - Diamond statement pages that are images (FY2014 p28, FY2015 p26, FY2017 p30, FY2018 p29) were rendered and OCR'd or read as images.
@@ -54,7 +54,7 @@ NGN bn. OPEX/OI on continuing-operations basis for 2012-2022 (discontinued opera
 |---|---|---|---|---|---|
 | 2009 (9 months) | 1160.706 (verified twice) | 469.618 (verified twice) | 145.273 (restated) | 62.984 (restated) | Original OPEX 68.205; FY2010 comparative 145.273, difference 113%, above the 25% band; later figure used and flagged. CIR 230.7 |
 | 2010 | 1000.691 (verified twice) | 202.381 (verified twice) | 81.227 (verified twice) | 93.892 (verified twice) | OI before the exceptional AMCON gain of 59.836 |
-| 2011 | 1047.269 (restated) | 166.172 (restated) | 89.897 (restated) | 50.789 (restated) | Original NGAAP TA 1068.118, loans 158.565, OPEX 89.004. CIR 177.0 |
+| 2011 | 1054.734 (restated) | 166.172 (restated) | 89.897 (restated) | 50.789 (restated) | Original NGAAP TA 1068.118, loans 158.565, OPEX 89.004. CIR 177.0 |
 | 2012 | 1015.278 (restated) | 160.669 (restated) | 73.004 (restated) | 79.079 (restated) | Original TA 1033.047, loans 164.931, OPEX 77.037 |
 | 2013 | 1002.756 (verified twice) | 229.542 (verified twice) | 58.593 (restated) | 79.662 (restated) | |
 | 2014 | 1008.451 (verified twice) | 312.797 (verified twice) | 59.419 (restated) | 96.195 (restated) | Statement of financial position is an image page (OCR) |
