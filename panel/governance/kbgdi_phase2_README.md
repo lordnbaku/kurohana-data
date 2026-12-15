@@ -72,3 +72,10 @@ Status values: scored, partial, blank_no_report, blank_2026_interim_only, not_ye
 - AUD-01: UBA reports "Auditors' remuneration" as an expense line, not an audit fee statement. Scored 1 with the auditor named in the governance section.
 - ESG-04: FY2021 scored 1 on the net zero strategy statement (narrative). FY2022 onward have climate narrative or metrics.
 - UBA FY2020: RSK-03 = 0 (no management certification found, only the directors' responsibility statement). RSK-06 and ESG-04 unclear (COVID business continuity plan invoked but no BCM framework; CO2 initiatives narrative only). AUD-02 = 0 (no function description), which conflicts with the weaker FY2021-FY2023 scores of 1 and needs review.
+
+## Change log: UBA AUD-02 re-scored under one rule (15 Dec 2026)
+Rule: AUD-02 = 1 when the report gives a substantive description of the internal audit function (reporting line, mandate, or board / audit committee approval of the internal audit plan). A passing mention scores 0. If the text is ambiguous it is marked unclear (counts as 0).
+- FY2025 (pilot carry-over): re-reviewed, kept at 0 (only passing references on pp62, 113, 117).
+- FY2024: 1 (external assessment of internal audit by Deloitte; Chief Internal Auditor reports to BRMC and BAGNRC). FY2023: 1 (Board-approved Group Risk Based Internal Audit Plan).
+- FY2022 and FY2021: changed from 1 to unclear. The Board approved a "Group Audit Plan and Budget" but the text does not say it is the internal audit plan.
+- FY2020: kept at 0 (training topic and a named Chief Internal Auditor only).
