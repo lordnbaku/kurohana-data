@@ -17,7 +17,7 @@ Backup of the panel before Phase 2: kept outside the repo.
 | gtco | 15 (2009-2023) | 15 | 0 | done |
 | uba | 14 (2009-2019, 2021-2023) | 13 | 1 (2017) | done except 2017 |
 | sterling | 14 (2009-2011, 2013-2023) | 14 | 0 | done |
-| wema | 15 | | | not started |
+| wema | 16 (2009-2017, 2019-2024, 2026) | 12 | 4 (2009, 2010, 2013, 2026) | done except those |
 | first | 12 | | | not started |
 | fidelity | 9 | | | not started |
 | fcmb | 9 | | | not started |
@@ -121,3 +121,28 @@ NPLV filled: 2009 22.842806, 2010 12.888439, 2017 38.5.
 Conflicts flagged:
 - Sterling 2010: FY2010 prints 12% (Group; Bank 11%), FY2011 comparative prints 10.7%. Restated rule applied, 10.7 stored.
 - Existing Sterling 2024 value (5.4, from the FY2025 report) vs FY2024 annual report sterling_2024_c0 p34, which says "the Group's non-performing loan (NPL) ratio stood at 5.00%". Not changed; flagged for review.
+
+## Wema (done except 2009, 2010, 2013, 2026)
+
+12 of 16 NPLR gaps filled. Wema prints "Total non-performing loans to gross loans" in the directors' report operating results (2015-2020), and from 2021 the directors' report text "The Bank's NPL closed at x%". Wema NPLV not filled.
+
+| Year | NPLR | Status | Source |
+|---|---|---|---|
+| 2009 | blank | missing | no document |
+| 2010 | blank | missing | no document |
+| 2011 | 15 | single source | wema_2013_n0 p5 (FY2012 report, comparative Dec 2011) |
+| 2012 | 14.2 | single source | wema_2013_n0 p5 (FY2012 report) |
+| 2013 | blank | missing | no ratio found |
+| 2014 | 2.49 | verified twice | wema_2015_c0 p41 comparative; p8 highlights |
+| 2015 | 2.67 | verified twice | wema_2015_c0 p41; wema_2016_c0 p42 comparative |
+| 2016 | 5.07 | verified twice | wema_2016_c0 p42; wema_2017_c0 p37 comparative 5.10 |
+| 2017 | 3.52 | verified twice | wema_2017_c0 p37; wema_2018_n0 p38 comparative |
+| 2019 | 7.38 | verified twice | wema_2019_c0 p48; wema_2020_c0 p18 comparative |
+| 2020 | 4.69 | single source | wema_2020_c0 p18 |
+| 2021 | 4.88 | single source | wema_2021_c0 p54 |
+| 2022 | 6.08 | single source | wema_2022_c0 p80 |
+| 2023 | 4.31 | single source | wema_2023_c0 p35 |
+| 2024 | 3.86 | single source | wema_2024_c0 p36 |
+| 2026 | blank | missing | 9M interim, not printed |
+
+Conflict flagged: Wema 2016. The FY2016 directors' report p40 says NPL "at 4.01%", while the operating results print 5.07 and the FY2017 comparative prints 5.10. 5.07 stored.
