@@ -5615,58 +5615,58 @@ fidelity,2026,,ETH-02,ETH,2014,,,,2026: interim only; left blank.,no,,
 fidelity,2026,,ETH-03,ETH,2006,,,,2026: interim only; left blank.,yes,related_party_conflicts,
 fidelity,2026,,ETH-04,ETH,2015,,,,2026: interim only; left blank.,no,,
 fidelity,2026,,ETH-05,ETH,2011,,,,2026: interim only; left blank.,yes,stakeholder,
-stanbic,2009,,BSI-01,BSI,2006,,,,Not yet scored.,yes,board,
-stanbic,2009,,BSI-02,BSI,2006,,,,Not yet scored.,yes,board,
-stanbic,2009,,BSI-03,BSI,2020,,,,Not yet scored.,yes,board,
-stanbic,2009,,BSI-04,BSI,2020,,,,Not yet scored.,yes,board,
-stanbic,2009,,BSI-05,BSI,2014,,,,Not yet scored.,yes,board,
-stanbic,2009,,BSI-06,BSI,2013,,,,Not yet scored.,yes,board,
-stanbic,2009,,BSI-07,BSI,2020,,,,Not yet scored.,yes,board,
-stanbic,2009,,BSI-08,BSI,2006,,,,Not yet scored.,yes,board,
-stanbic,2009,,BSI-09,BSI,2006,,,,Not yet scored.,yes,board,
-stanbic,2009,,BCM-01,BCM,2014,,,,Not yet scored.,yes,board,
-stanbic,2009,,BCM-02,BCM,2006,,,,Not yet scored.,yes,audit,
-stanbic,2009,,BCM-03,BCM,2006,,,,Not yet scored.,yes,risk,
-stanbic,2009,,BCM-04,BCM,2014,,,,Not yet scored.,yes,board,
-stanbic,2009,,BCM-05,BCM,2006,,,,Not yet scored.,yes,remuneration,
-stanbic,2009,,BCM-06,BCM,2006,,,,Not yet scored.,yes,risk,
-stanbic,2009,,OWN-01,OWN,2009,,,,Not yet scored.,no,,
-stanbic,2009,,OWN-02,OWN,2009,,,,Not yet scored.,no,,
-stanbic,2009,,OWN-03,OWN,2015,,,,Not yet scored.,no,,
-stanbic,2009,,OWN-04,OWN,2014,,,,Not yet scored.,yes,stakeholder,
-stanbic,2009,,REM-01,REM,2014,,,,Not yet scored.,yes,remuneration,
-stanbic,2009,,REM-02,REM,2014,,,,Not yet scored.,yes,remuneration,
-stanbic,2009,,REM-03,REM,2012,,,,Not yet scored.,yes,remuneration,
-stanbic,2009,,REM-04,REM,2020,,,,Not yet scored.,yes,remuneration,
-stanbic,2009,,RSK-01,RSK,2006,,,,Not yet scored.,yes,risk,
-stanbic,2009,,RSK-02,RSK,2012,,,,Not yet scored.,yes,risk,
-stanbic,2009,,RSK-03,RSK,2009,,,,Not yet scored.,yes,risk,
-stanbic,2009,,RSK-04,RSK,2012,,,,Not yet scored.,yes,risk,
-stanbic,2009,,RSK-05,RSK,2014,,,,Not yet scored.,no,,
-stanbic,2009,,RSK-06,RSK,2014,,,,Not yet scored.,yes,risk,
-stanbic,2009,,AUD-01,AUD,2009,,,,Not yet scored.,yes,audit,
-stanbic,2009,,AUD-02,AUD,2006,,,,Not yet scored.,yes,audit,
-stanbic,2009,,AUD-03,AUD,2009,,,,Not yet scored.,yes,audit,
-stanbic,2009,,AUD-04,AUD,2016,,,,Not yet scored.,yes,audit,
-stanbic,2009,,RPT-01,RPT,2015,,,,Not yet scored.,yes,related_party_conflicts,
-stanbic,2009,,RPT-02,RPT,2012,,,,Not yet scored.,yes,related_party_conflicts,
-stanbic,2009,,RPT-03,RPT,2009,,,,Not yet scored.,yes,related_party_conflicts,
-stanbic,2009,,FIN-01,FIN,2012,,,,Not yet scored.,no,,
-stanbic,2009,,FIN-02,FIN,2012,,,,Not yet scored.,no,,
-stanbic,2009,,FIN-03,FIN,2012,,,,Not yet scored.,no,,
-stanbic,2009,,FIN-04,FIN,2012,,,,Not yet scored.,no,,
-stanbic,2009,,FIN-05,FIN,2018,,,,Not yet scored.,no,,
-stanbic,2009,,FIN-06,FIN,2014,,,,Not yet scored.,no,,
-stanbic,2009,,ESG-01,ESG,2013,,,,Not yet scored.,no,,
-stanbic,2009,,ESG-02,ESG,2013,,,,Not yet scored.,no,,
-stanbic,2009,,ESG-03,ESG,2009,,,,Not yet scored.,no,,
-stanbic,2009,,ESG-04,ESG,,,,,Not yet scored.,no,,
-stanbic,2009,,ESG-05,ESG,2009,,,,Not yet scored.,yes,stakeholder,
-stanbic,2009,,ETH-01,ETH,2006,,,,Not yet scored.,no,,
-stanbic,2009,,ETH-02,ETH,2014,,,,Not yet scored.,no,,
-stanbic,2009,,ETH-03,ETH,2006,,,,Not yet scored.,yes,related_party_conflicts,
-stanbic,2009,,ETH-04,ETH,2015,,,,Not yet scored.,no,,
-stanbic,2009,,ETH-05,ETH,2011,,,,Not yet scored.,yes,stakeholder,
+stanbic,2009,stanbic_2009_c0,BSI-01,BSI,2006,1,48,"Board of directors 1. ATEDO N.A. PETERSIDE (OON) (54) 6. JACQUES TROOST (46) BSc, MBA B.Com (Hons) Appointed: Director 1989, Chairman 2007 Appointed: 2007 Directorships: Stanbic IBTC Bank PLC, Stanbic IBTC Pension Managers Ltd, Directorships: Stanbic",,yes,board,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,BSI-02,BSI,2006,1,53,"… h 142 Umfat Holdings Limited. *** Samuel Cookey’s appointment as an independent director took effect on 0 September 2009 when all the required regulatory approvals were obtained. In terms of the articles of association, his appointment is only effec",,yes,board,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,BSI-03,BSI,2020,unclear,48,"… (54) 6. JACQUES TROOST (46) BSc, MBA B.Com (Hons) Appointed: Director 1989, Chairman 2007 Appointed: 2007 Directorships: Stanbic IBTC Bank PLC, Stanbic IBTC Pension Managers Ltd, Directorships: Stanbic IBTC Bank PLC Cadbury Nigeria Plc, Nigerian Brew","Board of directors pages give qualifications (e.g. BSc, MBA), appointment year, directorships and committee memberships for most of the 18 directors, but no qualifications are shown for Moses Adedoyin, Bhagwan Mahtani or Ratan Mahtani (pp48-50); whether these count as profiles for each director is ambiguous.",yes,board,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,BSI-04,BSI,2020,1,48,"… om (Hons) Appointed: Director 1989, Chairman 2007 Appointed: 2007 Directorships: Stanbic IBTC Bank PLC, Stanbic IBTC Pension Managers Ltd, Directorships: Stanbic IBTC Bank PLC Cadbury Nigeria Plc, Nigerian Breweries Plc, Presco Plc, Unilever Nigeria ","Appointment year (""Appointed: ..."") given for every director on the board pages (pp48-50); no directors reported as having left the board during the year.",yes,board,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,BSI-05,BSI,2014,1,65,Attendance at board meetings from 1 January – 1 December 2009 is set out in the following table: Name Jan Feb Apr July Oct Atedo Peterside (OON) (chairman) ✓ ✓ ✓ ✓ ✓ Chris Newson ✓ ✓ ✓ ✓ ✓ Sola David-Borha ✓ ✓ ✓ ✓ ✓ Marna Roets ✓ ✓ ✓ ✓ ✓ Yinka Sanni,,yes,board,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,BSI-06,BSI,2013,0,,"Not found; searched: women, gender, diversity.","Not found; searched: women, gender, diversity. No count or percentage of women on the board; board photos show three women (Sola David-Borha, Marna Roets, Ifeoma Esiri) but no number is stated.",yes,board,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,BSI-07,BSI,2020,1,64,"… a basis to set their remuneration. Board meetings Induction and training The board meets quaterly, with ad-hoc meetings being held An induction programme designed to meet the needs of each new whenever deemed necessary. One ad-hoc meeting was held du",,yes,board,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,BSI-08,BSI,2006,0,64,During the year the board of directors underwent an evaluation conducted by an independent consultant. The aim of this evaluation was to assist the board and committees to constantly improve their effectiveness.,"Board evaluation conducted by an independent consultant (p64), but the consultant is not named; BSI-08 requires a named consultant.",yes,board,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,BSI-09,BSI,2006,unclear,60,"During 2009, the following developments in the group's corporate governance practices occurred: fully complied with the requirements of the Central Bank of Nigeria's Code of Corporate Governance in relation to independent directors","Only partial statements: the group ""fully complied with the requirements of the Central Bank of Nigeria's Code of Corporate Governance in relation to independent directors"" (p60) and ""The group complies with all applicable legislation, regulations, standards and codes"" (p60); no statement on overall level of compliance, and no consultant report.",yes,board,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,BCM-01,BCM,2014,1,70,"… ditors, external auditors, the board and Members’ attendance at audit committee meetings during the management. financial year ended 1 December 2009 is stated below: The committee’s key terms of reference comprise various categories Name Feb April J",Board audit committee attendance table lists members (p82).,yes,board,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,BCM-02,BCM,2006,1,70,… rnance report For the year ended 1 December 2009 The audit committee The shareholders re-elected all of the shareholder representatives on the audit committee at the AGM held on 4 September 2009. The role of the audit committee is defined by the Com,,yes,audit,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,BCM-03,BCM,2006,1,66,…  year. Dr Christopher Kolade CON ✓ ✓ A ✓ Members’ attendance at risk management committee meetings during Sam Unuigbe ✓ ✓ ✓ ✓ the financial year ended 1 December 2009 is stated below: Sola David-Borha ✓ ✓ ✓ ✓ Chris Newson ✓ ✓ ✓ ✓ Name Feb April July,,yes,risk,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,BCM-04,BCM,2014,0,,"Not found; searched: nomination, appointment philosophy.","Not found; searched: nomination, appointment philosophy. No board nomination committee listed in the governance framework (p63).",yes,board,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,BCM-05,BCM,2006,1,67,… roup‘s remuneration financial statements Members’ attendance at REMCO meetings during the financial year philosophy in line with the approved business strategy and objectives. Annual report and ended 1 December 2009 is stated below: The philosophy a,,yes,remuneration,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,BCM-06,BCM,2006,1,66,"… rnance report For the year ended 1 December 2009 The committee consists of eight directors, four of whom, including The committee’s mandate is in line with SBG’s standards, while taking the chairman, were non–executives during the year under review.","Credit committee described with composition (eight directors, four non-executives) and responsibilities including approval of insider related credits (pp65-66); the partial scale would give 2.",yes,risk,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,OWN-01,OWN,2009,1,54,"…  Foreign shareholders 166 9,765,697,784 52.08% h. Substantial interest in shares According to the register of members as at 1 December 2009, no shareholder had more than 5% of the issued share capital of the Bank except the following: Shareholder No",,no,,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,OWN-02,OWN,2009,1,53,"… ts of the Nigerian Stock Exchange are as follows: Direct shareholding Number of ordinary Number of ordinary shares held shares held 2009 2008 Atedo N. A. Peterside OON 220,000,000 220,000,000 Chris Newson - - Sola David - Borha 16,121,57 16,121,57 ",,no,,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,OWN-03,OWN,2015,1,54,… d statement of accounting policy of the group. g. Shareholding analysis The shareholding pattern of the bank as at 1 December 2009 is as stated below: Share range No. of shareholders Percentage of No. of holding Percentage shareholders holdings 1 - ,,no,,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,OWN-04,OWN,2014,1,71,"… s. • New products committee Social responsibility Relationship with shareholders As an African business, the group understands the challenges and As an indication of its fundamental responsibility to create shareholder benefits of doing business in A","""Relationship with shareholders"": effective and ongoing communication with shareholders ""is seen as essential"" (p60); generic statement.",yes,stakeholder,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,REM-01,REM,2014,1,68,"… me periods. shareholders for approval at the AGM. Remuneration policy Fees are payable for the reporting period 1 January to 1 December of each year. The group has always had a clear policy on the remuneration of staff, executive and non-executive d",,yes,remuneration,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,REM-02,REM,2014,1,68,"… laws. Non executive directors 9,576,500 8,950,000 Sitting allowances for board REMCO assists the group’s board in monitoring the implementation of meetings : the group remuneration policy, which ensures that: Chairman 179,000 166,667 • salary structu",Sitting allowance rates disclosed separately from annual fees (p68).,yes,remuneration,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,REM-03,REM,2012,1,69,"… cutives, managers and general staff) are rated on Executive compensation 646 611 the basis of performance and potential and this is used to influence Total 788 75 performance-related remuneration. Rating and the consequent pay decision is done on an",,yes,remuneration,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,REM-04,REM,2020,1,69,"… and reward. across the group and with its values. Short-term incentives All staff participate in a performance bonus scheme. Individual awards are based on a combination of business unit performance, job level and 142 individual performance. In keepi","Performance bonus scheme for all staff; top management reward ""variable"" (p58).",yes,remuneration,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,RSK-01,RSK,2006,1,66,… stopher Kolade CON ✓ ✓ A ✓ Members’ attendance at risk management committee meetings during Sam Unuigbe ✓ ✓ ✓ ✓ the financial year ended 1 December 2009 is stated below: Sola David-Borha ✓ ✓ ✓ ✓ Chris Newson ✓ ✓ ✓ ✓ Name Feb April July Oct Yinka San,,yes,risk,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,RSK-02,RSK,2012,1,66,…  year. Dr Christopher Kolade CON ✓ ✓ A ✓ Members’ attendance at risk management committee meetings during Sam Unuigbe ✓ ✓ ✓ ✓ the financial year ended 1 December 2009 is stated below: Sola David-Borha ✓ ✓ ✓ ✓ Chris Newson ✓ ✓ ✓ ✓ Name Feb April July,,yes,risk,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,RSK-03,RSK,2009,0,,"Not found; searched: certification, section 405.","Not found; searched: certification, section 405.",yes,risk,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,RSK-04,RSK,2012,1,136,… asured by means of a hierarchy of The decrease in capital adequacy ratio in 2009 came from the five risk weights classified according to the nature of – and reflecting minimal growth to capital from the group’s activities within 2009 in an estimate o,,yes,risk,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,RSK-05,RSK,2014,0,,"Not found; searched: fraud, forgeries.","Not found; searched: fraud, forgeries.",no,,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,RSK-06,RSK,2014,1,133,"… es, in conjunction with law enforcement agencies, Business continuity management (BCM) investigates all losses incurred as a result of misconduct of staff and The group applies the SBG definition for BCM as a guide for developing criminal intent of t",,yes,risk,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,AUD-01,AUD,2009,1,83,"… 02 Depreciation (note 20) 2,567 1,4 2,267 1,256 Auditors’ remuneration 18 10 104 95 Directors’ emoluments (note 5) 788 55 75 508 Loss on disposal of property and equipment 4 517  504 Other operating expenses 11,657 9,791 9,919 8,075 28,62 22",,yes,audit,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,AUD-02,AUD,2006,0,70,"… ngs and Sam Cookey ** - - - - ✓ consider detailed internal audit reports with the internal auditors; • annually evaluate the role, independence and effectiveness Ifeoma Esiri * ✓ A A ✓ - of the internal audit function in the overall context of the ri","Only passing mentions: audit committee considers ""detailed internal audit reports with the internal auditors"" and evaluates ""the internal audit function"" (p70); no description of reporting line or mandate.",yes,audit,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,AUD-03,AUD,2009,1,57,Audit committee report In compliance with the provisions of Section 59() to (6) of the On a review of insider / related party transactions the Committee was Companies & Allied Matters Act Cap C20 Laws of the Federation satisfied with their status. ,,yes,audit,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,AUD-04,AUD,2016,0,59,"Report of the independent auditor Report of the independent auditor to the members of Stanbic IBTC Bank PLC Report on the financial statements Opinion We have audited the accompanying separate and consolidated financial In our opinion, the accompanyi",Pre-KAM auditor report (Nigerian SAS era); no key audit matters.,yes,audit,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,RPT-01,RPT,2015,0,,"Not found; searched: related party, general mandate, interested person.","Not found; searched: related party, general mandate, interested person. Directors interest in contracts disclosed (p54) but no approval policy or procedure.",yes,related_party_conflicts,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,RPT-02,RPT,2012,1,106,"… 22 Total - insider related credits 7,12,96 (b) Other related party items Significant transaction balances involving the bank and related parties are as detailed below: Related party items SBG SIAML SIVL SIPML SISL Relationship to the bank Parent S",,yes,related_party_conflicts,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,RPT-03,RPT,2009,1,106,… tatements For the year ended 1 December 2009 (a) Schedule of insider related credits Name of Company / Relationship Name of Facility type Date granted Expiry date Approved Individual related credit limit interest N’000 International Glass Director B,"Schedule of insider related credits with total N7,132,396 thousand (p106).",yes,related_party_conflicts,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,FIN-01,FIN,2012,1,120,"… 0 days 1,568 08 - - 1,876 6,149 4,001 - - 10,150 Non-performing loans by Industry Group Group 2009 2008 N’million N’million Agriculture - 2 General commerce 7,212 6,528 Manufacturing 284 17 Mining and quarrying 8,14 7,462 Real estate and construct",,no,,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,FIN-02,FIN,2012,1,121,"…  North East - - Rest of Africa - - 18,80 15,57 Concentration of risks of financial assets with credit risk exposure (a) Geographical sectors The following table breaks down the group’s main credit exposure at their carrying amounts, as categorised",,no,,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,FIN-03,FIN,2012,1,127,… nancial statements • depositor concentration; The maturity analysis for financial liabilities represents the basis Annual report and • local currency loan to deposit limit; for effective management of exposure to structural liquidity risk. • foreign ,,no,,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,FIN-04,FIN,2012,1,125,… cy. FX Normal vaR (US$) The table below shows the sensitivity of the bank’s net interest income in response to standardised parallel rate shocks. The impacts of the rate shocks on the bank’s net interest income are well within Minimum Average Maximum,,no,,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,FIN-05,FIN,2018,0,,"Not found; searched: expected credit loss, IFRS 9.",Nigerian SAS year; FIN-05 = 0 by convention.,no,,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,FIN-06,FIN,2014,1,103,… anding as at the year ended 1 December 2009. 33. Compliance with banking regulation The bank was penalised by the Central Bank of Nigeria (CBN) during the year for the following infractions: 46 - Late rendition of daily E-FASS returns (fine: N2 mill,,no,,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,ESG-01,ESG,2013,1,71,… atory approvals were subsequently ratified by the Sustainability relevant committee. Other information Social and environmental responsibility remains an important part of the group’s culture. The corporate social investment focus areas are education,"Section headed ""Sustainability"" on social and environmental responsibility and CSI focus areas (p71); weak, pre-NSBP.",no,,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,ESG-02,ESG,2013,0,,"Not found; searched: environmental risk, social risk.","Not found; searched: environmental risk, social risk. Environmental risk management section (p133) covers the bank's own operations and business associations generally, not assessment in lending.",no,,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,ESG-03,ESG,2009,1,56,… e Academy). Employees of the bank attend training Employment of disabled persons programmes organised by the Standard Bank Group (SBG) in South The bank continues to maintain a policy of giving fair consideration Africa and elsewhere and also partici,Policy on employment of disabled persons (p56); no employee gender breakdown.,no,,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,ESG-04,ESG,,0,,Not found; searched: climate.,Not found; searched: climate.,no,,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,ESG-05,ESG,2009,1,55,"i. Donations and charitable gifts The group made contributions to charitable and non – political organizations amounting to N81,10,000 (2008: N11,611,000) during the year. N vision 2020 National Economic Planning 25,000,000 Lagos State Security Trus",,yes,stakeholder,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,ETH-01,ETH,2006,0,,Not found; searched: whistle.,Not found; searched: whistle.,no,,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,ETH-02,ETH,2014,0,,Not found; searched: whistleblowing.,Not found; searched: whistleblowing.,no,,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,ETH-03,ETH,2006,1,71,"… commitment to conduct business professionally and The Code of Ethics rolled out in the bank in 2008 continued to operate ethically, the group has introduced policies to restrict the dealing during 2009. in securities by directors, shareholder represe",Code of Business Conduct and Ethics Policy and Directors Code of Conduct Policy listed (p75).,yes,related_party_conflicts,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,ETH-04,ETH,2015,1,71,"… entatives on the audit committee and employees. A personal account trading policy is Breaches of the code in place to prohibit employees and directors from trading in group securities during closed periods, which commences from 1 December The bank br",,no,,Hoppi (phase 2)
+stanbic,2009,stanbic_2009_c0,ETH-05,ETH,2011,0,,Not found; searched: complaints.,Not found; searched: complaints.,yes,stakeholder,Hoppi (phase 2)
 stanbic,2010,,BSI-01,BSI,2006,,,,No annual report available; left blank.,yes,board,
 stanbic,2010,,BSI-02,BSI,2006,,,,No annual report available; left blank.,yes,board,
 stanbic,2010,,BSI-03,BSI,2020,,,,No annual report available; left blank.,yes,board,

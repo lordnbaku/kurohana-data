@@ -192,8 +192,13 @@ Judgement calls:
 - BSI-04: 0 where retired directors show only retirement dates (FY2020, FY2021) or only new appointees are dated (FY2019 and earlier).
 - FY2009: BSI-02 = 0 (consultant: no independent directors appointed), BSI-03 = 0 (names and titles only), OWN-01 = 0 (no substantial-interest statement).
 
-## Stanbic IBTC (in progress, 16 Dec 2026)
-Scored so far: FY2023, FY2024, FY2025.
+## Stanbic IBTC (16 Dec 2026)
+Scored: FY2009 and FY2015-FY2025. Not scored: FY2013 and FY2014 (only 1-page NGX result notices on the box, marked partial). FY2010-FY2012 have no report.
+Archive search for FY2013/FY2014: annualreports.com slugs returned 404; DocsLib has a text preview of the "Stanbic IBTC Holdings PLC Annual report 2013" but the download page offers no PDF without sign-up, so FY2013 stays partial.
+- FY2015 and FY2016: statutory "Consolidated and Separate Annual Report" (stanbic_2015_c0, stanbic_2016_c0) with directors' report and corporate governance report, no director profiles or AGM notice. Classed as full annual report; flag for review.
+- FY2009: full Stanbic IBTC Bank PLC Annual Report 2009 (stanbic_2009_c0).
+- FY2009 judgement calls: BSI-03 unclear (board pages give qualifications, appointment year and directorships for most of the 18 directors, but none for Moses Adedoyin, Bhagwan Mahtani or Ratan Mahtani). BSI-08 = 0 (evaluation by "an independent consultant", not named). BSI-09 unclear (only "fully complied ... in relation to independent directors" and a general "complies with all applicable legislation, regulations, standards and codes"). BCM-04 = 0 (no board nomination committee in the framework). BCM-06 = 1 (credit committee composition and responsibilities, including insider related credits). BSI-04 = 1 (appointment year for every director). BSI-06 = 0 (no number of women stated).
+- FY2015: 38 ones; BCM-06 unclear; same conventions as FY2016. Diversity image page 24 viewed (board women 4 = 29%).
 - FY2025 and FY2023: full Annual Reports (stanbic_2025_c0, stanbic_2023_c1).
 - FY2024: only the statutory Consolidated and Separate Financial Statements are on the box (stanbic_2024_c0). It includes the directors' report, corporate governance report, CEO/CFO certifications and audit committee report, but no director profiles, AGM notice or sustainability section. Classed as full annual report; BSI-03, RPT-01, ESG-02, ESG-04 and RSK-05 are 0 partly because those sections are absent. Flag for review if a full FY2024 annual report is found.
 - Stanbic judgement calls: BCM-06 unclear where a "board credit committee" is only named (FY2023, FY2024); 0 in FY2025 (only a management Credit Committee). REM-02 = 1 where fee and sitting-allowance rates are shown separately (FY2023, FY2024); 0 where combined (FY2025). RPT-01 = 1 on the AGM general mandate for recurrent related party transactions (FY2023, FY2025). ETH-05 = 0: complaints management policy only, no numbers. RPT-03 FY2023 unclear (narrative on director-affiliated loans, no amount; image page read by OCR).
