@@ -125,3 +125,21 @@ stanbic,2023,scored,full annual report,stanbic_2023_c1,"Full Stanbic IBTC Holdin
 stanbic,2024,scored,full annual report,stanbic_2024_c0,"Stanbic IBTC Holdings PLC Consolidated and Separate Financial Statements for the year ended 31 December 2024 (180 pp), on the box (stanbic_2024_c0). Statutory annual report including directors report, corporate governance report, certifications and audit committee report, but no director profiles, AGM notice or sustainability section. No glossy annual report found on the box for FY2024. Classed as full annual report.",52,42,1,BCM-06,80.77,51,82.35,82.86,1,"PROXY: KBGDI items in CGDI topic areas (board, risk, audit, remuneration, stakeholder engagement, related party/conflicts). NOT the thesis CGDI.",75.0,83.33,77.78,60.0,60.0,100.0,100.0,100.0,66.67,83.33
 stanbic,2025,scored,full annual report,stanbic_2025_c0,"Full Stanbic IBTC Holdings PLC Annual Report for the year ended 31 December 2025 (195 pp), on the box (stanbic_2025_c0).",52,47,0,,90.38,51,90.2,88.57,0,"PROXY: KBGDI items in CGDI topic areas (board, risk, audit, remuneration, stakeholder engagement, related party/conflicts). NOT the thesis CGDI.",75.0,83.33,100.0,100.0,60.0,100.0,100.0,75.0,100.0,100.0
 stanbic,2026,blank_2026_interim_only,interim,,,,,,,,,,,,,,,,,,,,,,
+fcmb,2009,blank_no_report,,,,,,,,,,,,,,,,,,,,,,,
+fcmb,2010,blank_no_report,,,,,,,,,,,,,,,,,,,,,,,
+fcmb,2011,blank_no_report,,,,,,,,,,,,,,,,,,,,,,,
+fcmb,2012,partial,partial,,,,,,,,,,,,,,,,,,,,,,
+fcmb,2013,partial,partial,,,,,,,,,,,,,,,,,,,,,,
+fcmb,2014,not_yet_scored,,,,,,,,,,,,,,,,,,,,,,,
+fcmb,2015,not_yet_scored,,,,,,,,,,,,,,,,,,,,,,,
+fcmb,2016,not_yet_scored,,,,,,,,,,,,,,,,,,,,,,,
+fcmb,2017,not_yet_scored,,,,,,,,,,,,,,,,,,,,,,,
+fcmb,2018,not_yet_scored,,,,,,,,,,,,,,,,,,,,,,,
+fcmb,2019,not_yet_scored,,,,,,,,,,,,,,,,,,,,,,,
+fcmb,2020,not_yet_scored,,,,,,,,,,,,,,,,,,,,,,,
+fcmb,2021,not_yet_scored,,,,,,,,,,,,,,,,,,,,,,,
+fcmb,2022,not_yet_scored,,,,,,,,,,,,,,,,,,,,,,,
+fcmb,2023,scored,full annual report,fcmb_2023_c0,"Full FCMB Group Plc 2023 Annual Report & Accounts (248 pp, glossy), on the box (fcmb_2023_c0). Board evaluation report (p36) and auditor report (pp58-63) are image pages, OCR-checked at 80 dpi.",52,49,1,BCM-06,94.23,51,94.12,94.29,1,"PROXY: KBGDI items in CGDI topic areas (board, risk, audit, remuneration, stakeholder engagement, related party/conflicts). NOT the thesis CGDI.",100.0,83.33,100.0,100.0,80.0,100.0,100.0,100.0,66.67,100.0
+fcmb,2024,scored,full annual report,fcmb_2024_c1,"Full FCMB Group Plc 2024 Annual Report & Accounts (252 pp, glossy), on the box (fcmb_2024_c1). Director profiles are not printed: p33 says the detailed profiles are on the FCMB Group website. Auditor report pages 61-68 are image pages, OCR-checked at 80 dpi (KAM on p62).",52,47,1,BCM-06,90.38,51,90.2,88.57,1,"PROXY: KBGDI items in CGDI topic areas (board, risk, audit, remuneration, stakeholder engagement, related party/conflicts). NOT the thesis CGDI.",100.0,83.33,77.78,100.0,80.0,100.0,100.0,100.0,66.67,100.0
+fcmb,2025,scored,full annual report,fcmb_2025_c1,"Full FCMB Group Plc 2025 Annual Report & Accounts (266 pp, glossy), on the box (fcmb_2025_c1). Source: box copy (NGX/IR).",52,49,1,BCM-06,94.23,51,94.12,94.29,1,"PROXY: KBGDI items in CGDI topic areas (board, risk, audit, remuneration, stakeholder engagement, related party/conflicts). NOT the thesis CGDI.",100.0,83.33,100.0,100.0,80.0,100.0,100.0,100.0,66.67,100.0
+fcmb,2026,blank_2026_interim_only,interim,,,,,,,,,,,,,,,,,,,,,,
