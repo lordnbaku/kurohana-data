@@ -233,3 +233,9 @@ FCMB finished (16 Dec 2026, about 01:45 London). Scored FY2013-FY2025.
 - AUD-02: FY2010 and FY2009 = 1 because the risk section describes the role/mandate of internal audit (provide an independent assessment and evaluation of the operational risk framework); borderline. FY2011 = 0 (only committee oversight of internal audit). FY2010 was changed from 0 to 1 for consistency with FY2009.
 - FY2010: BSI-06 = 0 (no number of women on the board); ETH-05 = 0 (no complaint numbers).
 - FY2009: REM-02 = 0 (combined Fees and sitting allowances); FIN-01 = 1 on the NPL amount in the GMD review (p10); RPT-03 = 1 on the aggregated insider credits in note 36 (p84); OWN-04 = 0, borderline (shareholders' fora mentioned, p31).
+
+## Sterling (16 Dec 2026)
+
+- FY2025 scored on the Sterling Bank Limited Annual Report & Financial Statements 2025 (266 pp, sterling_2025_c1), the bank-level full report, preferred over the holdings company reports. 46 ones, 1 unclear (BSI-09: "ensures compliance" wording, no clear board statement of level of compliance).
+- BSI-04 = 0: profiles give joining dates for 9 of 11 directors; the profiles of Tunde Adeola and Raheem Owodeyi give none. OWN-02 = 0 and ETH-04 = 0: the Bank is wholly owned by Sterling Financial Holdings and neither is disclosed. RPT-01 = 0, ETH-02 = 0.
+- FY2024-FY2009 not yet scored.
