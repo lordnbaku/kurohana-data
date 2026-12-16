@@ -266,5 +266,6 @@ FCMB finished (16 Dec 2026, about 01:45 London). Scored FY2013-FY2025.
 - FY2016 scored on the Diamond Bank Plc Annual Report 2016 (244 pp, wb_diamond_annual_report_2016), the full annual report with a sustainability report and the external consultant's board assessment. 45 ones, 0 unclear. Zeros: BSI-04, RSK-03, RSK-05, RSK-06, FIN-05 (IAS 39 year), ETH-02 (no whistleblowing outcomes), ESG-04 (only operational carbon footprint goals, as Sterling FY2014; borderline).
   - BSI-08 = 1: board assessment by PricewaterhouseCoopers (p76). ESG-01 = 1 and ESG-02 = 1 (sustainability report, E&S risk management, p223). ETH-04 = 1 (insider trading policy, p70).
 - FY2015 scored on the Diamond Bank Plc Annual Report 2015 (205 pp, af_ng-diamon-2015-ar-00), the full annual report with a CSR/sustainability section and the PwC board assessment (p69). Many pages are images and were OCR-read at 110 dpi. 44 ones, 0 unclear. Zeros as FY2016, plus AUD-04 (no key audit matters before 2016).
-- Diamond FY2014-FY2009 not yet scored.
+- FY2014 scored on the Diamond Bank Plc Annual Report & Accounts 2014 (289 pp, af_ng-diamon-2014-ar-00), the full annual report with a CSR/sustainability section and the PwC board assessment (p89). All pages are images and were OCR-read at 110 dpi. 44 ones, 0 unclear. Zeros as FY2015: RSK-03, RSK-05, RSK-06, AUD-04, FIN-05, ESG-04, BSI-04, ETH-02. BSI-03 = 1 (profiles cover directors in office at year end; two directors who left during the year are not profiled), borderline.
+- Diamond FY2013-FY2009 not yet scored.
 
