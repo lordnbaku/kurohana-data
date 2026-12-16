@@ -263,5 +263,7 @@ FCMB finished (16 Dec 2026, about 01:45 London). Scored FY2013-FY2025.
   - AUD-02 = 1 borderline: Corporate Audit Group "performs an independent assessment" of the operational risk framework (p112), internal auditors listed as providing independent assurance (p59), and the Board Audit Committee reviews the scope of the internal audit function (p14).
   - RPT-01 = 1 weak: Governance and Personnel Committee "Monitor the procedures established for compliance with regulatory requirements for related party transactions" (p14).
 - FY2017 scored on Diamond Bank Plc and Subsidiary Companies Annual Report 31 December 2017 (160 pp, af_ng-diamon-2017-ar-00), same format as FY2018. 43 ones, 0 unclear. Zeros as FY2018, plus RSK-05 (no fraud and forgeries analysis) and ETH-04 (no insider trading policy). AUD-02 = 1 on "Corporate Audit provides independent and objective assurance" (p20).
-- Diamond FY2016-FY2009 not yet scored. FY2016 has a full annual report (wb_diamond_annual_report_2016, 244 pp, with a sustainability report).
+- FY2016 scored on the Diamond Bank Plc Annual Report 2016 (244 pp, wb_diamond_annual_report_2016), the full annual report with a sustainability report and the external consultant's board assessment. 45 ones, 0 unclear. Zeros: BSI-04, RSK-03, RSK-05, RSK-06, FIN-05 (IAS 39 year), ETH-02 (no whistleblowing outcomes), ESG-04 (only operational carbon footprint goals, as Sterling FY2014; borderline).
+  - BSI-08 = 1: board assessment by PricewaterhouseCoopers (p76). ESG-01 = 1 and ESG-02 = 1 (sustainability report, E&S risk management, p223). ETH-04 = 1 (insider trading policy, p70).
+- Diamond FY2015-FY2009 not yet scored.
 
