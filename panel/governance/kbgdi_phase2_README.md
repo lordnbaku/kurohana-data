@@ -255,3 +255,12 @@ FCMB finished (16 Dec 2026, about 01:45 London). Scored FY2013-FY2025.
 - FY2010 scored on the Sterling Bank Plc Annual Report & Financial Statements 2010 (125 pp, sterling_2010_c0), the full annual report. 28 ones, 1 unclear (BCM-04, as FY2011-FY2013). Zeros as FY2011, plus BSI-06 (no board gender analysis), RSK-06 (no business continuity mention) and ETH-05 (no customer complaints disclosure). ESG-03 = 1 on the disability employment policy (p23), as for other banks' earlier years.
 - FY2009 scored on Sterling Bank Plc Group Financial Statements for the 15 months ended 31 December 2009 (105 pp, sterling_2009_c0). This is a statements pack (governance report, directors' report, financial statements) with no chairman/MD statements, board pages or external consultant appraisal, so doc_type is "financial-statements pack". 26 ones, 1 unclear (BCM-04, as FY2010-FY2013). Zeros as FY2010, plus BSI-02 (no independent directors named) and BSI-08 (no board appraisal). It is the only Sterling copy held for FY2009; a fuller annual report was not searched for.
 - Sterling FY2009-FY2025 complete.
+
+## Diamond Bank (expansion; 16 Dec 2026)
+
+- FY2018 scored on Diamond Bank Plc and Subsidiary Companies Annual Report 31 December 2018 (169 pp, access_diamond_fy2018, the copy filed by Access Bank as successor): directors' report, corporate governance report and financial statements, with no chairman/MD statements or sustainability report. 45 ones, 0 unclear. Zeros: BSI-04 (appointment dates for some directors only), BSI-08 (evaluation of NEDs by "an independent external consultant", not named, no report), RSK-03, RSK-06 (liquidity contingency plans only), ESG-01 (the auditors' other-information paragraph mentions a CSR report, none is in the document), ESG-02, ESG-04.
+  - BSI-09 = 1 on "Diamond Bank is managed in compliance with relevant Laws, Regulations, Codes of Corporate Governance and International Best Practices" (p11); borderline, for review.
+  - AUD-02 = 1 borderline: Corporate Audit Group "performs an independent assessment" of the operational risk framework (p112), internal auditors listed as providing independent assurance (p59), and the Board Audit Committee reviews the scope of the internal audit function (p14).
+  - RPT-01 = 1 weak: Governance and Personnel Committee "Monitor the procedures established for compliance with regulatory requirements for related party transactions" (p14).
+- Diamond FY2017-FY2009 not yet scored.
+
