@@ -176,6 +176,6 @@ sterling,2020,not_yet_scored,,,,,,,,,,,,,,,,,,,,,,,
 sterling,2021,not_yet_scored,,,,,,,,,,,,,,,,,,,,,,,
 sterling,2022,not_yet_scored,,,,,,,,,,,,,,,,,,,,,,,
 sterling,2023,not_yet_scored,,,,,,,,,,,,,,,,,,,,,,,
-sterling,2024,not_yet_scored,,,,,,,,,,,,,,,,,,,,,,,
+sterling,2024,scored,full annual report,sterling_2024_c1_ocr,"Sterling Bank Ltd Annual Report & Financial Statements 2024 (265 pp, sterling_2024_c1), the bank-level full annual report, preferred over the Sterling Financial Holdings reports. Low-text pages 97, 116, 125, 182 and 188 OCR-read at 80 dpi.",52,46,1,BSI-09,88.46,51,88.24,91.43,1,"PROXY: KBGDI items in CGDI topic areas (board, risk, audit, remuneration, stakeholder engagement, related party/conflicts). NOT the thesis CGDI.",100.0,100.0,77.78,100.0,60.0,100.0,75.0,100.0,66.67,100.0
 sterling,2025,scored,full annual report,sterling_2025_c1_ocr,"Sterling Bank Limited Annual Report & Financial Statements 2025 (266 pp), the bank-level full annual report, preferred over the Sterling Financial Holdings Company Plc report (284 pp) and the 201 pp holdings statutory copy. Mostly text; image pages 116 (auditor report), 120 and 171 (sector table, viewed as image) OCR-read at 80 dpi; other low-text pages are section dividers.",52,46,1,BSI-09,88.46,51,88.24,91.43,1,"PROXY: KBGDI items in CGDI topic areas (board, risk, audit, remuneration, stakeholder engagement, related party/conflicts). NOT the thesis CGDI.",100.0,100.0,77.78,100.0,60.0,100.0,75.0,100.0,66.67,100.0
 sterling,2026,blank_2026_interim_only,interim,,,,,,,,,,,,,,,,,,,,,,
