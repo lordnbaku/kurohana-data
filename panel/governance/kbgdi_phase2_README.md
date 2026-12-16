@@ -219,3 +219,11 @@ FCMB finished (16 Dec 2026, about 01:45 London). Scored FY2013-FY2025.
 - FY2015 and FY2014: BSI-04 = 0 (appointment dates not given for every director), BSI-07 = 0, RSK-03 = 0 (no management certification), AUD-04 = 0 (pre-KAM); BSI-09 unclear (only the consultant says the Board "substantially complied"); ETH-01 = 0 in FY2015, 1 in FY2014 (whistle blowing policy mentioned, p29). FY2014 REM-02 = 0 (combined "Fees and sitting allowances"); same for FY2013. FY2014 ETH-03 = 0.
 - FY2013: BSI-02 = 0 (no independent director named), BSI-03 = 0 (no profiles), RSK-05 = 0, ETH-04 = 0.
 - FY2012 stays partial (6-page document). FY2009-FY2011 have no report.
+
+## Union Bank (16 Dec 2026; scored to FY2022 only)
+
+- FY2022-FY2017 scored (all full annual reports on the box, AfricanFinancials / NGX copies). FY2016-FY2009 not yet scored.
+- FY2018: glossy 2018 Annual Report with board profiles (af_ng-ubn-2018-ar-00), preferred over the 171 pp NGX statutory copy; 41 ones.
+- FY2017: statutory-style Annual Report (150 pp, af_ng-ubn-2017-ar-00; image pages 1, 35-44, 147 OCR-read); 38 ones. BSI-03/BSI-04 = 0 (no director profiles). BCM-04 = 0 (no nomination committee; Board Establishment and Services Committee covers staff appointments and succession only), judgement call.
+- BSI-09: FY2022 unclear (consultant only, qualified wording); FY2021, FY2018, FY2017 = 0 (no board statement), borderline 0 vs unclear, for review.
+- OWN-04 = 1 on the Complaints Management Policy for shareholders (weak, for review); RSK-05 FY2022 = 1 on "Provision for fraud and forgeries" (amount only), borderline.
