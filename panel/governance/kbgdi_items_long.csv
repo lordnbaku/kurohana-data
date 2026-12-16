@@ -6811,58 +6811,58 @@ fcmb,2013,,ETH-02,ETH,2014,partial,,,Partial document (not a full annual report)
 fcmb,2013,,ETH-03,ETH,2006,partial,,,Partial document (not a full annual report); not scored.,yes,related_party_conflicts,
 fcmb,2013,,ETH-04,ETH,2015,partial,,,Partial document (not a full annual report); not scored.,no,,
 fcmb,2013,,ETH-05,ETH,2011,partial,,,Partial document (not a full annual report); not scored.,yes,stakeholder,
-fcmb,2014,,BSI-01,BSI,2006,,,,Not yet scored.,yes,board,
-fcmb,2014,,BSI-02,BSI,2006,,,,Not yet scored.,yes,board,
-fcmb,2014,,BSI-03,BSI,2020,,,,Not yet scored.,yes,board,
-fcmb,2014,,BSI-04,BSI,2020,,,,Not yet scored.,yes,board,
-fcmb,2014,,BSI-05,BSI,2014,,,,Not yet scored.,yes,board,
-fcmb,2014,,BSI-06,BSI,2013,,,,Not yet scored.,yes,board,
-fcmb,2014,,BSI-07,BSI,2020,,,,Not yet scored.,yes,board,
-fcmb,2014,,BSI-08,BSI,2006,,,,Not yet scored.,yes,board,
-fcmb,2014,,BSI-09,BSI,2006,,,,Not yet scored.,yes,board,
-fcmb,2014,,BCM-01,BCM,2014,,,,Not yet scored.,yes,board,
-fcmb,2014,,BCM-02,BCM,2006,,,,Not yet scored.,yes,audit,
-fcmb,2014,,BCM-03,BCM,2006,,,,Not yet scored.,yes,risk,
-fcmb,2014,,BCM-04,BCM,2014,,,,Not yet scored.,yes,board,
-fcmb,2014,,BCM-05,BCM,2006,,,,Not yet scored.,yes,remuneration,
-fcmb,2014,,BCM-06,BCM,2006,,,,Not yet scored.,yes,risk,
-fcmb,2014,,OWN-01,OWN,2009,,,,Not yet scored.,no,,
-fcmb,2014,,OWN-02,OWN,2009,,,,Not yet scored.,no,,
-fcmb,2014,,OWN-03,OWN,2015,,,,Not yet scored.,no,,
-fcmb,2014,,OWN-04,OWN,2014,,,,Not yet scored.,yes,stakeholder,
-fcmb,2014,,REM-01,REM,2014,,,,Not yet scored.,yes,remuneration,
-fcmb,2014,,REM-02,REM,2014,,,,Not yet scored.,yes,remuneration,
-fcmb,2014,,REM-03,REM,2012,,,,Not yet scored.,yes,remuneration,
-fcmb,2014,,REM-04,REM,2020,,,,Not yet scored.,yes,remuneration,
-fcmb,2014,,RSK-01,RSK,2006,,,,Not yet scored.,yes,risk,
-fcmb,2014,,RSK-02,RSK,2012,,,,Not yet scored.,yes,risk,
-fcmb,2014,,RSK-03,RSK,2009,,,,Not yet scored.,yes,risk,
-fcmb,2014,,RSK-04,RSK,2012,,,,Not yet scored.,yes,risk,
-fcmb,2014,,RSK-05,RSK,2014,,,,Not yet scored.,no,,
-fcmb,2014,,RSK-06,RSK,2014,,,,Not yet scored.,yes,risk,
-fcmb,2014,,AUD-01,AUD,2009,,,,Not yet scored.,yes,audit,
-fcmb,2014,,AUD-02,AUD,2006,,,,Not yet scored.,yes,audit,
-fcmb,2014,,AUD-03,AUD,2009,,,,Not yet scored.,yes,audit,
-fcmb,2014,,AUD-04,AUD,2016,,,,Not yet scored.,yes,audit,
-fcmb,2014,,RPT-01,RPT,2015,,,,Not yet scored.,yes,related_party_conflicts,
-fcmb,2014,,RPT-02,RPT,2012,,,,Not yet scored.,yes,related_party_conflicts,
-fcmb,2014,,RPT-03,RPT,2009,,,,Not yet scored.,yes,related_party_conflicts,
-fcmb,2014,,FIN-01,FIN,2012,,,,Not yet scored.,no,,
-fcmb,2014,,FIN-02,FIN,2012,,,,Not yet scored.,no,,
-fcmb,2014,,FIN-03,FIN,2012,,,,Not yet scored.,no,,
-fcmb,2014,,FIN-04,FIN,2012,,,,Not yet scored.,no,,
-fcmb,2014,,FIN-05,FIN,2018,,,,Not yet scored.,no,,
-fcmb,2014,,FIN-06,FIN,2014,,,,Not yet scored.,no,,
-fcmb,2014,,ESG-01,ESG,2013,,,,Not yet scored.,no,,
-fcmb,2014,,ESG-02,ESG,2013,,,,Not yet scored.,no,,
-fcmb,2014,,ESG-03,ESG,2009,,,,Not yet scored.,no,,
-fcmb,2014,,ESG-04,ESG,,,,,Not yet scored.,no,,
-fcmb,2014,,ESG-05,ESG,2009,,,,Not yet scored.,yes,stakeholder,
-fcmb,2014,,ETH-01,ETH,2006,,,,Not yet scored.,no,,
-fcmb,2014,,ETH-02,ETH,2014,,,,Not yet scored.,no,,
-fcmb,2014,,ETH-03,ETH,2006,,,,Not yet scored.,yes,related_party_conflicts,
-fcmb,2014,,ETH-04,ETH,2015,,,,Not yet scored.,no,,
-fcmb,2014,,ETH-05,ETH,2011,,,,Not yet scored.,yes,stakeholder,
+fcmb,2014,fcmb_2014_c1,BSI-01,BSI,2006,1,42,"… ormity with overall Group strategy and direction. The Board is composed of 10 Directors made up of nine Non-Executive and one Executive Director, in  Transparency and full disclosure of accurate, line with international best practice, which require",,yes,board,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,BSI-02,BSI,2006,1,14,"… eam oil & gas transaction in 2014 Bismarck Rewane served as an independent non- - the purchase, by Oando Energy Resources Ltd., executive director throughout the year. of the Nigerian upstream oil and gas business of ConocoPhillips, a transaction for","Chairman's statement: ""Bismarck Rewane served as an independent non-executive director throughout the year"" (p14). Only one INED named.",yes,board,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,BSI-03,BSI,2020,1,36,…  Obaseki Chairman Managing Director Jonathan Long holds a bachelor’s degree (1967) Peter Obaseki holds a BSc and MSc in Computer and master’s degree (1970) from Balliol College; Science as well as an MBA in Finance from the and a doctorate degree (19,Profiles with qualifications and experience for each of the 10 directors (pp29-33).,yes,board,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,BSI-04,BSI,2020,0,,"Not found for every director; searched: appointed, joined the board, date of appointment. Profiles (pp36-40) give appointment details only for some directors.",,yes,board,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,BSI-05,BSI,2014,1,43,"… rs  Investment and capital management, investor The Board of Directors met six times during relations, Group financial and statutory the year as noted below: reporting, articulation and approval of Group Board of Directors’ meetings held in 2014 po",,yes,board,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,BSI-06,BSI,2013,1,54,… ort for the year ended 31 December 2014 continued Gender analysis of the Board of the Company is as follows: 2014 Number % Male Female Total Male Female Managing Director 1 - 1 10 - Other Executive Directors - - - - - Non-Executive Directors 9 - 9 90,,yes,board,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,BSI-07,BSI,2020,0,,"Not found; searched: induction, orientation, training of directors, capacity building.",,yes,board,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,BSI-08,BSI,2006,1,41,… CSL) was recommendations and made recommendations engaged by FCMB Group Plc to carry out an aimed at further improving the performance of appraisal of the Board’s performance for the the Board’s oversight functions. year ended 31 December 2014. Our e,Board evaluation report by external consultants (p41).,yes,board,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,BSI-09,BSI,2006,unclear,41,"ents Information Opening Information Board Evaluation Report 26 February 2015 The Board has a responsibility to put in place structures, policies and processes that will ensure The Chairman the Company’s sustainability. As Consult","Only the external consultant says the Board ""has substantially complied with the provisions of the Codes""; no board statement of compliance found. Qualified = unclear, as FY2015.",yes,board,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,BCM-01,BCM,2014,1,44,… tee is made up of Committee Meetings Held in 2014 five Non-Executive Directors (at least one of 22 Jul 27 Oct whom should be an independent director). The 2014 2014 Managing Director is required to be in attendance Mr Olutola O Mobolurin at all meeti,"Combined Board Risk, Audit and Finance Committee (p52).",yes,board,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,BCM-02,BCM,2006,1,45,"… ion  Keep under review the effectiveness of the Statutory Audit Committee Meetings Held Company’s system of accounting and internal in 2014 control; Make recommendations to the Board 19 19 22 22 28 with regard to the appointment of, removal Feb Mar",,yes,audit,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,BCM-03,BCM,2006,1,44,… tee is made up of Committee Meetings Held in 2014 five Non-Executive Directors (at least one of 22 Jul 27 Oct whom should be an independent director). The 2014 2014 Managing Director is required to be in attendance Mr Olutola O Mobolurin at all meeti,"Combined Board Risk, Audit and Finance Committee (p52).",yes,risk,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,BCM-04,BCM,2014,1,44,"… s, listed below, with their Its functions include nominating new directors to respective responsibilities and roles clearly the Board; recommending remuneration policy defined. for the Group; overseeing board performance and evaluation within the Gro",,yes,board,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,BCM-05,BCM,2006,1,44,"… ive responsibilities and roles clearly the Board; recommending remuneration policy defined. for the Group; overseeing board performance and evaluation within the Group, as well as, Risk, Audit and Finance Committee (RAF) succession planning for key p",,yes,remuneration,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,BCM-06,BCM,2006,unclear,91,… ommittee Risk Management Committee Board Board of Board Credit Committee Board Audit and Risk Management Committee committee Directors Board of Directors A three lines of defence system is in place for the and finance. These departments develop polic,"""The Board Credit Committee (BCC) is another important sub-committee"" in the risk framework (p102); no composition given and not among the HoldCo board committees listed (pp40-41).",yes,risk,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,OWN-01,OWN,2009,1,51,"… .74 Total 528,348 100.00 19,802,710,781 100.00 h. Substantial Interest in Shares The Company's authorised share capital is N15 billion divided into 30 billion ordinary shares of 50 kobo each of which 19,802,710,781 ordinary shares are issued and full",,no,,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,OWN-02,OWN,2009,1,49,… ing The Board of Directors recommended a cash The direct and indirect interests of Directors in the dividend of 25 kobo per issued and paid up issued share capital of the Company as recorded ordinary share for the year ended 31 December in the regist,,no,,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,OWN-03,OWN,2015,1,50,… financial statements. Company during the year. g. Shareholding Analysis The shareholding pattern of FCMB Group Plc as at 31 December 2014 is as stated below: Share range No. of shareholders % of shareholders No. of shareholdings % of shareholdings 1–,,no,,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,OWN-04,OWN,2014,1,46,… e. The Group continues to take necessary steps to promote shareholder rights. All stakeholders are invited to report any concern about a threatened/suspected breach of any corporate governance requirement to the office of the Company Secretary. Secur,"""The Group continues to take necessary steps to promote shareholder rights"" (p48); weaker than later years.",yes,stakeholder,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,REM-01,REM,2014,0,,"Not found; searched: remuneration policy, remuneration philosophy, remuneration framework. Only the GRC function ""recommending the remuneration policy for the Group"" (p38).",,yes,remuneration,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,REM-02,REM,2014,0,,"Not found separately; searched: fees, sitting allowances. Directors' remuneration note shows one combined line ""Fees and sitting allowances"" (p188), which scores 0 by the combined-line convention.","Combined line ""Fees and sitting allowances"" (p188); 0 by convention.",yes,remuneration,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,REM-03,REM,2012,1,188,"… sitting allowances 271,652 155,566 110,102 28,650 Executive compensation 525,036 463,787 73,324 24,700 796,688 619,353 183,426 53,350 Directors' other expenses 84,715 100,158 694 – 881,403 719,511 184,120 53,350 The Directors' remuneration shown abov",,yes,remuneration,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,REM-04,REM,2020,0,,"Not found; searched: productivity bonus, performance bonus, tied to performance, incentive, clawback.","Only a hypothetical: share options, if ever granted, ""shall be tied to performance"" (p46); no performance-linked pay disclosed.",yes,remuneration,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,RSK-01,RSK,2006,1,90,"… taff expected to act with courageous integrity in Risk management framework conducting their duties. Staff are supported by a The Board of FCMB Group is responsible for disclosure line which enables them to raise the risk oversight of the Group, sett",,yes,risk,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,RSK-02,RSK,2012,1,44,… tee is made up of Committee Meetings Held in 2014 five Non-Executive Directors (at least one of 22 Jul 27 Oct whom should be an independent director). The 2014 2014 Managing Director is required to be in attendance Mr Olutola O Mobolurin at all meeti,"Combined Board Risk, Audit and Finance Committee (p52).",yes,risk,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,RSK-03,RSK,2009,0,,"Not found; searched: certification, management report, section 405. No management certification or internal-control report in this report.",,yes,risk,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,RSK-04,RSK,2012,1,127,"… Information Capital adequacy computation: Note on capital adequacy ratio BANKING GROUP The Basel II capital adequacy ratio was 19% for the Banking Group as at 31 December 2014, 2014 2013 which is above the CBN minimum capital N’000 N’000 adequacy req",,yes,risk,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,RSK-05,RSK,2014,1,146,"…  Entertainment expenses 297,476 294,190 605 1,224 Fraud and forgery expense 24,000 14,000 - - Rental expenses 4,589 6,414 - - Legal claims expenses 50,175 2,000 - - Regulatory charges 17,737 2,298 13,268 2,298 Other accounts written-off 60,581 331,45","Amount only: ""Fraud and forgery expense"" (Group, p202). Borderline, as other FCMB years.",no,,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,RSK-06,RSK,2014,0,,"Not found; searched: business continuity, 22301, disaster recovery, contingency plan. Only ""Business Continuity Management"" as a unit label in the compliance organisation chart (p100).","Awards list records ""ISO 22301:2012 Certification for Business Continuity Management System"" (p19). Borderline: certification only, no description of the BCM plan; for review.",yes,risk,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,AUD-01,AUD,2009,1,145,"… 1,932 9 Security expenses 2,018,058 1,803,567 - - Auditors' remuneration 253,970 240,412 30,000 20,000 Professional charges 2,341,932 2,179,383 90,364 40,657 23,966,276 19,736,076 387,930 117,323 FCMB Group Plc Annual Report and Accounts 2014 143",,yes,audit,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,AUD-02,AUD,2006,1,95,"… ng and controls. (a) Internal Audit Risk appetite Group Internal Audit provides independent assessment of the adequacy of, and compliance Risk appetite is an expression of the level and with, the Group’s established policies and type of risks that th","Uniform AUD-02 rule: ""Group Internal Audit provides independent assessment of the adequacy of, and compliance with, the Group's established policies and procedures"" as third line of defence (p119).",yes,audit,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,AUD-03,AUD,2009,1,57,… rnance Statements Information Opening Information Audit Committee Report For the financial year ended 31 December 2014 to The Audit Committee comprises the following the members of FCMB Group Plc. Non-Executive Directors and Shareholders’ representat,,yes,audit,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,AUD-04,AUD,2016,0,,Not found; searched: key audit matters. FY2014 predates KAM reporting.,,yes,audit,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,RPT-01,RPT,2015,0,,"Not found; searched: related party, general mandate, arm's length.","Not found; searched: related party, general mandate, arm's length. No approval policy or AGM mandate found.",yes,related_party_conflicts,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,RPT-02,RPT,2012,1,176,… December 2014 continued 45 Group Subsidiaries and Related Party Transactions (a) Parent and Ultimate Controlling Party FCMB Group Plc is the ultimate parent company and its subsidiaries are as listed in Note (b) below. (b) Subsidiaries Transactions b,,yes,related_party_conflicts,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,RPT-03,RPT,2009,1,184,…  N9.89 billion (31 December 2013: N11.56 billion) representing credits facilities to companies in which certain Directors have interests. The balances as at 31 December 2014 and 31 December 2013 were as follows: 31 31 Name of Directors December Decem,,yes,related_party_conflicts,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,FIN-01,FIN,2012,1,48,"… 30 Proposed dividend per share (Kobo) 25 30 25 30 Total non-performing loans and advances 22,962,196 17,962,321 - - Total non-performing loans to total gross loans and advances (%) 3.63 3.88 - - 46 FCMB Group Plc Annual Report and Accounts 2014",,no,,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,FIN-02,FIN,2012,1,106,"… nts for the year ended 31 December 2014 continued Concentration of credit risk The Group monitors concentrations of credit risk by sector and by geographic location. An analysis of concentration of credit risk from loans and advances, lending commitm",,no,,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,FIN-03,FIN,2012,1,109,… idity risk during the year is as presented below: Maturity analysis for financial assets and liabilities The table below analyses financial assets and liabilities of the Group into relevant maturity groupings based on the remaining period at balance ,,no,,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,FIN-04,FIN,2012,1,116,"… ,382,081 6,880,125 1,731,767 54,631,586 5,956,542 Sensitivity of projected net interest income The management of interest rate risk against basis include a 50 basis point and 100 basis interest rate gap is supplemented by monitoring point (bp) parall",,no,,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,FIN-05,FIN,2018,0,,"Not found; searched: expected credit loss, IFRS 9 staging. FY2014 is an IAS 39 year; FIN-05 = 0 by convention.",,no,,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,FIN-06,FIN,2014,1,189,… stitutions Act and relevant CBN circulars and was penalised as follows: Number of Penalties Section Nature times N’000 CBN circular ref: BSD/DIR/GEN/ LAB/06/025 of 30 May 2013 The Bank failed to satisfactorily implement and section 60 of BOFI Act 199,,no,,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,ESG-01,ESG,2013,1,25,… rnance Statements Information Opening Information Corporate Social Responsibility FCMB and Sustainability policies and procedures aimed at integrating Social and Environmental Management System Our vision at FCMB Group Plc (the Group) is ‘to (SEMS) i,,no,,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,ESG-02,ESG,2013,1,25,"…  contributor to, Nigeria’s economic to a specific Environmental and Social (E&S) development. For us, building a successful and risk category. This process is automated on sustainable business goes beyond financial the bank’s credit application softw",,no,,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,ESG-03,ESG,2009,1,26,"…  with FCMB has identified the key areas where its disabilities in its workforce. These include visually business impacts the environment as follows: impaired staff and employees with prosthetic energy consumption and efficiency, waste limbs, all of w",,no,,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,ESG-04,ESG,,0,,"Not found; searched: climate, carbon, greenhouse, emissions. Cook-stove project ""creating awareness of climate change issues"" (p34) is a community initiative, not climate-related disclosure.",,no,,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,ESG-05,ESG,2009,1,51,"…  (AMCON) 1,281,403,966 6.47 1,275,436,139 6.44 i. Donations and Charitable Gifts The Group made contributions to charitable and non-political organisations amounting to N363,448,893 (2013: N439,542,520) during the year. Beneficiary Amount The Victim ",,yes,stakeholder,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,ETH-01,ETH,2006,1,29,… nt) completed the Managing event under the Bank’s whistle blowing policy. Environmental and Social Performance and the International Finance Corporation’s (IFC) Our Corporate Social sustainability training on FCMB’s e-learning Responsibility in Actio,"Sustainability section mentions ""the Bank's whistle blowing policy"" (p29) and the audit committee report mentions the whistle blowing channel (p57); policy mentioned only, no channels listed.",no,,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,ETH-02,ETH,2014,0,,Not found; searched: whistleblowing reports received/investigated/outcomes.,"Not found; searched: whistleblowing reports received/investigated/outcomes. Whistleblowing framework and Ethics Line described (pp31, 51); audit committee found the channel adequate (p67).",no,,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,ETH-03,ETH,2006,0,,"Not found; searched: code of conduct, code of ethics.",,yes,related_party_conflicts,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,ETH-04,ETH,2015,1,46,… quirement to the office of the Company Secretary. Security Trading Policy The company has a security trading policy which is being adhered to. Disclosure to the Shareholders The directors’ fees for the financial year ending 31 December 2015 shall be ,,no,,Hoppi (phase 2)
+fcmb,2014,fcmb_2014_c1,ETH-05,ETH,2011,1,55,… nce Statements Information Opening Information m. Customer Complaints The banking subsidiary had 28 pending The total amount resolved was N668.64 million complaints at the beginning of the year and (2013: N281.73 million) while the total disputed rec,"Customer complaints table with numbers, amounts claimed and refunded (p308).",yes,stakeholder,Hoppi (phase 2)
 fcmb,2015,fcmb_2015_c1,BSI-01,BSI,2006,1,35,"… e  actions are taken on a fully informed basis, The Board is composed of 10 Directors made up in good faith with due diligence and care of nine Non-Executive Directors and one Executive and in the best interest of the Group and Director, in line wi",,yes,board,Hoppi (phase 2)
 fcmb,2015,fcmb_2015_c1,BSI-02,BSI,2006,1,41,"… ) 190,166,756 – 190,166,756 – Mr Bismarck Rewane (Non-Executive Independent Director) 1,112,280 – 1,112,280 – Mr Olusegun Odubogun (Non-Executive Independent Director) 190,000 – 190,000 – Alhaji Mustapha Damcida (Non-Executive Director) – – - – Mr Ol",Independent non-executive directors named in the directors shareholding table (p53).,yes,board,Hoppi (phase 2)
 fcmb,2015,fcmb_2015_c1,BSI-03,BSI,2020,1,29,…  Obaseki Chairman Managing Director Jonathan Long holds a bachelor’s degree (1967) Peter Obaseki holds a BSc and MSc in Computer and master’s degree (1970) from Balliol College; Science as well as an MBA in Finance from the and a doctorate degree (19,Profiles with qualifications and experience for each of the 10 directors (pp29-33).,yes,board,Hoppi (phase 2)
