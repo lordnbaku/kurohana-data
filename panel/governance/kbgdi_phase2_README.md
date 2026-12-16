@@ -20,7 +20,8 @@ Status values: scored, partial, blank_no_report, blank_2026_interim_only, not_ye
   - Documents: 2025 pilot AR (uba_fy25_ar); 2020-2024 full annual reports (uba_2020_c1, uba_2021_c1, uba_2022_c0, uba_2023_c1, uba_2024_c0); 2016-2018 annual reports (uba_2016_c1, uba_2017_c0, uba_2018_c1); 2009-2015 annual reports (uba_2009_c0 to uba_2015_c0, English versions, not the French twins).
   - FY2019: only the Consolidated and Separate Financial Statements pack (uba_2019_c0, 151 pp) is available. It has the directors' report, corporate governance report, audit committee report and auditor's report, but no director profiles and no sustainability report. Items that live only in those missing sections (BSI-03, ESG-01, ESG-02, RSK-06, ETH-01) are scored 0 because they are not in the document, not because UBA did not disclose them. FY2019 is therefore understated against FY2018 and FY2020.
   - FY2009 covers the 9 months to 31 Dec 2009 after the year-end change (comparatives are to 30 Sep 2008).
-- Next: First, Fidelity, Stanbic, FCMB, Union, Sterling, then the expansion banks.
+- First: in progress. FY2025 scored (financial-statements pack incl. governance report; carried over from the pilot, with BSI-04 corrected to 1 because every director profile gives an appointment date, and page references corrected for BSI-03, BSI-05, BCM-01, BCM-03). Years still to score newest-back: FY2024-FY2013 (FY2014-FY2016 partial; FY2009-FY2012 blank).
+- Next: First (continue), Fidelity, Stanbic, FCMB, Union, Sterling, then the expansion banks.
 
 ## GTCO consistency issues (for review)
 - ETH-03: FY2009-FY2015 describe a Code of Professional Conduct for employees only, with no statement that a code applies to directors. Marked unclear (counts as 0).
