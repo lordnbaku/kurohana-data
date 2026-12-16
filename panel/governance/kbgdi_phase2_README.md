@@ -16,9 +16,11 @@ Status values: scored, partial, blank_no_report, blank_2026_interim_only, not_ye
   - Documents: 2025 pilot AR; 2021-2024 integrated reports; 2011-2020 annual reports / FS packs that include corporate governance; 2009-2010 FS packs with corporate governance (the only full-year documents available).
 - Access: done. FY2009-FY2025 scored (FY2025 carried over from the pilot). FY2026 left blank (interim only). No Access year is partial or missing.
   - Documents: 2025 pilot AR; 2022-2024 Access Holdings annual reports (listed HoldCo from 2022); 2016-2021 Access Bank annual reports; 2014-2015 financial statements packs that include the corporate governance report; 2010-2013 annual reports; 2009 consolidated financial statements with a corporate governance report on pp3-8 (the only full-year document available).
-- UBA: IN PROGRESS. FY2020-FY2025 scored (FY2025 carried over from the pilot). FY2009-FY2019 not yet scored (status not_yet_scored). FY2026 left blank (interim only).
-  - Documents: 2025 pilot AR (uba_fy25_ar); 2024 uba_2024_c0; 2023 uba_2023_c1; 2022 uba_2022_c0; 2021 uba_2021_c1 (full annual reports with governance). 2020 uba_2020_c1 (249 pp annual report).
-- Next: finish UBA (FY2019 back to FY2009), then First, Fidelity, Stanbic, FCMB, Union, Sterling, then the expansion banks.
+- UBA: done. FY2009-FY2025 scored (FY2025 carried over from the pilot). FY2026 left blank (interim only). No UBA year is partial or missing.
+  - Documents: 2025 pilot AR (uba_fy25_ar); 2020-2024 full annual reports (uba_2020_c1, uba_2021_c1, uba_2022_c0, uba_2023_c1, uba_2024_c0); 2016-2018 annual reports (uba_2016_c1, uba_2017_c0, uba_2018_c1); 2009-2015 annual reports (uba_2009_c0 to uba_2015_c0, English versions, not the French twins).
+  - FY2019: only the Consolidated and Separate Financial Statements pack (uba_2019_c0, 151 pp) is available. It has the directors' report, corporate governance report, audit committee report and auditor's report, but no director profiles and no sustainability report. Items that live only in those missing sections (BSI-03, ESG-01, ESG-02, RSK-06, ETH-01) are scored 0 because they are not in the document, not because UBA did not disclose them. FY2019 is therefore understated against FY2018 and FY2020.
+  - FY2009 covers the 9 months to 31 Dec 2009 after the year-end change (comparatives are to 30 Sep 2008).
+- Next: First, Fidelity, Stanbic, FCMB, Union, Sterling, then the expansion banks.
 
 ## GTCO consistency issues (for review)
 - ETH-03: FY2009-FY2015 describe a Code of Professional Conduct for employees only, with no statement that a code applies to directors. Marked unclear (counts as 0).
@@ -79,3 +81,22 @@ Rule: AUD-02 = 1 when the report gives a substantive description of the internal
 - FY2024: 1 (external assessment of internal audit by Deloitte; Chief Internal Auditor reports to BRMC and BAGNRC). FY2023: 1 (Board-approved Group Risk Based Internal Audit Plan).
 - FY2022 and FY2021: changed from 1 to unclear. The Board approved a "Group Audit Plan and Budget" but the text does not say it is the internal audit plan.
 - FY2020: kept at 0 (training topic and a named Chief Internal Auditor only).
+
+## UBA consistency issues, FY2009-FY2019 (for review)
+- FY2019 is a financial statements pack (see Progress); items from sections not in the pack are 0 by absence. BCM-04 FY2019 is unclear: a Board Governance Committee exists but no nomination remit is described.
+- BSI-04: FY2009-FY2018 profiles give the year of appointment to the current board role for every director (year only, executive directors show their appointment as Executive Director). Scored 1. FY2019-FY2025 have no such profile data in the document (FY2019) or only for directors who joined or left (FY2020 onward), scored 0. This is a break in the series, so BSI-04 trends should be read with care.
+- BSI-02: FY2013-FY2019 give the number of independent NEDs but never name them. Scored 0 (the item needs names).
+- BSI-09: FY2009 unclear (evaluator's negative assurance only, no board statement). FY2010-FY2018 score 1 on the board's "in all material respects complied" statement and/or the consultant's report.
+- BSI-07: scored 1 only for FY2009 (one orientation session for new directors). FY2010-FY2019 give no director induction or training disclosure (0).
+- BCM-05: FY2011-FY2018 score 1 where the Nominations and Governance Committee mandate includes executive director remuneration. FY2010 and FY2015 list the committee with members only (0). FY2019 has no mandate (0).
+- OWN-01: FY2011-FY2013 give only the 10% and above holders (unclear). FY2010 gives neither (0). FY2014-FY2015 say no holder above 5% or name holders (1).
+- REM-01 and REM-04: no remuneration package table before FY2014 (REM-01 0 for FY2009-FY2013).
+- AUD-02: FY2009 scored 1 (borderline) because the Director, Group Audit and Control reports to the Board Risk Management Committee on internal control exceptions; FY2010-FY2019 are passing mentions of the Chief Inspector / Chief Audit Executive / Chief Internal Auditor attending the audit committee (0).
+- ESG-02: FY2013-FY2015, FY2017 and FY2018 describe E&S risk assessment in lending (1). FY2016 only commits to NSBP/IFC (0). FY2012 lists an Environmental Risk Management Policy (unclear). Earlier years 0. FY2019 0 by absence.
+- ETH-01: FY2009 describes protection for staff reporting breaches under the fraud and whistle blowing policy (1). FY2011-FY2012, FY2016-FY2017 only name the policy or list a whistleblowing channel (unclear). FY2013-FY2015 and FY2018-FY2019 nothing found (0).
+- RSK-06: FY2012 and FY2018 describe a business continuity programme (1). FY2009 and FY2013-FY2017 only a contingency liquidity plan (0). FY2011 passing statement that the BCP proved effective (unclear).
+- RPT-01: FY2016 says related party contracts were at arm's length (CAMA s.277) but no approval procedure (unclear). Other years 0.
+- FIN-05: 0 for FY2009-FY2017 (Nigerian GAAP or IAS 39). IFRS 9 from FY2018.
+- FIN-04: FY2009-FY2011 have no sensitivity analysis (0).
+- AUD-04: 0 up to FY2015 (no KAM section); 1 from FY2016.
+- OCR: auditor's reports and board evaluation reports are image pages in FY2013-FY2019; they were OCR'd (pages recorded). OCR pages are marked [OCR] in the quote column where the anchor was found in OCR text.
