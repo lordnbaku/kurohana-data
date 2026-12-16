@@ -8423,58 +8423,58 @@ union,2026,,ETH-02,ETH,2014,,,,2026: interim only; left blank.,no,,
 union,2026,,ETH-03,ETH,2006,,,,2026: interim only; left blank.,yes,related_party_conflicts,
 union,2026,,ETH-04,ETH,2015,,,,2026: interim only; left blank.,no,,
 union,2026,,ETH-05,ETH,2011,,,,2026: interim only; left blank.,yes,stakeholder,
-sterling,2009,,BSI-01,BSI,2006,,,,Not yet scored.,yes,board,
-sterling,2009,,BSI-02,BSI,2006,,,,Not yet scored.,yes,board,
-sterling,2009,,BSI-03,BSI,2020,,,,Not yet scored.,yes,board,
-sterling,2009,,BSI-04,BSI,2020,,,,Not yet scored.,yes,board,
-sterling,2009,,BSI-05,BSI,2014,,,,Not yet scored.,yes,board,
-sterling,2009,,BSI-06,BSI,2013,,,,Not yet scored.,yes,board,
-sterling,2009,,BSI-07,BSI,2020,,,,Not yet scored.,yes,board,
-sterling,2009,,BSI-08,BSI,2006,,,,Not yet scored.,yes,board,
-sterling,2009,,BSI-09,BSI,2006,,,,Not yet scored.,yes,board,
-sterling,2009,,BCM-01,BCM,2014,,,,Not yet scored.,yes,board,
-sterling,2009,,BCM-02,BCM,2006,,,,Not yet scored.,yes,audit,
-sterling,2009,,BCM-03,BCM,2006,,,,Not yet scored.,yes,risk,
-sterling,2009,,BCM-04,BCM,2014,,,,Not yet scored.,yes,board,
-sterling,2009,,BCM-05,BCM,2006,,,,Not yet scored.,yes,remuneration,
-sterling,2009,,BCM-06,BCM,2006,,,,Not yet scored.,yes,risk,
-sterling,2009,,OWN-01,OWN,2009,,,,Not yet scored.,no,,
-sterling,2009,,OWN-02,OWN,2009,,,,Not yet scored.,no,,
-sterling,2009,,OWN-03,OWN,2015,,,,Not yet scored.,no,,
-sterling,2009,,OWN-04,OWN,2014,,,,Not yet scored.,yes,stakeholder,
-sterling,2009,,REM-01,REM,2014,,,,Not yet scored.,yes,remuneration,
-sterling,2009,,REM-02,REM,2014,,,,Not yet scored.,yes,remuneration,
-sterling,2009,,REM-03,REM,2012,,,,Not yet scored.,yes,remuneration,
-sterling,2009,,REM-04,REM,2020,,,,Not yet scored.,yes,remuneration,
-sterling,2009,,RSK-01,RSK,2006,,,,Not yet scored.,yes,risk,
-sterling,2009,,RSK-02,RSK,2012,,,,Not yet scored.,yes,risk,
-sterling,2009,,RSK-03,RSK,2009,,,,Not yet scored.,yes,risk,
-sterling,2009,,RSK-04,RSK,2012,,,,Not yet scored.,yes,risk,
-sterling,2009,,RSK-05,RSK,2014,,,,Not yet scored.,no,,
-sterling,2009,,RSK-06,RSK,2014,,,,Not yet scored.,yes,risk,
-sterling,2009,,AUD-01,AUD,2009,,,,Not yet scored.,yes,audit,
-sterling,2009,,AUD-02,AUD,2006,,,,Not yet scored.,yes,audit,
-sterling,2009,,AUD-03,AUD,2009,,,,Not yet scored.,yes,audit,
-sterling,2009,,AUD-04,AUD,2016,,,,Not yet scored.,yes,audit,
-sterling,2009,,RPT-01,RPT,2015,,,,Not yet scored.,yes,related_party_conflicts,
-sterling,2009,,RPT-02,RPT,2012,,,,Not yet scored.,yes,related_party_conflicts,
-sterling,2009,,RPT-03,RPT,2009,,,,Not yet scored.,yes,related_party_conflicts,
-sterling,2009,,FIN-01,FIN,2012,,,,Not yet scored.,no,,
-sterling,2009,,FIN-02,FIN,2012,,,,Not yet scored.,no,,
-sterling,2009,,FIN-03,FIN,2012,,,,Not yet scored.,no,,
-sterling,2009,,FIN-04,FIN,2012,,,,Not yet scored.,no,,
-sterling,2009,,FIN-05,FIN,2018,,,,Not yet scored.,no,,
-sterling,2009,,FIN-06,FIN,2014,,,,Not yet scored.,no,,
-sterling,2009,,ESG-01,ESG,2013,,,,Not yet scored.,no,,
-sterling,2009,,ESG-02,ESG,2013,,,,Not yet scored.,no,,
-sterling,2009,,ESG-03,ESG,2009,,,,Not yet scored.,no,,
-sterling,2009,,ESG-04,ESG,,,,,Not yet scored.,no,,
-sterling,2009,,ESG-05,ESG,2009,,,,Not yet scored.,yes,stakeholder,
-sterling,2009,,ETH-01,ETH,2006,,,,Not yet scored.,no,,
-sterling,2009,,ETH-02,ETH,2014,,,,Not yet scored.,no,,
-sterling,2009,,ETH-03,ETH,2006,,,,Not yet scored.,yes,related_party_conflicts,
-sterling,2009,,ETH-04,ETH,2015,,,,Not yet scored.,no,,
-sterling,2009,,ETH-05,ETH,2011,,,,Not yet scored.,yes,stakeholder,
+sterling,2009,sterling_2009_c0_ocr,BSI-01,BSI,2006,1,4,… e Board had constituted the following committees: Board Composition and Committee Board Credit Committee The Committee acts on behalf of the Board on credit matters and reports to the Board for approval/ ratification. The members are as follows: Atte,,yes,board,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,BSI-02,BSI,2006,0,,"Not found; searched: independent director, independent non-executive. The directors who served table (p10) labels directors as Chairman, executive and non-executive only; no independent directors are named.",,yes,board,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,BSI-03,BSI,2020,0,,"Not found; searched: profile, qualifications, experience, biography. No director profiles; the document has no board photographs or biographies.",,yes,board,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,BSI-04,BSI,2020,0,,"Not found for every director; searched: joined the board, appointed, appointment date. No profiles; the directors report table (p33) and attendance tables give dates only for appointments and retirements during 2012.",,yes,board,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,BSI-05,BSI,2014,1,5,"… ber 5 6 6 Alhaji Bashir M. Borodo, MFR Member 6 6 Board Meetings Attendance at Board meetings for the period ended 31 December 2009 Director Attendance No of Meetings Alhaji (Dr) S Adebola Adegunwa, OFR 7 7 Mr Yemi Adeola 7 7 Mr. T.C.A Ranganathan 1 ",,yes,board,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,BSI-06,BSI,2013,0,,"Not found; searched: gender, women, female, male, board composition by gender. No analysis of board gender composition.",,yes,board,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,BSI-07,BSI,2020,0,,"Not found; searched: induction, orientation, training of directors.",Borderline; for review.,yes,board,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,BSI-08,BSI,2006,0,,"Not found; searched: appraisal, evaluation, external consultant, board assessment. No board evaluation report in this document.",,yes,board,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,BSI-09,BSI,2006,0,4,"Not found; searched: complies, compliance with the codes, statement of compliance. The governance report (p4) only says that, in line with the CBN corporate governance guidelines of April 2006, the Board had constituted committees; there is no board statement of compliance.",As FY2010-FY2015.,yes,board,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,BCM-01,BCM,2014,0,,"Not found; searched: board audit committee. The governance report (pp4-5) lists the board committees and an ""Audit Committee"" whose members include shareholder representatives (Jinadu, Tanko, Akpan); this is the statutory audit committee, scored under BCM-02.",As Union FY2009-FY2014 precedent.,yes,board,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,BCM-02,BCM,2006,1,5,…  Garba Imam Member 3 4 5 Mr. T.P.N Rao Member 4 4 Audit Committee The Committee acts on behalf of the Board on all audit matters. Decisions and actions of the Committee are presented to the Board for approval/ratification. The members are as follows:,"Statutory audit committee (shareholder representatives plus non-executive directors), members and attendance p40.",yes,audit,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,BCM-03,BCM,2006,1,5,… 09 Together with Directors' and Auditor's Reports Board Risk Management Committee The committee is responsible for evaluating and handling issues relating to risk management in the Bank. The members are as follows: Attendance No. of Meetings 1 Mr. Ye,,yes,risk,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,BCM-04,BCM,2014,unclear,4,"… Yemi Adeola Member 4 4 5 Mr T.P.N. Rao Member 4 4 Board Establishment Committee The Committee acts on behalf of the Board on all matters relating to the workforce. The members are as follows: Attendance No. of Meetings 1 Alhaji Bashir M. Borodo, MFR ",As FY2012/FY2013.,yes,board,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,BCM-05,BCM,2006,0,,"Not found; searched: remuneration committee, board remuneration. The board committees listed (pp4-5) are Board Credit, Board Finance and General Purpose, Board Establishment, Board Risk Management and the Audit Committee only.",,yes,remuneration,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,BCM-06,BCM,2006,1,4,… owing committees: Board Composition and Committee Board Credit Committee The Committee acts on behalf of the Board on credit matters and reports to the Board for approval/ ratification. The members are as follows: Attendance No. of Meetings 1 Alhaji ,,yes,risk,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,OWN-01,OWN,2009,1,12,… th Directors' and Auditor's Reports The following shareholders have shareholdings of 5% and above as at 31 December 2009: December 2009 September 2008 % holding % holding State Bank of India 14.76 14.75 Essay Investments Ltd 7.17 5.33 HAK Air Limited,,no,,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,OWN-02,OWN,2009,1,11,… 09 Together with Directors' and Auditor's Reports Directors interests in shares Interest of directors in the issued share capital of the Bank as recorded in the Register of members and/or as notified by them for the purpose of section 275 of the Comp,,no,,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,OWN-03,OWN,2015,1,11,"… - - - - Mallam Garba Imam 1,052,631 - 1,052,631 - Analysis of shareholding The range analysis of the distribution of the shares of the Bank as at 31 December 2009 is as follows: Range of shares Number % Number % of holders of units 1 - 1,000 32,717 3",,no,,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,OWN-04,OWN,2014,0,,"Not found; searched: complaint management policy, shareholder engagement, investor relations, communicate with investors.",,yes,stakeholder,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,REM-01,REM,2014,0,,"Not found; searched: remuneration policy, remuneration of directors, directors' remuneration. Only the AGM resolution to approve directors' remuneration (p4) and the related party note breakdown of directors' remuneration (p125).",,yes,remuneration,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,REM-02,REM,2014,1,39,"… . 2009 Sept. 2008 15 months 12 months N'000 N'000 Fees as directors 23,750 16,800 Executive compensation 97,221 71,794 Other emoluments 29,386 7,400 - 150,357 95,994 (c) (ii) The directors' remuneration shown above (excluding pension contributions an",Directors' fees and other emoluments shown separately.,yes,remuneration,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,REM-03,REM,2012,1,39,"… onths N'000 N'000 Fees as directors 23,750 16,800 Executive compensation 97,221 71,794 Other emoluments 29,386 7,400 - 150,357 95,994 (c) (ii) The directors' remuneration shown above (excluding pension contributions and certain benefits) includes: Ba",,yes,remuneration,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,REM-04,REM,2020,0,,"Not found; searched: clawback, claw back, performance-based, linked to performance, variable pay.",Kept 0 for consistency with later Sterling years.,yes,remuneration,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,RSK-01,RSK,2006,1,78,Enterprise risk management The Bank’s Enterprise Risk Management Framework is designed in line with the CBN Risk based supervision requirement,,yes,risk,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,RSK-02,RSK,2012,1,5,… 09 Together with Directors' and Auditor's Reports Board Risk Management Committee The committee is responsible for evaluating and handling issues relating to risk management in the Bank. The members are as follows: Attendance No. of Meetings 1 Mr. Ye,,yes,risk,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,RSK-03,RSK,2009,0,,"Not found; searched: section 405, corporate responsibility for the financial statements, certification. The statement of directors' responsibilities (p73) is not a CEO/CFO certification.",,yes,risk,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,RSK-04,RSK,2012,1,100,"… 178,196,654 128,030,714 170,316,401 Risk weighted Capital Adequacy Ratio (CAR) 11.98% 17.40% 14.11% 17.48% 100",Capital adequacy ratio disclosed (p133); also in the performance review (p28).,yes,risk,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,RSK-05,RSK,2014,0,,"Not found; searched: fraud and forgeries, fraud, forgeries. No report on fraud and forgeries in this report.",,no,,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,RSK-06,RSK,2014,0,,"Not found; searched: business continuity, continuity, disaster recovery, contingency plan. Only a liquidity contingency funding plan (p99) and 'business continuity' as an aim of the whistleblowing process (p17).",,yes,risk,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,AUD-01,AUD,2009,1,37,"… 3 Information technology levy 2,257 88,379 81,584 Auditors' remuneration 100,615 81,767 75,500 65,000 Other professional fees 13,822 5,263 8,500 - Business combination expenses - 264,730 - 264,730 Contract service 455,867 369,470 455,867 369,470 Adve",,yes,audit,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,AUD-02,AUD,2006,0,,"Not found; searched: internal audit, internal auditor, chief inspector. Only a passing mention (audit committee report on the scope and planning of internal audit, p25).",,yes,audit,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,AUD-03,AUD,2009,1,15,… 09 Together with Directors' and Auditor's Reports Report of the Audit Committee For the period ended 31 December 2009 To the members of Sterling Bank Plc: In accordance with the provision of Section 359 (6) of the Companies and Allied Matters Act of ,,yes,audit,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,AUD-04,AUD,2016,0,,"Not found; searched: key audit matters, audit matters. The FY2009 auditors' report has no key audit matters section.",,yes,audit,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,RPT-01,RPT,2015,0,,"Not found; searched: related party transactions, related parties, conflicts of interest. No statutory audit committee terms of reference and no related party approval policy in this report.",,yes,related_party_conflicts,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,RPT-02,RPT,2012,1,74,"… Together with Directors' and Auditor's Reports 38 Related party transactions (a) During the period, the Bank granted various credit facilities to companies whose directors are also directors of Sterling Bank Plc at rates and terms comparable to other",,yes,related_party_conflicts,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,RPT-03,RPT,2009,1,74,"… able to other facilities in the Bank’s portfolio. An aggregate of N1.692billion (September 2008: N1.197billion) was outstanding on these facilities at the end of the period, of which N6.323million was non-performing. Details of these insider related ",,yes,related_party_conflicts,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,FIN-01,FIN,2012,1,9,"… n 22,842,806 7,196,566 22,289,082 7,196,566 Total non-performing loan as % of gross loan 23.61% 9.67% 23.26% 9.81% Earnings per share (kobo) - Basic (72)k 52k (53)k 52k 7",NPL ratio disclosed.,no,,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,FIN-02,FIN,2012,1,86,… gether with Directors' and Auditor's Reports (ii) Industry Sectors Bank Due from banks Loans Advances under Debt Total & Other facilities finance lease Instruments As at 31 December 2009 2009 2009 2009 2009 2009 Dec. 2009 Dec. 2009 Dec. 2009 Dec. 200,,no,,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,FIN-03,FIN,2012,1,94,Bank 31 December 2009 Up to 1 1-3 3-6 6 - 12 1-5 Over 5,"Maturity profile on balance sheet, Bank, 31 December 2009.",no,,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,FIN-04,FIN,2012,1,92,… gether with Directors' and Auditor's Reports Bank Concentrations of currency risk – on- and off-balance sheet financial instruments 31 December 2009 Naira Dollar GBP Euro Others Total N'000 N'000 N'000 N'000 N'000 N'000 Assets: Cash and balances with,,no,,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,FIN-05,FIN,2018,0,,"Not found; searched: expected credit loss, ECL, stage 3, impairment methodology. FY2009 is a Nigerian GAAP year.",,no,,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,FIN-06,FIN,2014,1,75,"…  circulars issued by the Central Bank of Nigeria. Details of the contraventions during the period is as follows: Section Nature Penalty N'000 BOFIA 1991 S. 25 Rendition of inaccurate monthly report (MBR) in September, 2008 2,000 Money Laundering (Pro",Contraventions and penalty disclosed.,no,,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,ESG-01,ESG,2013,0,,"Not found; searched: sustainability report, corporate social responsibility section, ESG. Only donations listed in the directors report (p22).",,no,,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,ESG-02,ESG,2013,0,,"Not found; searched: environmental and social risk, environmental, NSBP, sustainable banking.",,no,,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,ESG-03,ESG,2009,1,13,… s' and Auditor's Reports Employment and employees Employment of disabled persons: The Bank has a non-discriminatory policy on recruitment. Applications would always be welcomed from suitably qualified disabled persons and are reviewed strictly on qua,"Disability employment policy, as accepted for Access, Fidelity, Union, Zenith and Stanbic earlier years. No employee gender breakdown.",no,,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,ESG-04,ESG,,0,,"Not found; searched: climate, carbon, greenhouse, emissions.",,no,,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,ESG-05,ESG,2009,1,12,"…  re-election. Donations The Group during the year donated a total sum of N25,355,000 (September 2008: N83,572,000) to various charitable organizations and higher education institutions in the country details of which are shown below. No donation was ",,yes,stakeholder,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,ETH-01,ETH,2006,1,7,… mentation and compliance of the “Code of Ethics”. Whistle Blowing Process Sterling Bank recognizes that an effective whistle-blowing programme is a key element of good corporate governance and risk management. An essential attribute of the whistle-bl,Two-column page.,no,,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,ETH-02,ETH,2014,0,,Not found; searched: whistleblowing reports received/investigated/outcomes. The whistleblowing note states compliance only.,,no,,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,ETH-03,ETH,2006,1,7,… 09 Together with Directors' and Auditor's Reports Code of Ethics Sterling Bank has a Code of Ethics that specifies acceptable behavior of its staff. It is a requirement that all staff should sign a confirmation that they have read and understood the ,,yes,related_party_conflicts,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,ETH-04,ETH,2015,0,,"Not found; searched: securities trading policy, trading on the Bank's securities, insider trading policy.",,no,,Hoppi (phase 2)
+sterling,2009,sterling_2009_c0_ocr,ETH-05,ETH,2011,0,,"Not found; searched: complaints, customer complaints. No customer complaints disclosure.",,yes,stakeholder,Hoppi (phase 2)
 sterling,2010,sterling_2010_c0_ocr,BSI-01,BSI,2006,1,15,… e Board had constituted the following committees: Board Composition and Committee Board Credit Committee The Committee acts on behalf of the Board on credit matters and reports to the Board for approval/ ratification. The members are as follows: Atte,,yes,board,Hoppi (phase 2)
 sterling,2010,sterling_2010_c0_ocr,BSI-02,BSI,2006,1,21,… tment Limited Quaker Intergrated Services Limited Mr. Rasheed A. Kolarinwa Independent Director Appointed 16/06/2010 - Mr. Musibau A. Fashanu Independent Director Appointed 16/06/2010 - Directors’ interests in shares Interest of Directors in the issu,Independent directors named in the directors report table (p40).,yes,board,Hoppi (phase 2)
 sterling,2010,sterling_2010_c0_ocr,BSI-03,BSI,2020,0,,"Not found; searched: profile, qualifications, experience, biography. The Board of Directors pages (pp18-19) show photographs with names and titles only.",,yes,board,Hoppi (phase 2)
