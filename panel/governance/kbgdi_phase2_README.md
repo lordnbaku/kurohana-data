@@ -118,3 +118,64 @@ Rule: AUD-02 = 1 when the report gives a substantive description of the internal
 - FY2019 pack has no director profile section, so BSI-03 and BSI-04 are 0 (not found) there, unlike FY2020-FY2025 (BSI-03 = 1). KPMG evaluator "largely in compliance" in FY2019 (BSI-09 unclear). Auditor and audit committee reports in the FY2019 pack are image pages read by OCR.
 - FY2018 pack: no director profiles (BSI-03, BSI-04 = 0), no director training or donation disclosure found (BSI-07, ESG-05 = 0), directors report, audit committee report, auditor report and securities-trading statement are image pages read by OCR; KPMG evaluator "largely in compliance" (BSI-09 unclear). ESG-03 scored 1 on the disability employment policy only.
 - FY2017 pack: IAS 39 year, so FIN-05 = 0 (convention). No director profiles (BSI-03, BSI-04 = 0) and no board gender statement found (BSI-06 = 0). BSI-07 = 1 (Board Training section, p12) whereas FY2018/FY2019 packs have no such section found. OWN-04 unclear (only a role statement on managing shareholder and investor relations). Directors report pp18 and auditor reports pp21-27 are image pages read by OCR.
+
+## Update 16 Dec 2026 (about 01:15 London): consistency review, doc_type, full-report upgrades, First FY2012-FY2016
+
+### doc_type column
+Added `doc_type` to `kbgdi_bank_year_summary.csv` (after `status`). Values: `full annual report`, `financial-statements pack`, `partial`, `interim` (FY2026). Blank where no report.
+Still scored from financial-statements packs (no full annual report found on the box or on the bank IR site):
+- Zenith FY2014, FY2015, FY2016, FY2017, FY2024
+- GTCO FY2010, FY2011, FY2015, FY2016 (FY2015/FY2016 are titled "Group Financial Statements Together with Directors' and Auditor's Reports" but contain governance, sustainability and complaints sections)
+- Access FY2009 (IR link 404), FY2014 (not on the IR annual-report list)
+- UBA FY2019 (the IR file is the same pack)
+
+### Upgraded to full annual reports and re-scored (items scored 1 / unclear)
+| Bank-year | Was | Now | Source |
+|---|---|---|---|
+| First FY2025 | pack 41/0 | full 47/0 | first-holdco.com IR annual reports |
+| First FY2024 | pack 40/1 | full 46/1 | same |
+| First FY2022 | pack 37/3 | full 44/1 | same |
+| First FY2021 | pack 39/1 | full 44/2 | same |
+| First FY2019 | pack 37/1 | full 45/1 | same |
+| First FY2018 | pack 35/1 | full 44/1 | same |
+| First FY2017 | pack 32/2 | full 40/0 | same |
+| First FY2016 | partial | full 41/0 | same (was partial) |
+| First FY2015 | partial | full 43/1 | same (was partial) |
+| First FY2014 | partial | full 42/4 | same (was partial) |
+| First FY2013 | to be scored from First Bank of Nigeria Ltd AR | full FBN Holdings 38/4 | same |
+| First FY2012 | blank_no_report | full FBN Holdings 31/5 | same. Coverage change: FY2012 is now scored. |
+| Access FY2015 | pack 40/0 | full 44/0 | accessbankplc.com IR (312 pp) |
+| Zenith FY2018 | pack 43/.. | full 47/1 | annualreports.com LSE archive (zenithbank.com IR returned 403) |
+| Zenith FY2019 | pack 42/.. | full 47/1 | same archive |
+| Zenith FY2020 | pack 43/.. | full 48/1 | same archive |
+| Zenith FY2021 | pack 42/.. | full 47/1 | same archive |
+Page references for these years are physical PDF pages of the full report. The full-report PDFs are kept on the box in `/workspace/kurohana-data/gov_p2/ir_full/` (not committed, about 220 MB). doc_flag in the summary names the document and the pack it replaced.
+Zenith archive files are scans for some sections; auditor and audit committee pages were OCR'd at 100 dpi.
+
+### AUD-02 uniform rule applied to Zenith, GTCO, Access, First
+Rule: 1 = substantive description of the internal audit function (reporting line, mandate, or board/audit committee approval of the audit plan); 0 = passing mention; unclear = ambiguous.
+- Zenith FY2014-FY2025: all 1 (internal audit plan agreed with the internal auditor; internal audit reports to the Board Audit Committee). No change.
+- GTCO FY2009-FY2025: all 1 (audit committee approves the internal auditors' annual audit plan). No change.
+- Access FY2009-FY2025: all 1. FY2020, FY2021, FY2024 have no plan approval; kept 1 on the mandate ("Internal Audit function provides independent assessment", Chief Audit Executive quarterly presentations, board appoints/removes the CAE). Borderline.
+- First FY2017-FY2025 (now full reports except FY2020, FY2023): all 1. FY2017-FY2018 have approval of the annual internal audit plan; other years rest on the third-line description of internal audit providing independent assurance. Borderline. First FY2012-FY2016 also 1 on the same basis.
+- No AUD-02 score changed.
+
+### BSI-04 every-director rule
+Criterion: date of first appointment or cumulative years of service for every director, not only new appointees. 0 where any director (including retired/resigned) has no date.
+- Zenith: 0 for FY2014-FY2021, 1 for FY2022-FY2025. Consistent, no change.
+- GTCO: 0 for FY2009-FY2022, 1 for FY2023-FY2025. Consistent, no change.
+- Access: 1 for FY2018-FY2023, 0 for FY2024-FY2025 (not every director dated). Consistent, no change.
+- First changes: FY2020 unclear -> 0; FY2023 unclear -> 0 (dates not located for Okonkwo, Omodayo-Owotuga, Modibbo, Imam and others). First FY2021 and FY2022 re-scored from full reports are 0 (Adeduntan profile has no date). FY2012-FY2019 are 0 (Hassan-Odukale "pioneer Director", no date). FY2024-FY2025 = 1.
+
+### Other judgement calls in the re-scores
+- BSI-09: 1 where the board states compliance, even if the external evaluator says "largely complied". First FY2013 evaluator only ("largely in compliance") = unclear; First FY2012 "compliant save for a stated breach" = unclear.
+- REM-04: First FY2019, FY2021, FY2022 = 1 where executive remuneration is described as performance-driven with performance bonuses. First FY2012 = unclear (board approves a "performance-based compensation policy", no explanation).
+- REM-02: First FY2012 and FY2013 = 0 because fees and sitting allowances are combined in one line.
+- REM-01: First FY2016 and FY2017 = 1, but the evidence is weak (BGNC mandate to maintain a remuneration policy; FY2017 quote is from the training section). Flag for review.
+- RSK-06: First FY2017-FY2019 = 1 on "robust business continuity plan" statements; FY2021 unclear.
+- ETH-03: First FY2015 and FY2016 = 1 on a code of ethics that "all stakeholders" must follow (borderline); FY2012-FY2014 unclear.
+- RPT-01: First FY2012-FY2014 = 1 (related-party transaction policy named, or board approves related-party transactions); FY2015 onward 0.
+- RPT-03: First FY2016 and FY2017 = 0 although the directors' report says insider credits are in the related party note; the note shows none.
+- BCM-06: First FY2012-FY2014 unclear (Board Credit Committee named with roles but no composition, apparently the banking subsidiary's committee).
+- AUD-03 First FY2012: unclear; only a "First Bank of Nigeria Audit Committee statement" in the appendix.
+- First FY2012 BSI-06 = 1: the board is disclosed as "wholly male".
