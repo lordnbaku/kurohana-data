@@ -222,8 +222,14 @@ FCMB finished (16 Dec 2026, about 01:45 London). Scored FY2013-FY2025.
 
 ## Union Bank (16 Dec 2026; scored to FY2022 only)
 
-- FY2022-FY2017 scored (all full annual reports on the box, AfricanFinancials / NGX copies). FY2016-FY2009 not yet scored.
+- FY2022-FY2009 scored (all full annual reports on the box, AfricanFinancials / NGX copies). Union is complete to FY2022; FY2023-FY2025 are blank (no report).
 - FY2018: glossy 2018 Annual Report with board profiles (af_ng-ubn-2018-ar-00), preferred over the 171 pp NGX statutory copy; 41 ones.
 - FY2017: statutory-style Annual Report (150 pp, af_ng-ubn-2017-ar-00; image pages 1, 35-44, 147 OCR-read); 38 ones. BSI-03/BSI-04 = 0 (no director profiles). BCM-04 = 0 (no nomination committee; Board Establishment and Services Committee covers staff appointments and succession only), judgement call.
 - BSI-09: FY2022 unclear (consultant only, qualified wording); FY2021, FY2018, FY2017 = 0 (no board statement), borderline 0 vs unclear, for review.
 - OWN-04 = 1 on the Complaints Management Policy for shareholders (weak, for review); RSK-05 FY2022 = 1 on "Provision for fraud and forgeries" (amount only), borderline.
+- FY2016-FY2012: statutory-style full reports (AfricanFinancials copies), image pages OCR-read. Ones: FY2016 37, FY2015 32, FY2014 29, FY2013 29, FY2012 28.
+- FY2011 (152 pp), FY2010 (144 pp) and FY2009 (120 pp, nine months to 31 Dec 2009) are image-only PDFs, OCR-read at 80 dpi with rotated pages re-read at 150 dpi; quotes contain OCR errors. Ones: FY2011 27, FY2010 26, FY2009 25.
+- FY2011-FY2009: board pages give names/photos only, so BSI-03 and BSI-04 = 0. BCM-01 = 0 (only the statutory audit committee), BCM-04 = 0, BCM-05 = 0 (standing committees: Credit, Finance & General Purpose, Establishment & Services, Risk Management). BSI-02 = 0 (no independent director named). ETH-01 and ETH-04 = 0.
+- AUD-02: FY2010 and FY2009 = 1 because the risk section describes the role/mandate of internal audit (provide an independent assessment and evaluation of the operational risk framework); borderline. FY2011 = 0 (only committee oversight of internal audit). FY2010 was changed from 0 to 1 for consistency with FY2009.
+- FY2010: BSI-06 = 0 (no number of women on the board); ETH-05 = 0 (no complaint numbers).
+- FY2009: REM-02 = 0 (combined Fees and sitting allowances); FIN-01 = 1 on the NPL amount in the GMD review (p10); RPT-03 = 1 on the aggregated insider credits in note 36 (p84); OWN-04 = 0, borderline (shareholders' fora mentioned, p31).

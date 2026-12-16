@@ -7487,58 +7487,58 @@ fcmb,2026,,ETH-02,ETH,2014,,,,2026: interim only; left blank.,no,,
 fcmb,2026,,ETH-03,ETH,2006,,,,2026: interim only; left blank.,yes,related_party_conflicts,
 fcmb,2026,,ETH-04,ETH,2015,,,,2026: interim only; left blank.,no,,
 fcmb,2026,,ETH-05,ETH,2011,,,,2026: interim only; left blank.,yes,stakeholder,
-union,2009,,BSI-01,BSI,2006,,,,Not yet scored.,yes,board,
-union,2009,,BSI-02,BSI,2006,,,,Not yet scored.,yes,board,
-union,2009,,BSI-03,BSI,2020,,,,Not yet scored.,yes,board,
-union,2009,,BSI-04,BSI,2020,,,,Not yet scored.,yes,board,
-union,2009,,BSI-05,BSI,2014,,,,Not yet scored.,yes,board,
-union,2009,,BSI-06,BSI,2013,,,,Not yet scored.,yes,board,
-union,2009,,BSI-07,BSI,2020,,,,Not yet scored.,yes,board,
-union,2009,,BSI-08,BSI,2006,,,,Not yet scored.,yes,board,
-union,2009,,BSI-09,BSI,2006,,,,Not yet scored.,yes,board,
-union,2009,,BCM-01,BCM,2014,,,,Not yet scored.,yes,board,
-union,2009,,BCM-02,BCM,2006,,,,Not yet scored.,yes,audit,
-union,2009,,BCM-03,BCM,2006,,,,Not yet scored.,yes,risk,
-union,2009,,BCM-04,BCM,2014,,,,Not yet scored.,yes,board,
-union,2009,,BCM-05,BCM,2006,,,,Not yet scored.,yes,remuneration,
-union,2009,,BCM-06,BCM,2006,,,,Not yet scored.,yes,risk,
-union,2009,,OWN-01,OWN,2009,,,,Not yet scored.,no,,
-union,2009,,OWN-02,OWN,2009,,,,Not yet scored.,no,,
-union,2009,,OWN-03,OWN,2015,,,,Not yet scored.,no,,
-union,2009,,OWN-04,OWN,2014,,,,Not yet scored.,yes,stakeholder,
-union,2009,,REM-01,REM,2014,,,,Not yet scored.,yes,remuneration,
-union,2009,,REM-02,REM,2014,,,,Not yet scored.,yes,remuneration,
-union,2009,,REM-03,REM,2012,,,,Not yet scored.,yes,remuneration,
-union,2009,,REM-04,REM,2020,,,,Not yet scored.,yes,remuneration,
-union,2009,,RSK-01,RSK,2006,,,,Not yet scored.,yes,risk,
-union,2009,,RSK-02,RSK,2012,,,,Not yet scored.,yes,risk,
-union,2009,,RSK-03,RSK,2009,,,,Not yet scored.,yes,risk,
-union,2009,,RSK-04,RSK,2012,,,,Not yet scored.,yes,risk,
-union,2009,,RSK-05,RSK,2014,,,,Not yet scored.,no,,
-union,2009,,RSK-06,RSK,2014,,,,Not yet scored.,yes,risk,
-union,2009,,AUD-01,AUD,2009,,,,Not yet scored.,yes,audit,
-union,2009,,AUD-02,AUD,2006,,,,Not yet scored.,yes,audit,
-union,2009,,AUD-03,AUD,2009,,,,Not yet scored.,yes,audit,
-union,2009,,AUD-04,AUD,2016,,,,Not yet scored.,yes,audit,
-union,2009,,RPT-01,RPT,2015,,,,Not yet scored.,yes,related_party_conflicts,
-union,2009,,RPT-02,RPT,2012,,,,Not yet scored.,yes,related_party_conflicts,
-union,2009,,RPT-03,RPT,2009,,,,Not yet scored.,yes,related_party_conflicts,
-union,2009,,FIN-01,FIN,2012,,,,Not yet scored.,no,,
-union,2009,,FIN-02,FIN,2012,,,,Not yet scored.,no,,
-union,2009,,FIN-03,FIN,2012,,,,Not yet scored.,no,,
-union,2009,,FIN-04,FIN,2012,,,,Not yet scored.,no,,
-union,2009,,FIN-05,FIN,2018,,,,Not yet scored.,no,,
-union,2009,,FIN-06,FIN,2014,,,,Not yet scored.,no,,
-union,2009,,ESG-01,ESG,2013,,,,Not yet scored.,no,,
-union,2009,,ESG-02,ESG,2013,,,,Not yet scored.,no,,
-union,2009,,ESG-03,ESG,2009,,,,Not yet scored.,no,,
-union,2009,,ESG-04,ESG,,,,,Not yet scored.,no,,
-union,2009,,ESG-05,ESG,2009,,,,Not yet scored.,yes,stakeholder,
-union,2009,,ETH-01,ETH,2006,,,,Not yet scored.,no,,
-union,2009,,ETH-02,ETH,2014,,,,Not yet scored.,no,,
-union,2009,,ETH-03,ETH,2006,,,,Not yet scored.,yes,related_party_conflicts,
-union,2009,,ETH-04,ETH,2015,,,,Not yet scored.,no,,
-union,2009,,ETH-05,ETH,2011,,,,Not yet scored.,yes,stakeholder,
+union,2009,af_ng-ubn-2009-ar-00_ocr,BSI-01,BSI,2006,1,35,"…  1s of the Board of Directors The Board being the highest decision making body approved by the shareholders, met 5 times during the period to provide strategic direction, policies and leadership in attaining the objectives. of the Bank. The Board mon",,yes,board,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,BSI-02,BSI,2006,0,,"Not found; searched: independent non-executive, independent director. Directors are listed without independence status (pp3, 12-13, 35).",,yes,board,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,BSI-03,BSI,2020,0,,"Not found; searched: profile, qualifications, experience. The Board of Directors pages (pp12-13) list names and titles only, with no profiles.",,yes,board,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,BSI-04,BSI,2020,0,,"Not found for every director; searched: joined the board, appointed, appointment date, tenure. The directors' report (p29) gives dates only for directors who retired or ceased, and lists new appointees without individual dates; board pages (pp12-13) give names only.",,yes,board,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,BSI-05,BSI,2014,1,35,"… ecision making body approved by the shareholders, met 5 times during the period to provide strategic direction, policies and leadership in attaining the objectives. of the Bank. The Board monitors the activites of the Execullve Management and the acc",,yes,board,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,BSI-06,BSI,2013,0,,"Not found; searched: women, gender, female, male, diversity. Board pages (pp3, 12-13, 35) list directors but give no number or percentage of women on the board.",,yes,board,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,BSI-07,BSI,2020,0,,"Not found; searched: induction, orientation, training of directors.",,yes,board,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,BSI-08,BSI,2006,1,14,"… subsector, the Board of Union Bank of Nigeria Plc mandated J. K. Randle International to ‘conduct an evaluation of the Board for the year ended December 31, 2009. This represents nine months of ‘operations since the appraisal conducted for the Bank a","Governance report: ""an annual Board appraisal review is conducted by an independent consultant DCSL Corporate Services Limited appointed by the Bank"" (p5); evaluation report itself not printed.",yes,board,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,BSI-09,BSI,2006,0,,"Not found; searched: statement of compliance, complied with the provisions of the codes. The consultant (DCSL, p55) says the Board is ""committed to ... ensuring adherence to the provisions of the CBN and SEC Codes"", not a statement of compliance.","No board statement found. Consultant (p15) says practices are ""largely in compliance"" (qualified wording); scored 0 as in Union FY2017-FY2021, borderline 0 vs unclear.",yes,board,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,BCM-01,BCM,2014,0,,"Not found; searched: board audit committee. The governance report (pp35-36) lists four standing board committees plus an independent Audit Committee constituted at the AGM (scored under BCM-02, p36).",,yes,board,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,BCM-02,BCM,2006,1,36,… ks Operational Risks Market Risks Liquidity Risks Audit Committee This is a Committee constituted at the Bank's Annual General Meeting (AGM) and has six members - three shareholders elected at the AGM under the supervision of the Joint External Audit,,yes,audit,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,BCM-03,BCM,2006,1,36,"…  * Issues relating to staff pension and gratuity. Board Risk Management and Control Committee The Committee met thrice during the period and is comprised of a Chairman, Mr. Olusegun Olusanya, and ten other members (5 Non-Executive Directors, 4 Execut",,yes,risk,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,BCM-04,BCM,2014,0,,"Not found; searched: nomination committee, nomination and governance committee. The standing board committees listed (p35) are Board Credit, Board Finance & General Purpose, Board Establishment & Services and Board Risk Management, with no nomination committee.","Judgement call: Board Establishment and Services Committee covers staff appointments and succession, not director nomination.",yes,board,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,BCM-05,BCM,2006,0,,"Not found; searched: remuneration committee, board remuneration. The standing board committees listed (p35) are Board Credit, Board Finance & General Purpose, Board Establishment & Services and Board Risk Management only.",,yes,remuneration,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,BCM-06,BCM,2006,1,35,"… ttees, which deal with specific operations of the Board Credit Committee Board Finance & General Purpose Committee Board Establishment & Services Committee Board Risk Management Committee Inaddition, there isan independent Committee Audit Committee i",Board Credit Committee listed among standing board committees with members and attendance (p10).,yes,risk,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,OWN-01,OWN,2009,1,31,"… ry shares of the Bank as at 31"" Decemnber 2009. Noindividual Shareholder or Director held up to 5% of the Called-Up Share Capital of the Bankas at 31"" December 2009 and 13"" May 2010",,no,,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,OWN-02,OWN,2009,1,30,"… sued share capital of the Bank as recorded in the Register of Directors! Shareholding are as follows: Ordinary shares of 50k each as at 13° May a"" ar 2010 December December 2009 2008 MG Yakubu 287,877 287,877 246,752 01 Osibodu (Mrs) 33,834 33,834 17",,no,,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,OWN-03,OWN,2015,1,32,"… OR THE PERIOD ENDED 31” DECEMBER 2009 (conta) 10. Analysis of Shareholdings as at 31st December 2009 Range 1- 1,000 1,001- 5,000 5,001- 10,000 10,001- 50,000 50,001- 100,000 100,001 - 500,000 500,001 - 1,000,000 1,000,001 - 5,000,000 5,000,001 - 10,0",,no,,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,OWN-04,OWN,2014,0,,"Not found; searched: complaints management policy, shareholder engagement, investor relations, AGM participation. The directors' report (p31) says shareholders are protected by prescribed notices and can give guidance at shareholders' fora and general meetings: a general statement, not engagement disclosure; borderline.",Borderline 0 vs 1; for review.,yes,stakeholder,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,REM-01,REM,2014,0,36,"Not found; searched: remuneration policy, remuneration of directors. Only the Board Establishment and Services Committee responsibility for ""Review and approval of salary and remuneration packages for staff generally"" (p36).",,yes,remuneration,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,REM-02,REM,2014,0,87,"Not found separately; searched: fees as directors, other allowances, sitting allowances. The directors' remuneration table (p87) shows a combined ""Fees and siting allowances"" line (78), which = 0 under the combined-line rule.",,yes,remuneration,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,REM-03,REM,2012,1,87,… -Mar 2009 N'million Fees and siting allowances 78 Executive compensation 136 Retirement benefit costs Other director expenses and benefits 300 49 514 687 Fees and other emoluments disclosed above include amounts paid to: The chairman The highest paid,,yes,remuneration,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,REM-04,REM,2020,0,10,"Not found; searched: clawback, performance-based, linked to performance, variable pay. Only staff bonus pool and staff compensation ""based on individual and team contributions"" (p16).",,yes,remuneration,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,RSK-01,RSK,2006,1,22,"RISK MANAGEMENT (conta) ‘The Bank's operational risk framework ‘+ Adopts a five-step value chain approach to the management of operational risk: That is Risk Identification, Risk Assessment, Risk Monitonng, Risk Mitigation and Risk Reporting ‘+ Seeks",,yes,risk,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,RSK-02,RSK,2012,1,36,"…  * Issues relating to staff pension and gratuity. Board Risk Management and Control Committee The Committee met thrice during the period and is comprised of a Chairman, Mr. Olusegun Olusanya, and ten other members (5 Non-Executive Directors, 4 Execut",,yes,risk,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,RSK-03,RSK,2009,0,,"Not found; searched: corporate responsibility, certification, section 405.",,yes,risk,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,RSK-04,RSK,2012,1,99,"… koweighted assets 877,874 _ 933,097 Risk weighted Capital Adequacy Ratio (CAR) 13.08% 8.01% “The decreasein the regulatory apitalin 2009is mainly due tothe contribution of the current-year loss arsing from significant loan loss provisions for loans t",,yes,risk,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,RSK-05,RSK,2014,0,,"Not found; searched: fraud, forgeries.",,no,,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,RSK-06,RSK,2014,0,,"Not found; searched: business continuity, disaster recovery, contingency plan.",,yes,risk,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,AUD-01,AUD,2009,1,63,"… expenses Staff costs note 37) Deprecion rate 23) ‘Aurhtors cemnestion Management expenses Frofessonal fees, Directors’ eralumens note 37) Premium on nsuranc of depos abies Lesson dspsa of propery and equment Underiing expeses change le Clims and cort",,yes,audit,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,AUD-02,AUD,2006,1,22,8 CONTROL 1. INTERNAL AUDIT (INSPECTION) AND CONTROL RISKS Internal audit/control risks functions are key result areas for effective operational risk management. The role of internal audit is to: Provide an independent assessment and evaluation of the Bank's operational risk framework.,"Mandate described: role of internal audit to provide an independent assessment of the operational risk framework and assess risk management and control processes. No reporting line stated. Borderline (FY2010 same text, see note there).",yes,audit,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,AUD-03,AUD,2009,1,42,"REPORT OF THE AUDIT COMMITTEE TO THE MEMBERS OF UNION BANK OF NIGERIA PLC In accordance with the provisions of section 359 (2) of the Companies and Allied Matters Act, CAP C20 LFN 2004, we confirm that the accounting and the reporting policies of the",,yes,audit,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,AUD-04,AUD,2016,0,,Not found; searched: key audit matters. The FY2009 joint auditors' report (p40) predates key audit matters.,,yes,audit,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,RPT-01,RPT,2015,0,,"Not found; searched: related party policy, approval of related party transactions, general mandate, arm's length.",,yes,related_party_conflicts,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,RPT-02,RPT,2012,1,84,"re | 36. Related party transactions ‘A number of banking transactions are entered into with related parties in the normal course of business. These include loans, deposits and foreign currency transactions. The volumes of related-party transactions, ",,yes,related_party_conflicts,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,RPT-03,RPT,2009,1,84,"…  balances as at 31 December, 2009 are as follows: Aggregated amount of insider related credits 31-Dec 31-Mar 2009 2009 N‘million N‘million Performing 4,358 1,708 Non-performing 5,608 499 9,966 2,207 Performing —Non- Performing Name of company/individ","Aggregate loans to directors and relations shown in related party table (35,384).",yes,related_party_conflicts,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,FIN-01,FIN,2012,1,10,"… s in the books, and previously unbooked expenses. Total non-performing loans for the bank more ‘than tripled from N1O7bilion in March to N347.747bilion in December, 2009 while for the",Amount given in the GMD review: total non-performing loans tripled from N107 billion in March to N347.747 billion (p10); NPL by industry and geography pp90-91. No NPL line in the directors' report.,no,,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,FIN-02,FIN,2012,1,92,"… nce Debt Total banks Loans——tease instruments (6) Industry sectors ‘million W'milion milion million N'ilion Agreuture 7.589 7589 Ot and gas 210,122 non Capital Matket 5538 8.638 Consumer Crest 83.802 83.802 Manufacturing 73677 2a82 75,490 Mining and ",,no,,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,FIN-03,FIN,2012,1,95,… ALYSIS FOR PERIOD ENDED 31 DECEMBER 2009 (cont'd) Maturity profile: On- Balance Sheet 31 December 2009 Upto 1-3 3-6 «6-42. 1-5 Overs Total month months months months years years N'million N'million N'million N'million N'million N'milion N'million abi,,no,,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,FIN-04,FIN,2012,0,,"Not found; searched: sensitivity analysis, basis points, interest rate sensitivity, foreign exchange sensitivity. Market risk is described in the risk section (p17) but no sensitivity analysis is given.",,no,,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,FIN-05,FIN,2018,0,,"Not found; searched: expected credit loss recognised, impairment charge on financial instruments. IAS 39 incurred-loss year; IFRS 9 ECL model only discussed as forthcoming (p68).",,no,,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,FIN-06,FIN,2014,1,41,"…  insider-related creditsare disclosed in Note 36. Contraventions No contravention of the provisions of the Banks and Other Financial Institutions Act, Cap 83, LEN 2004 and circulars of the Central Bank of Nigeria was brought to our attention during t",,no,,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,ESG-01,ESG,2013,1,16,"CORPORATE SOCIAL RESPONSIBILITY Union Bank of Nigeria PLC strongly believes that every corporate citizen should identify with the aspirations of the community in which it operates, and be responsive to the peoplein the areas of genuine and clear need",,no,,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,ESG-02,ESG,2013,0,,"Not found; searched: environmental and social risk, NSBP, sustainable banking, responsible banking.",,no,,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,ESG-03,ESG,2009,1,33,"… r professional development and growth. 6 (2009-6) disabled persons remain inthe employmentof the Bank asat 31 December 2010,",Workforce gender split (women 916 = 39%) (p44).,no,,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,ESG-04,ESG,,0,,"Not found; searched: climate, carbon, greenhouse, emissions, Paris.",,no,,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,ESG-05,ESG,2009,1,33,"… value shown in the financial statements Donations Donations made during the period amounted to N157,933,058.71 (2009 - N93, 384,842) details of which are stated below. No donation was made to any political organization. 1. Universities, Polytechnics ",,yes,stakeholder,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,ETH-01,ETH,2006,0,,"Not found; searched: whistle, whistleblowing, hotline (OCR text of all pages checked).",,no,,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,ETH-02,ETH,2014,0,,Not found; searched: whistleblowing reports received/investigated/outcomes.,,no,,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,ETH-03,ETH,2006,0,,"Not found; searched: code of conduct, code of ethics, ethical conduct.",,yes,related_party_conflicts,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,ETH-04,ETH,2015,0,,"Not found; searched: securities trading policy, insider trading, dealing in securities.",,no,,Hoppi (phase 2)
+union,2009,af_ng-ubn-2009-ar-00_ocr,ETH-05,ETH,2011,0,,"Not found; searched: complaints, customer complaints, resolved. Only a mention of shareholder complaints to the registrar (p28), with no numbers or values.",,yes,stakeholder,Hoppi (phase 2)
 union,2010,af_ng-ubn-2010-ar-00_ocr,BSI-01,BSI,2006,1,29,"… akeholders; ‘A. TheBoard of Directors ‘The bank's highest decision-making organ isthe 14-member Board of Directors, which comprises a Non-Executive Chairman and eight Non-Executive Directors while the Executive Management comprises the Group Managing",,yes,board,Hoppi (phase 2)
 union,2010,af_ng-ubn-2010-ar-00_ocr,BSI-02,BSI,2006,0,,"Not found; searched: independent non-executive, independent director. The consultant (p13) refers to the regulatory issue of independent directors, and directors are not identified by independence status.",,yes,board,Hoppi (phase 2)
 union,2010,af_ng-ubn-2010-ar-00_ocr,BSI-03,BSI,2020,0,,"Not found; searched: profile, qualifications, experience. The Board of Directors pages (pp10-11) show photographs and names only, with no profiles.",,yes,board,Hoppi (phase 2)
@@ -7569,7 +7569,7 @@ union,2010,af_ng-ubn-2010-ar-00_ocr,RSK-04,RSK,2012,1,128,"… ce sheet Total ri
 union,2010,af_ng-ubn-2010-ar-00_ocr,RSK-05,RSK,2014,0,,"Not found; searched: fraud, forgeries.",,no,,Hoppi (phase 2)
 union,2010,af_ng-ubn-2010-ar-00_ocr,RSK-06,RSK,2014,0,,"Not found; searched: business continuity, disaster recovery, contingency plan. The consultant (p13) recommends that a robust Data Recovery and Business Continuity Plan be put in place.",,yes,risk,Hoppi (phase 2)
 union,2010,af_ng-ubn-2010-ar-00_ocr,AUD-01,AUD,2009,1,59,"… upancy casts AAdveniserent and promotion expenses Auditors emunsration Stationery and postage Busines travel expenses Other operating expenses ove and Fuel fice expenses Group 12 mont to 31Dee. 2010 ~Snlion 36,164 41 5345 3017 178 3139 736 6m 8 L36 3",,yes,audit,Hoppi (phase 2)
-union,2010,af_ng-ubn-2010-ar-00_ocr,AUD-02,AUD,2006,0,31,"Not found; searched: internal audit function, internal audit department, reporting line. Only the Risk Management and Control Committee ""has oversight responsibilities for the Internal Control, Internal Audit and Inspection"" functions (p31); oversight mention, not a description of the function.",Borderline; for review.,yes,audit,Hoppi (phase 2)
+union,2010,af_ng-ubn-2010-ar-00_ocr,AUD-02,AUD,2006,1,17,The role of internal audit is to provide an independent assessment and evaluation of the bank's operational risk framework and ensure that business units adhere to the bank's operational risk policies.,Mandate described in the risk management section; no reporting line stated. Changed from 0 after the same wording was found in FY2009. Borderline; for review.,yes,audit,Hoppi (phase 2)
 union,2010,af_ng-ubn-2010-ar-00_ocr,AUD-03,AUD,2009,1,35,… nion Bank of Nigeria Plc and Subsidiary Companice Report of the Audit Committee Forthe year ended 31 December 2010 ‘To the members of Union Bank of Nigeria Ple In accordance with the provisions of Section 359 (6) ofthe Companies and Allied Matters Ac,,yes,audit,Hoppi (phase 2)
 union,2010,af_ng-ubn-2010-ar-00_ocr,AUD-04,AUD,2016,0,,Not found; searched: key audit matters. The FY2010 auditor's report (p33) predates key audit matters.,,yes,audit,Hoppi (phase 2)
 union,2010,af_ng-ubn-2010-ar-00_ocr,RPT-01,RPT,2015,0,,"Not found; searched: related party policy, approval of related party transactions, general mandate, arm's length.",,yes,related_party_conflicts,Hoppi (phase 2)
