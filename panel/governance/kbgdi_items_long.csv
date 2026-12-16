@@ -7955,58 +7955,58 @@ union,2017,,ETH-02,ETH,2014,,,,Not yet scored.,no,,
 union,2017,,ETH-03,ETH,2006,,,,Not yet scored.,yes,related_party_conflicts,
 union,2017,,ETH-04,ETH,2015,,,,Not yet scored.,no,,
 union,2017,,ETH-05,ETH,2011,,,,Not yet scored.,yes,stakeholder,
-union,2018,,BSI-01,BSI,2006,,,,Not yet scored.,yes,board,
-union,2018,,BSI-02,BSI,2006,,,,Not yet scored.,yes,board,
-union,2018,,BSI-03,BSI,2020,,,,Not yet scored.,yes,board,
-union,2018,,BSI-04,BSI,2020,,,,Not yet scored.,yes,board,
-union,2018,,BSI-05,BSI,2014,,,,Not yet scored.,yes,board,
-union,2018,,BSI-06,BSI,2013,,,,Not yet scored.,yes,board,
-union,2018,,BSI-07,BSI,2020,,,,Not yet scored.,yes,board,
-union,2018,,BSI-08,BSI,2006,,,,Not yet scored.,yes,board,
-union,2018,,BSI-09,BSI,2006,,,,Not yet scored.,yes,board,
-union,2018,,BCM-01,BCM,2014,,,,Not yet scored.,yes,board,
-union,2018,,BCM-02,BCM,2006,,,,Not yet scored.,yes,audit,
-union,2018,,BCM-03,BCM,2006,,,,Not yet scored.,yes,risk,
-union,2018,,BCM-04,BCM,2014,,,,Not yet scored.,yes,board,
-union,2018,,BCM-05,BCM,2006,,,,Not yet scored.,yes,remuneration,
-union,2018,,BCM-06,BCM,2006,,,,Not yet scored.,yes,risk,
-union,2018,,OWN-01,OWN,2009,,,,Not yet scored.,no,,
-union,2018,,OWN-02,OWN,2009,,,,Not yet scored.,no,,
-union,2018,,OWN-03,OWN,2015,,,,Not yet scored.,no,,
-union,2018,,OWN-04,OWN,2014,,,,Not yet scored.,yes,stakeholder,
-union,2018,,REM-01,REM,2014,,,,Not yet scored.,yes,remuneration,
-union,2018,,REM-02,REM,2014,,,,Not yet scored.,yes,remuneration,
-union,2018,,REM-03,REM,2012,,,,Not yet scored.,yes,remuneration,
-union,2018,,REM-04,REM,2020,,,,Not yet scored.,yes,remuneration,
-union,2018,,RSK-01,RSK,2006,,,,Not yet scored.,yes,risk,
-union,2018,,RSK-02,RSK,2012,,,,Not yet scored.,yes,risk,
-union,2018,,RSK-03,RSK,2009,,,,Not yet scored.,yes,risk,
-union,2018,,RSK-04,RSK,2012,,,,Not yet scored.,yes,risk,
-union,2018,,RSK-05,RSK,2014,,,,Not yet scored.,no,,
-union,2018,,RSK-06,RSK,2014,,,,Not yet scored.,yes,risk,
-union,2018,,AUD-01,AUD,2009,,,,Not yet scored.,yes,audit,
-union,2018,,AUD-02,AUD,2006,,,,Not yet scored.,yes,audit,
-union,2018,,AUD-03,AUD,2009,,,,Not yet scored.,yes,audit,
-union,2018,,AUD-04,AUD,2016,,,,Not yet scored.,yes,audit,
-union,2018,,RPT-01,RPT,2015,,,,Not yet scored.,yes,related_party_conflicts,
-union,2018,,RPT-02,RPT,2012,,,,Not yet scored.,yes,related_party_conflicts,
-union,2018,,RPT-03,RPT,2009,,,,Not yet scored.,yes,related_party_conflicts,
-union,2018,,FIN-01,FIN,2012,,,,Not yet scored.,no,,
-union,2018,,FIN-02,FIN,2012,,,,Not yet scored.,no,,
-union,2018,,FIN-03,FIN,2012,,,,Not yet scored.,no,,
-union,2018,,FIN-04,FIN,2012,,,,Not yet scored.,no,,
-union,2018,,FIN-05,FIN,2018,,,,Not yet scored.,no,,
-union,2018,,FIN-06,FIN,2014,,,,Not yet scored.,no,,
-union,2018,,ESG-01,ESG,2013,,,,Not yet scored.,no,,
-union,2018,,ESG-02,ESG,2013,,,,Not yet scored.,no,,
-union,2018,,ESG-03,ESG,2009,,,,Not yet scored.,no,,
-union,2018,,ESG-04,ESG,,,,,Not yet scored.,no,,
-union,2018,,ESG-05,ESG,2009,,,,Not yet scored.,yes,stakeholder,
-union,2018,,ETH-01,ETH,2006,,,,Not yet scored.,no,,
-union,2018,,ETH-02,ETH,2014,,,,Not yet scored.,no,,
-union,2018,,ETH-03,ETH,2006,,,,Not yet scored.,yes,related_party_conflicts,
-union,2018,,ETH-04,ETH,2015,,,,Not yet scored.,no,,
-union,2018,,ETH-05,ETH,2011,,,,Not yet scored.,yes,stakeholder,
+union,2018,af_ng-ubn-2018-ar-00,BSI-01,BSI,2006,1,25,"…  following governance bodies are in place: A. The Board of Directors The Board of Directors oversees the management of the Bank, and comprises a Non-Executive Chairman, two Independent Non-Executive Directors, six other Non-Executive Directors, the C",,yes,board,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,BSI-02,BSI,2006,1,14,… xecutive Director Obafunke Alade-Adeyefa (Mrs.) - Independent Non-Executive Director John Botts - Non-Executive Director2 Richard Burrett - Non-Executive Director Ian Clyne - Non-Executive Director Beatrice Hamza Bassey (Mrs.) - Non-Executive Directo,,yes,board,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,BSI-03,BSI,2020,1,16,"THE BOARD Mr. Cyril Akporuere Odu joined the Board of Directors in 2012 and was appointed Chairman in November 2015. Prior to his appointment as Chairman, Mr. Odu was the Chairman of the Bank’s Board Risk Management Committee and served as a member o","Profiles with qualifications and career experience for each director, including the incoming director Patterson (pp16-23).",yes,board,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,BSI-04,BSI,2020,1,16,"THE BOARD Mr. Cyril Akporuere Odu joined the Board of Directors in 2012 and was appointed Chairman in November 2015. Prior to his appointment as Chairman, Mr. Odu was the Chairman of the Bank’s Board Risk Management Committee and served as a member o","Profiles state when each director joined or was appointed to the Board (year), pp16-23, including directors who retired during the year (Botts, Adewale).",yes,board,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,BSI-05,BSI,2014,1,26,"…  the highest decision making body approved by the shareholders, met seven (7) times during the year to provide strategic direction, policies and leadership in attaining the objectives of the Bank. The Board monitors the activities of the Chief Execut",,yes,board,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,BSI-06,BSI,2013,0,,"Not found; searched: diversity of board, women, female, gender. Workforce and senior management gender given (p44) but not board gender.",,yes,board,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,BSI-07,BSI,2020,0,,"Not found; searched: induction, orientation, training of directors.",,yes,board,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,BSI-08,BSI,2006,1,55,"… se II, Port Harcourt RC NO. 352393 March 08, 2019 REPORT OF THE EXTERNAL CONSULTANTS ON THE PERFORMANCE OF THE BOARD OF DIRECTORS OF UNION BANK OF NIGERIA PLC (""UBN"") FOR THE YEAR ENDED 31 DECEMBER 2018 In accordance with the provisions of Section 2.","Governance report: ""an annual Board appraisal review is conducted by an independent consultant DCSL Corporate Services Limited appointed by the Bank"" (p5); evaluation report itself not printed.",yes,board,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,BSI-09,BSI,2006,0,,"Not found; searched: statement of compliance, complied with the provisions of the codes. The consultant (DCSL, p55) says the Board is ""committed to ... ensuring adherence to the provisions of the CBN and SEC Codes"", not a statement of compliance.",Borderline 0 vs unclear; for review.,yes,board,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,BCM-01,BCM,2014,1,30,… Richard Lee 0 Present O Absent R Resigned/Retired Review the Bank’s internal audit structures. Review the Bank’s internal audit systems and processes. The Committee is constituted at the Bank’s Annual General Meeting (AGM) and it met three (3) times ,Board Audit Committee: responsibilities (p30) and members/attendance; heading on the preceding page.,yes,board,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,BCM-02,BCM,2006,1,30,"… at the Bank’s Annual General Meeting (AGM) and it met three (3) times during the year. 17/04/2018 26/10/2018 18/12/2018 AKINLADE, Mathew BICHI,Musa Baba OJINKA, Marcel ALADE-ADEYEFA, Obafunke (Mrs.) JUMARE, Furera Isma (Mrs.) KRAMER, Richard Lee 0 Ov",,yes,audit,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,BCM-03,BCM,2006,1,29,"The Committee met four (4) times during the year. It is comprised of the following members: 27/02/2018 04/06/2018 24/09/2018 11/12/2018 CLYNE, Ian EMUWA, Emeka ADEWALE, Oyinkansade (Mrs.)1 0 R BOTTS, John HAMZA BASSEY, Beatrice (Mrs.) JUMARE, Furera ",,yes,risk,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,BCM-04,BCM,2014,1,29,"… k’s internal control systems and processes. Board Nomination and Remuneration Sub-Committee The Sub-Committee met four (4) times during the year. It is comprised of the following members: 26/02/2018 04/06/2018 24/09/2018 10/12/2018 0 5 LABIB, Taimoor",,yes,board,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,BCM-05,BCM,2006,1,29,"… k’s internal control systems and processes. Board Nomination and Remuneration Sub-Committee The Sub-Committee met four (4) times during the year. It is comprised of the following members: 26/02/2018 04/06/2018 24/09/2018 10/12/2018 0 5 LABIB, Taimoor",,yes,remuneration,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,BCM-06,BCM,2006,1,26,… also an Independent Statutory Audit Committee. 1. Board Credit Committee The Committee met eleven (11) times during the year. It is comprised of the following members: 25/01/2018 05/02/2018 26/02/2018 28/03/2018 17/05/2018 30/05/2018 26/07/2018 24/09,Board Credit Committee listed among standing board committees with members and attendance (p10).,yes,risk,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,OWN-01,OWN,2009,1,40,"… o the register of members as at 31 December 2018, no individual shareholder held more than 5% of the issued share capital of the Bank, except the following: Dec. 2018 Dec. 2017 Atlas Mara Limited 7,299,054,484 25.06 6,992,546,121 24.01 38 2018 ANNUAL",,no,,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,OWN-02,OWN,2009,1,37,"… pital of the Bank, as recorded in the register of directors' shareholding and for the purposes of Sections 275 and 276 of the Companies and Allied Matters Act and the listing requirements of the Nigerian Stock Exchange, are as follows: Direct Holding",,no,,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,OWN-03,OWN,2015,1,39,"Dec. 2018 The shareholding pattern of the Bank as at 31 December 2018 is as stated below: 306,628 106,802,911 0.37 111,544 240,799,351 0.83 20,439 138,891,873 0.48 14,838 288,134,779 0.99 1,449 101,147,365 0.35 1,072 215,468,821 0.74 121 83,111,009 0",,no,,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,OWN-04,OWN,2014,1,24,…  its compliance is monitored on an ongoing basis. Complaints Management Policy The Bank’s Complaints Management Policy has been prepared pursuant to the Rules Relating to the Complaints Management Framework of the Nigerian Capital Market issued by th,Complaints Management Policy for shareholders: process and channels for shareholder complaints (p6). Weak; for review.,yes,stakeholder,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,REM-01,REM,2014,1,25,"Remuneration Policy for Directors and Senior Management The Bank’s Remuneration Policy for Directors and Senior Management is geared towards attracting, retaining and motivating the best talent and enables the Bank achieve its financial, strategic an",,yes,remuneration,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,REM-02,REM,2014,1,175,"… s and pensions 651 760 Share-based payment 89 293 Directors' sitting allowance 18 20 Fees as directors 199 200 957 1,273 Directors' Remuneration (i) Directors' remuneration excluding pension contribution and certain beneﬁts was provided as follows: G",,yes,remuneration,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,REM-03,REM,2012,1,175,"… rs' sitting allowance 18 20 18 20 217 220 217 220 Executive compensation 651 760 651 760 Share-based payment 89 293 89 293 957 1,273 957 1,273 (ii) The directors'remuneration shown above includes Group Group Bank Bank Dec. 2018 Dec. 2017 Dec. 2018 De",,yes,remuneration,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,REM-04,REM,2020,0,,"Not found; searched: clawback, performance-based, linked to performance, variable pay. Only staff bonus pool and staff compensation ""based on individual and team contributions"" (p16).",,yes,remuneration,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,RSK-01,RSK,2006,1,124,"… the design, implementation and maintenance of the Operational Risk Management Framework. Operational risk management and control The Operational Risk Management Framework guides the management of operational risks in the Bank. The framework ensures t",,yes,risk,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,RSK-02,RSK,2012,1,29,"The Committee met four (4) times during the year. It is comprised of the following members: 27/02/2018 04/06/2018 24/09/2018 11/12/2018 CLYNE, Ian EMUWA, Emeka ADEWALE, Oyinkansade (Mrs.)1 0 R BOTTS, John HAMZA BASSEY, Beatrice (Mrs.) JUMARE, Furera ",,yes,risk,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,RSK-03,RSK,2009,0,,"Not found; searched: corporate responsibility, certification, section 405.",,yes,risk,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,RSK-04,RSK,2012,1,127,"(q) Capital Adequacy Ratio The Bank's Basel II capital adequacy ratio was 16% as at 31 December 2018, which is above the CBN minimum requirement of 15%, as computed below. Adjusted IFRS 9 Day-one Transitional impact of arrangement IFRS 9 Full IFRS 9 ",,yes,risk,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,RSK-05,RSK,2014,0,,"Not found; searched: fraud, forgeries.",,no,,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,RSK-06,RSK,2014,1,124,… nt the occurrence of such events within the Bank. Business Continuity Planning: The Bank manages its business continuity risks with its Business Continuity Management (“BCM”) Program. The program outlines core procedures for the relocation or the rec,,yes,risk,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,AUD-01,AUD,2009,1,145,"… Dec. 2017 ₦ million ₦ million ₦ million ₦ million Auditors' remuneration 299 249 192 159 NDIC Premium 4,004 3,104 4,004 3,104 Rents and Rates 1,306 1,398 1,017 1,162 Accommodation and travels 1,136 1,254 998 1,156 Fleet management and vehicle related",,yes,audit,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,AUD-02,AUD,2006,0,,"Not found; searched: internal audit function, internal audit department, three lines of defence. Only ""Regular audits of business units and Group Credit processes are undertaken by internal audit"" (p94) and committee responsibilities; passing mentions = 0 under the uniform rule.",,yes,audit,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,AUD-03,AUD,2009,1,54,REPORT OF THE STATUTORY AUDIT COMMITTEE 2018 members of the Statutory Audit Committee of Union Bank of Nigeria Plc hereby report as follows: Act of Nigeria and acknowledge the co-operation of Management and Staﬀ in the conduct of these 2018 M M 14 Ma,,yes,audit,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,AUD-04,AUD,2016,1,57,"Key Audit Matters Key audit matters are those matters that, in our professional judgment, were of most signiﬁcance in our audit of the consolidated and separate ﬁnancial statements of the current period. These matters were addressed in the context of",,yes,audit,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,RPT-01,RPT,2015,0,,"Not found; searched: related party policy, approval of related party transactions, general mandate, arm's length.",,yes,related_party_conflicts,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,RPT-02,RPT,2012,1,174,"46. Related party transactions A number of banking transactions are entered into with related parties in the normal course of business. These include loans, deposits, placements and oﬀ balance sheet transactions. The volumes of related-party transact",,yes,related_party_conflicts,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,RPT-03,RPT,2009,1,174,… irector's loans Key Mgt. Personnel 198 - 11 - - - The status of performance of each facility as at 31 December 2018 is as shown below: (b) Secured loans and advances Dec. 2018 Borrower Relationship Facility Type Amount Status ₦ million Accugas Limite,,yes,related_party_conflicts,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,FIN-01,FIN,2012,1,36,"…  Dec. 2017 ₦ million ₦ million ₦million ₦ million Total non-performing loans and advances 45,434 110,911 38,496 110,685 Total non-performing loans to total gross 8.74% 19.78% 8.13% 20.81% loans and advances 34 2018 ANNUAL REPORT",,no,,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,FIN-02,FIN,2012,1,105,"… 6 319,681 287,462 233,566 222,577 161,729 120,119 Concentration by sector: Agriculture 20,376 19,440 - - - - - - - - - - - - Oil and gas 167,145 221,493 - - - - - - - - - - Consumer credit 29,992 17,972 - - - - - - - - - - - - Manufacture 76,990 51,2",,no,,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,FIN-03,FIN,2012,1,115,… cash ﬂow on the ﬁnancial liability or commitment. Residual contractual maturities of ﬁnancial assets and liabilities Gross nominal More Carrying inﬂow/ Less than 3 6 - 12 than 5 3-6 1-5 (outﬂow) months months months years years Group Note amount 31 D,,no,,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,FIN-04,FIN,2012,1,121,… rate gap limits is supplemented by monitoring the sensitivity of the Group's financial assets and financial liabilities to various standard and nonstandard interest rate scenarios. Standard scenarios that are considered on a monthly basis include a 5,,no,,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,FIN-05,FIN,2018,1,97,… d in proﬁt or loss. Impairment of ﬁnancial assets IFRS 9 replaces the 'incurred loss' model in IAS 39 with an 'expected credit loss' model. The new impairment model also applies to certain loan commitments and ﬁnancial guarantee contracts but not to ,,no,,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,FIN-06,FIN,2014,1,176,"… nking regulations in the course of the year, this contravention attracted a penalty of ₦12.00m for the year 2018 (2017: ₦12.04m). Details of the banking regulation which the Bank contravened during the year was as follows: Penalties Banking Legislati",,no,,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,ESG-01,ESG,2013,1,9,"… 4th Best Place to Work in Nigeria by Jobberman. • Citizenship, Sustainability and Innovation (CSI): As an organisation that understands the importance of making a positive impact in the communities where we live and operate, we remained committed to ",,no,,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,ESG-02,ESG,2013,1,45,…  empowerment. We continuously seek to improve our environmental and social credit risk processes and increase sustainability related capacity development. Sustainability Initiatives • Environmental Responsibility As an environmentally responsible ban,"""our lending decisions consider economic, environmental and social criteria"" (p33).",no,,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,ESG-03,ESG,2009,1,49,… ning and career development of its employees. (i) Persons with Disability The Bank continues to maintain a policy of giving fair consideration to applications for employment received from physically challenged persons with due regard to their abiliti,Workforce gender split (women 916 = 39%) (p44).,no,,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,ESG-04,ESG,,0,,"Not found; searched: climate, carbon, greenhouse, emissions. Only ""SDG 13 (Climate Action)"" listed among SDGs (p36).",Borderline; for review.,no,,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,ESG-05,ESG,2009,1,43,"Donations and Charitable Gifts We are committed to supporting and championing causes that align with our core values. In 2018, we supported 41 charities nationwide as well as donated 6,000 UnionCares bags to the less privileged. N30.2million was dona",,yes,stakeholder,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,ETH-01,ETH,2006,1,24,"… s, and the process for managing these complaints. Whistle Blowing Procedures In line with the Bank’s commitment to instil the best corporate governance practices, the Bank’s anonymous whistle- blowing channel is independently managed by Deloitte. Thi",,no,,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,ETH-02,ETH,2014,0,,Not found; searched: whistleblowing reports received/investigated/outcomes.,,no,,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,ETH-03,ETH,2006,0,,"Not found; searched: code of conduct, code of ethics, ethical conduct.",,yes,related_party_conflicts,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,ETH-04,ETH,2015,1,24,"… ovisions of the CBN Code of Corporate Governance. Securities Trading Policy To further demonstrate its commitment to transparency and ensure compliance with regulatory requirements, the Bank has developed a Securities Trading Policy in line with the ",,no,,Hoppi (phase 2)
+union,2018,af_ng-ubn-2018-ar-00,ETH-05,ETH,2011,1,173,"45. Customers' complaints The Bank in its ordinary course of business received 176,305 complaints (2017: 128,803) during the year ended December 31, 2018. The details of the complaints are illustrated in the table below: Description Number Amount cla",,yes,stakeholder,Hoppi (phase 2)
 union,2019,ngx_29295_UNION_BANK_NIG.PLC._FINANCIAL_STATEMENTS_MARCH_2020_ocr,BSI-01,BSI,2006,1,8,"… irectors oversees the management of the Bank, and comprises a Non-Executive Chairman, two Independent Non-Executive Directors, six other Non-Executive Directors, the Chief Executive Officer and five Executive Directors as listed below: S/N NAME 19/03",,yes,board,Hoppi (phase 2)
 union,2019,ngx_29295_UNION_BANK_NIG.PLC._FINANCIAL_STATEMENTS_MARCH_2020_ocr,BSI-02,BSI,2006,1,3,…  Executive Director Obafunke Alade-Adeyefa(Mrs) - Independent Non-Executive Director John Botts - Non-Executive Director2 Richard Burrett - Non-Executive Director Beatrice Hamza Bassey (Mrs) - Non-Executive Director Ian Clyne - Non-Executive Director,,yes,board,Hoppi (phase 2)
 union,2019,ngx_29295_UNION_BANK_NIG.PLC._FINANCIAL_STATEMENTS_MARCH_2020_ocr,BSI-03,BSI,2020,0,,"Not found; searched: profile, biography, holds a, graduated, qualifications. No director profiles in this report.",,yes,board,Hoppi (phase 2)
