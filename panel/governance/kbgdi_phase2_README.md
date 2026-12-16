@@ -179,3 +179,15 @@ Criterion: date of first appointment or cumulative years of service for every di
 - BCM-06: First FY2012-FY2014 unclear (Board Credit Committee named with roles but no composition, apparently the banking subsidiary's committee).
 - AUD-03 First FY2012: unclear; only a "First Bank of Nigeria Audit Committee statement" in the appendix.
 - First FY2012 BSI-06 = 1: the board is disclosed as "wholly male".
+
+## Fidelity (16 Dec 2026)
+Scored FY2009, FY2011, FY2013-FY2025 from full annual reports. FY2015 upgraded from a partial document to the full 2015 Annual Report from the annualreports.com archive (fidelity-bank-plc_2015; source recorded in doc_flag). FY2012 and FY2010 stay partial: the annualreports.com FY2012 copy is the same directors'-report-and-financial-statements document as the box copy, and FY2010 is a 1-page abridged account.
+
+Judgement calls:
+- BSI-09: 1 for FY2009, FY2011, FY2013 (board/bank "continues to comply"), FY2014 and FY2020 ("substantial compliance"); unclear elsewhere (external evaluator "largely" complied).
+- RPT-01: unclear for FY2011-FY2025 (arm's-length / disclosed-to-Board statement, no approval procedure); 0 for FY2009.
+- REM-02: 0 throughout ("Fees and sitting allowances" combined; FY2009 "As Directors' fees" total for all directors).
+- FIN-04 FY2011: unclear (stress tests on rate movements described, no sensitivity results).
+- AUD-02: 1 borderline for FY2009/FY2011/FY2025 (Corporate Audit Division assists the Board Audit Committee).
+- BSI-04: 0 where retired directors show only retirement dates (FY2020, FY2021) or only new appointees are dated (FY2019 and earlier).
+- FY2009: BSI-02 = 0 (consultant: no independent directors appointed), BSI-03 = 0 (names and titles only), OWN-01 = 0 (no substantial-interest statement).
