@@ -191,3 +191,9 @@ Judgement calls:
 - AUD-02: 1 borderline for FY2009/FY2011/FY2025 (Corporate Audit Division assists the Board Audit Committee).
 - BSI-04: 0 where retired directors show only retirement dates (FY2020, FY2021) or only new appointees are dated (FY2019 and earlier).
 - FY2009: BSI-02 = 0 (consultant: no independent directors appointed), BSI-03 = 0 (names and titles only), OWN-01 = 0 (no substantial-interest statement).
+
+## Stanbic IBTC (in progress, 16 Dec 2026)
+Scored so far: FY2023, FY2024, FY2025.
+- FY2025 and FY2023: full Annual Reports (stanbic_2025_c0, stanbic_2023_c1).
+- FY2024: only the statutory Consolidated and Separate Financial Statements are on the box (stanbic_2024_c0). It includes the directors' report, corporate governance report, CEO/CFO certifications and audit committee report, but no director profiles, AGM notice or sustainability section. Classed as full annual report; BSI-03, RPT-01, ESG-02, ESG-04 and RSK-05 are 0 partly because those sections are absent. Flag for review if a full FY2024 annual report is found.
+- Stanbic judgement calls: BCM-06 unclear where a "board credit committee" is only named (FY2023, FY2024); 0 in FY2025 (only a management Credit Committee). REM-02 = 1 where fee and sitting-allowance rates are shown separately (FY2023, FY2024); 0 where combined (FY2025). RPT-01 = 1 on the AGM general mandate for recurrent related party transactions (FY2023, FY2025). ETH-05 = 0: complaints management policy only, no numbers. RPT-03 FY2023 unclear (narrative on director-affiliated loans, no amount; image page read by OCR).
