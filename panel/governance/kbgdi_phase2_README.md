@@ -20,7 +20,7 @@ Status values: scored, partial, blank_no_report, blank_2026_interim_only, not_ye
   - Documents: 2025 pilot AR (uba_fy25_ar); 2020-2024 full annual reports (uba_2020_c1, uba_2021_c1, uba_2022_c0, uba_2023_c1, uba_2024_c0); 2016-2018 annual reports (uba_2016_c1, uba_2017_c0, uba_2018_c1); 2009-2015 annual reports (uba_2009_c0 to uba_2015_c0, English versions, not the French twins).
   - FY2019: only the Consolidated and Separate Financial Statements pack (uba_2019_c0, 151 pp) is available. It has the directors' report, corporate governance report, audit committee report and auditor's report, but no director profiles and no sustainability report. Items that live only in those missing sections (BSI-03, ESG-01, ESG-02, RSK-06, ETH-01) are scored 0 because they are not in the document, not because UBA did not disclose them. FY2019 is therefore understated against FY2018 and FY2020.
   - FY2009 covers the 9 months to 31 Dec 2009 after the year-end change (comparatives are to 30 Sep 2008).
-- First: in progress. FY2025 scored (financial-statements pack incl. governance report; carried over from the pilot, with BSI-04 corrected to 1 because every director profile gives an appointment date, and page references corrected for BSI-03, BSI-05, BCM-01, BCM-03). Years still to score newest-back: FY2024-FY2013 (FY2014-FY2016 partial; FY2009-FY2012 blank).
+- First: in progress. FY2025, FY2024, FY2023, FY2022 scored (FY2025 carried over from the pilot, with BSI-04 corrected to 1 and page references corrected for BSI-03, BSI-05, BCM-01, BCM-03). Still to score, newest back: FY2021-FY2013 (FY2014-FY2016 partial; FY2009-FY2012 blank). Document types differ by year: FY2025, FY2024, FY2022 are financial-statement packs with the Corporate Governance Report (no sustainability report, so ESG-01/ESG-04/ETH-01/ETH-02/ETH-05/RSK-06 are 0 because the pack does not contain them); FY2023 is the full annual report (two-column layout, text jumbled).
 - Next: First (continue), Fidelity, Stanbic, FCMB, Union, Sterling, then the expansion banks.
 
 ## GTCO consistency issues (for review)
@@ -101,3 +101,13 @@ Rule: AUD-02 = 1 when the report gives a substantive description of the internal
 - FIN-04: FY2009-FY2011 have no sensitivity analysis (0).
 - AUD-04: 0 up to FY2015 (no KAM section); 1 from FY2016.
 - OCR: auditor's reports and board evaluation reports are image pages in FY2013-FY2019; they were OCR'd (pages recorded). OCR pages are marked [OCR] in the quote column where the anchor was found in OCR text.
+
+## First consistency issues so far (for review)
+- Document type changes the score: FY2023 (full AR) scores 1 on ESG-01, ESG-02, ETH-01 where the FS-pack years (FY2022, FY2024, FY2025) score 0. FY2024/FY2025 First HoldCo FS packs therefore understate First against FY2023.
+- BSI-09: external evaluator wording differs by year: FY2025 "complied" (1); FY2024 "largely complied" (unclear); FY2023 "largely complied" (unclear); FY2022 "largely in compliance" (unclear).
+- BSI-04: FY2025 and FY2024 give an appointment date for every director (1). FY2023 and FY2022 give dates for most directors but the GMD (Okonkwo) and some others were not located (unclear).
+- BCM-03: FY2022 and FY2023 have a combined Board Audit and Risk Assessment Committee, scored 1 on BCM-02 and BCM-03; FY2024 onward has separate BAC and BRMC. BCM-06 (credit committee) is 0 in every year.
+- AUD-03: FY2022 FS pack does not contain the Report of the Audit Committee text (unclear); FY2023 and FY2024 have it as a signed report (one page was an image read by OCR).
+- ETH-03: FY2023 staff code of conduct is unclear (staff only); FY2022-FY2025 securities-dealing code only is 0.
+- RSK-06: FY2023 has a one-line business continuity mention (unclear).
+- ESG-04: FY2023 climate mentions only (unclear); voluntary item.
