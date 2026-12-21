@@ -402,13 +402,16 @@ V2_BY_ID = {d['id']: d for d in V2_ITEMS}
 
 LEGACY_52 = [d['id'] for d in V2_ITEMS if d['legacy']]
 CORE_41 = [d['id'] for d in V2_ITEMS if d['in_core']]
+# Sensitivity set (Isaiah, 21 Dec 2026): Core 41 without BSI-12. BSI-12 (family limits / Chairman-CEO separation) scored 0 in all 157 first-wave bank-years
+# because no annual report states it explicitly, so it has zero variance; it is kept in Core 41 as-is and this 40-item score is reported beside it.
+CORE40_EX_BSI12_CODES = [i for i in CORE_41 if i != 'BSI-12']
 BROADER_55 = [d['id'] for d in V2_ITEMS if d['in_broader']]
 FULL_59 = list(V2_IDS)
 # Core index pillars: 28 Disclosure + 6 Practice + 7 Compliance
 CORE_PILLARS = {p: [d['id'] for d in V2_ITEMS if d['in_core'] and d['pillar'] == p] for p in ('Disclosure', 'Practice', 'Compliance')}
 # Items in the broader index but not the core (14: OWN-01/02/03, RSK-05, FIN-03/04/06, ESG-01..04, ETH-01/02/04)
 BROADER_ONLY = [i for i in BROADER_55 if i not in CORE_41]
-INDEX_SETS = {'core41': CORE_41, 'broader55': BROADER_55, 'full59': FULL_59, 'legacy52': LEGACY_52}
+INDEX_SETS = {'core41': CORE_41, 'core41_ex_bsi12': CORE40_EX_BSI12_CODES, 'broader55': BROADER_55, 'full59': FULL_59, 'legacy52': LEGACY_52}
 
 
 def _validate_v2():
@@ -416,6 +419,7 @@ def _validate_v2():
     assert len(LEGACY_52) == 52 and set(LEGACY_52) == {d['id'] for d in ITEMS}, 'the 52 v1 IDs must be preserved unchanged'
     assert sorted(i for i in V2_IDS if i not in LEGACY_52) == sorted(NEW_ITEMS), 'new items must be exactly the 7 gap items'
     assert len(CORE_41) == 41 and len(BROADER_55) == 55
+    assert len(CORE40_EX_BSI12_CODES) == 40 and 'BSI-12' not in CORE40_EX_BSI12_CODES and set(CORE40_EX_BSI12_CODES) < set(CORE_41)
     assert {p: len(v) for p, v in CORE_PILLARS.items()} == {'Disclosure': 28, 'Practice': 6, 'Compliance': 7}
     assert not (set(EXCLUDED_CIRCULAR) & set(CORE_41)), 'circular items must be outside the core index'
     assert set(EXCLUDED_CIRCULAR) == set(FULL_59) - set(BROADER_55), 'broader index = 59 minus the 4 circular items'

@@ -364,3 +364,12 @@ Cells are checked against the item's binary rule in the register; where the text
 - Pack-limited items (13 financial-statements packs) stay 0 where the pack has no governance section for the item; no pack omits the corporate governance section altogether, so no item was set to NA.
 - The Fidelity RPT-01 sentence in the Stage 2 section is a judgement, not a panel-wide finding: only Fidelity's Board Credit Committee terms of reference were read for this point; other banks' credit committee terms were not checked.
 - Not done: the 11 expansion banks and Diamond FY2009.
+
+## KBGDI v2, Stage 4a (21 Dec 2026): BSI-12 kept as-is, Core 41 ex-BSI-12 sensitivity column added
+
+Decision (Isaiah, 21 Dec 2026): keep BSI-12 exactly as coded and add a sensitivity column rather than change the rubric.
+
+- Finding, documented: BSI-12 (extended-family limits and Chairman/CEO separation) is 0 in all 157 first-wave bank-years. No report states that the family limits are met or that no director is related, so the item has zero variance. It stays in Core 41 (41 items; 28 Disclosure, 6 Practice, 7 Compliance).
+- New column in kbgdi_bank_year_summary.csv: core41_ex_bsi12_score = share of the 40 Core 41 items other than BSI-12 that score 1 (placed right after core41_score). Definition in disclosure-index/items.py: CORE40_EX_BSI12_CODES (also INDEX_SETS['core41_ex_bsi12']).
+- On the 157 first-wave bank-years: core41_score ranges 41.46-97.56, core41_ex_bsi12_score 42.50-100.00; the gap (core41 minus ex-BSI-12) is -2.44 to -1.04 points, mean -1.96.
+- All other columns are unchanged (checked: 0 changes to pre-existing columns). The summary is now rebuilt by disclosure-index/v2/scripts/rebuild_summary.py (reads kbgdi_items_long.csv).
