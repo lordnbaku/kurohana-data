@@ -318,8 +318,49 @@ Cells are checked against the item's binary rule in the register; where the text
 
 ### Edge cases to review
 - Access FY2024 BSI-09: the visible EY statement covers board-evaluation provisions only (0, flag 1), but the page also carries overlaid FY2018 text "largely complied ... CCG 2014". The rubric expected 1 for this cell; flip it if you read the overlay as part of the report.
-- Fidelity RPT-01 (all 14 years 0, flag 1): the Board Credit Committee terms of reference say it recommends "any Director, Shareholder and Insider-Related credits" for full Board approval. Read literally that meets rubric (a) for credits, but the same wording sits in other banks' credit committee terms and those RPT-01 cells are 0 too, so it was not counted. If Isaiah wants it counted, RPT-01 needs a panel-wide re-run.
+- Fidelity RPT-01 (all 14 years 0, flag 1): the Board Credit Committee terms of reference say it recommends "any Director, Shareholder and Insider-Related credits" for full Board approval. Read literally that meets rubric (a) for credits, but only Fidelity's Board Credit Committee terms of reference were read for this point; other banks' credit committee terms were not checked, and RPT-01 was left at 0 in every Fidelity year, so it was not counted. If Isaiah wants it counted, RPT-01 needs a panel-wide re-run.
 - BSI-09 for Sterling FY2016-FY2021 and FY2023 is 1 on "The Bank complies with the relevant provisions of ..." (flag 1); FY2022/FY2024/FY2025 "ensures compliance" is 0 (flag 1).
 - UBA FY2009-FY2011 ESG-01 = 1 on a CSR report (same basis as Diamond CSR sections); NSBP did not exist until 2012.
 - Existing BSI-09 = 1 cells for Diamond FY2010, FY2017, FY2018 rest on "managed in compliance with ... Codes" / "ensures compliance" wording and were not re-coded; they are flagged 1.
 - Existing non-unclear cells for the other three borderline items were not re-read panel-wide (only the cells listed above).
+
+
+## KBGDI v2 migration, Stage 3 (21 Dec 2026): 7 new items and FIN-06 penalty fields scored on all 157 bank-years
+
+### What changed in the files
+
+- `kbgdi_items_long.csv` now has 59 rows per bank-year: 198 bank-years x 59 = 11,682 rows. 157 x 59 = 9,263 are scored 0/1 with an `ambiguity_flag`. The other 41 bank-years (no report, 2026 interim only, 6 partial packs, Diamond 2009 not yet scored) keep blank placeholders.
+- The 7 new rows per bank-year sit after the 52 legacy rows: BSI-10, BSI-11, BSI-12, BSI-13, BCM-07, RSK-07, AUD-05. `orig_score_v1` is blank and `v2_change` = `new_item`; `coder` = "Hoppi (v2 scoring 2026-12-21)". All 7 are Compliance pillar, in Core 41 and Broader 55. Required-from years come from the register (BSI-10, -11, -12, -13 and AUD-05 from FY2014; BCM-07 and RSK-07 from FY2023). They are coded in every year; the compliance-adjusted index counts them only from the required year.
+- FIN-06 stays a binary disclosure item. `penalty_count` and `penalty_amount_ngn` are filled on the FIN-06 row of each scored bank-year (full Naira; count = number of penalties or occurrences listed; 0 where the note says none; blank where the note is silent or unreadable).
+- `kbgdi_bank_year_summary.csv`: all v1 columns kept (recomputed from the long rows with the v1 formulas; the only change versus Stage 2 is First FY2012, below), `doc_type` preserved, and these columns added: core41_n_scored, core41_score, core41_disclosure28_score, core41_practice6_score, core41_compliance7_score, core41_C_applicable_items, core41_C, broader55_n_scored, broader55_score, full59_n_scored, full59_score, legacy52_score (= KBGDI_T), ambiguity_flag_count, fin06_penalty_count, fin06_penalty_amount_ngn. Scores are ones / scored items in the set x 100; the "_C" column keeps only items whose year_required is numeric and <= FY.
+- Scripts: `disclosure-index/v2/scripts/` (stage3.py, fin6_manual.py = the hand-extracted FIN-06 table, new5.py, b10auto.py, b10b11.py, fin6c.py, fcmbpairs.py). Verification: `python3 verify_v2.py` (kept in the work folder /workspace/kbgdi-v2-work and copied to the scripts folder).
+- One v1 recode found while extracting FIN-06: First FY2012 FIN-06 was 0 ("not found"), but note 56 "Compliance with regulations" (p289) discloses a N2.1m SEC penalty. Now 1 (v2_change = recode:0->1, flag 1 because it is a company-level note only). First FY2012 KBGDI_T moves 61.54 -> 63.46.
+
+### How the 7 new items were scored
+
+| Item | Method | Notes |
+|---|---|---|
+| BSI-10 INED minimum | Statement of the INED count where one exists; otherwise a count from the director title sequence and named INEDs, with hand overrides for 34 bank-years where the automatic count fell short. Minimum 2 to FY2019, 3 from FY2020 (and 2 before FY2014, by extending CBN 2006 s.5.3.6). | Machine-assisted. Flag = 0 only when a stated count (or a count with a margin) meets the minimum, and for explicit statements of a shortfall. Count not recoverable = 0, flagged. |
+| BSI-11 board size | Stated size or hand count where available; otherwise the automatic directory count. Range 5-20 to FY2022, 7-15 from FY2023. | Flag = 1 when the size is within 2 of a boundary or the count is unreliable. 8 bank-years where the directory count was outside the range but unreliable (UBA 2023, First 2018, Fidelity 2024/2025, Stanbic 2025, FCMB 2025, Union 2014, Sterling 2009) are scored 1 and flagged. |
+| BSI-12 chair/CEO separation + family limits | Regex search for both statements; both needed for 1. | Scored 0 in all 157, flag 1: no report contains a statement that the extended-family limits are met or that no director is related. The Chairman/MD separation statement was found in some reports; the note field says whether it was. Treat BSI-12 as a non-discriminating item and consider a sensitivity run without it. |
+| BSI-13 fit-and-proper / CBN approval | Regex for fit-and-proper wording or CBN approval of director appointments, with page and quote. | N/A was not applied: it cannot be established that no director joined in a year, so no-statement years are 0 with flag 1. |
+| BCM-07 ICT/cyber at board level | Board technology/digital/cyber committee (strong) or a director profile citing ICT/cyber/fintech expertise (weaker, flagged). | Coded in all years; counts toward the compliance-adjusted index from FY2023. |
+| RSK-07 compliance function/training | Regex for a Chief Compliance Officer, compliance unit/function or compliance training. | Almost all reports pass. |
+| AUD-05 audit committee financial expertise | Financial-literacy statement in the audit committee context (strong) or an accounting qualification in that context (weaker, flagged). | Level-2 conditions not tested (binary only). |
+
+### FIN-06 penalty extraction (hand-read from the notes)
+
+- Source: the "Compliance with banking regulations / Contraventions" note of every scored bank-year (page and wording are in the FIN-06 quote). Amounts are converted to full Naira (N'000 and N million tables are scaled). Group notes (First, Stanbic, FCMB, GTCO HoldCo) include penalties on subsidiaries and non-CBN regulators (SEC, NGX, PenCom, FRC, NAICOM); foreign-subsidiary penalties are in the printed Naira amounts.
+- Where a table gives a stated total, the amount is that total (or the sum of the listed rows when the total is missing). Where a list is split across a two-column OCR layout the rows were reassembled by hand; the per-year note records any approximation.
+- Blanks: Access FY2009 (no note; FIN-06 = 0); First FY2015 (subsidiary fines reported without amounts); Union FY2011 to FY2014 (contravention lists are unreadable in the OCR); Stanbic FY2017 and FY2019-FY2025 (amount from the stated total, item count not recoverable from the multi-column OCR).
+
+### Edge cases and limits (read before extending the panel)
+
+- BSI-12 is 0 everywhere, which caps the Core 41 compliance sub-score at 6/7 and pulls Core 41 down by up to 2.4 points relative to a 40-item index. Decide on a rule change or a sensitivity run before the expansion banks.
+- GTCO: from FY2021 the report is the HoldCo board (6 directors, 2 independent), so BSI-10 = 0 (needs 3) in FY2021-FY2025 and BSI-11 = 0 in FY2023-FY2024 (and FY2025, flagged), because the 7-15 range applies from FY2023.
+- Access FY2013 BSI-10 = 0, flagged: the FY2013 contraventions note records a CBN penalty for "not appointing at least two independent directors".
+- Zenith, UBA, GTCO and Stanbic group-wide penalties in FIN-06 are not split between bank and non-bank entities.
+- The automatic INED and board-size counts are unreliable across layouts (two-column OCR, committee tables). 82 BSI-10 cells and 30 BSI-11 cells are flagged for that reason. A second coder should re-check the flagged cells first.
+- Pack-limited items (13 financial-statements packs) stay 0 where the pack has no governance section for the item; no pack omits the corporate governance section altogether, so no item was set to NA.
+- The Fidelity RPT-01 sentence in the Stage 2 section is a judgement, not a panel-wide finding: only Fidelity's Board Credit Committee terms of reference were read for this point; other banks' credit committee terms were not checked.
+- Not done: the 11 expansion banks and Diamond FY2009.
