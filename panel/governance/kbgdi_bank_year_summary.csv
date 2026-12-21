@@ -179,7 +179,7 @@ sterling,2023,scored,full annual report,sterling_2023_c0,"Sterling Financial Hol
 sterling,2024,scored,full annual report,sterling_2024_c1_ocr,"Sterling Bank Ltd Annual Report & Financial Statements 2024 (265 pp, sterling_2024_c1), the bank-level full annual report, preferred over the Sterling Financial Holdings reports. Low-text pages 97, 116, 125, 182 and 188 OCR-read at 80 dpi.",52,46,0,,88.46,51,88.24,91.43,0,"PROXY: KBGDI items in CGDI topic areas (board, risk, audit, remuneration, stakeholder engagement, related party/conflicts). NOT the thesis CGDI.",100.0,100.0,77.78,100.0,60.0,100.0,75.0,100.0,66.67,100.0,41,87.80,90.00,89.29,100.00,71.43,41,87.80,55,85.45,59,86.44,88.46,6,4,377000000
 sterling,2025,scored,full annual report,sterling_2025_c1_ocr,"Sterling Bank Limited Annual Report & Financial Statements 2025 (266 pp), the bank-level full annual report, preferred over the Sterling Financial Holdings Company Plc report (284 pp) and the 201 pp holdings statutory copy. Mostly text; image pages 116 (auditor report), 120 and 171 (sector table, viewed as image) OCR-read at 80 dpi; other low-text pages are section dividers.",52,46,0,,88.46,51,88.24,91.43,0,"PROXY: KBGDI items in CGDI topic areas (board, risk, audit, remuneration, stakeholder engagement, related party/conflicts). NOT the thesis CGDI.",100.0,100.0,77.78,100.0,60.0,100.0,75.0,100.0,66.67,100.0,41,85.37,87.50,89.29,100.00,57.14,41,85.37,55,83.64,59,84.75,88.46,9,0,0
 sterling,2026,blank_2026_interim_only,interim,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-diamond,2009,not_yet_scored,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+diamond,2009,scored,full annual report,af_ng-diamon-2009-ar-00,"Diamond Bank Plc FY2009 report (132 pp, af_ng-diamon-2009-ar-00). Machine-assisted first pass (regex engine calibrated on 157 hand-coded first-wave bank-years) with manual checks on BSI-10, BSI-11 and FIN-06; unverified cells flagged.",52,33,0,,63.46,20,90.00,74.29,0,,75.0,100.0,77.78,40.0,20.0,50.0,100.0,50.0,66.67,50.0,41,70.73,72.50,78.57,50.00,57.14,16,93.75,55,63.64,59,62.71,63.46,19,0,0
 diamond,2010,scored,full annual report,af_ng-diamon-2010-ar-00_mix,"Diamond Bank Plc Annual Report and Accounts 2010 (129 pp, af_ng-diamon-2010-ar-00), full annual report with governance report and external consultant board appraisal (p25), but no CSR/sustainability section. Mostly text layer.",52,36,0,,69.23,20,95.00,77.14,0,"PROXY: KBGDI items in CGDI topic areas (board, risk, audit, remuneration, stakeholder engagement, related party/conflicts). NOT the thesis CGDI.",75.0,100.0,77.78,40.0,40.0,66.67,100.0,50.0,100.0,50.0,41,75.61,77.50,78.57,66.67,71.43,16,93.75,55,69.09,59,69.49,69.23,7,0,0
 diamond,2011,scored,full annual report,af_ng-diamon-2011-ar-00_ocr,"Diamond Bank Plc Annual Report and Accounts 2011 (156 pp, af_ng-diamon-2011-ar-00), full annual report with governance report and KPMG Advisory board appraisal (p63), but no CSR/sustainability section. All pages are images; OCR-read at 110 dpi (text quotes reflect OCR).",52,37,0,,71.15,21,90.48,80.0,0,"PROXY: KBGDI items in CGDI topic areas (board, risk, audit, remuneration, stakeholder engagement, related party/conflicts). NOT the thesis CGDI.",50.0,100.0,88.89,40.0,60.0,66.67,100.0,50.0,100.0,50.0,41,75.61,77.50,78.57,83.33,57.14,17,88.24,55,69.09,59,69.49,71.15,10,0,0
 diamond,2012,scored,full annual report,af_ng-diamon-2012-ar-00_mix,"Diamond Bank Plc Annual Report & Accounts 2012 (293 pp, af_ng-diamon-2012-ar-00), full annual report with a sustainability report (Delivering Sustainable Wealth), governance report and KPMG Advisory board appraisal (p74). Mostly text layer; image pages (e.g. attendance table p61) OCR-read at 110 dpi.",52,40,0,,76.92,29,89.66,82.86,0,"PROXY: KBGDI items in CGDI topic areas (board, risk, audit, remuneration, stakeholder engagement, related party/conflicts). NOT the thesis CGDI.",25.0,100.0,88.89,60.0,60.0,83.33,100.0,100.0,100.0,50.0,41,82.93,85.00,85.71,66.67,85.71,20,85.00,55,78.18,59,77.97,76.92,8,2,2764829
@@ -197,3 +197,39 @@ diamond,2023,blank_no_report,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 diamond,2024,blank_no_report,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 diamond,2025,blank_no_report,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 diamond,2026,blank_2026_interim_only,interim,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ecobankng,2009,scored,full annual report,af_ng-eti-2009-ar-00,"Ecobank Nigeria Ltd FY2009 report (44 pp, af_ng-eti-2009-ar-00). Machine-assisted first pass (regex engine calibrated on 157 hand-coded first-wave bank-years) with manual checks on BSI-10, BSI-11 and FIN-06; unverified cells flagged.",52,32,0,,61.54,20,80.00,65.71,0,,50.0,100.0,77.78,40.0,20.0,50.0,100.0,50.0,66.67,50.0,41,63.41,65.00,67.86,50.00,57.14,16,75.00,55,60.00,59,61.02,61.54,17,0,0
+ecobankng,2010,scored,full annual report,af_ng-eti-2010-ar-00,"Ecobank Nigeria Ltd FY2010 report (112 pp, af_ng-eti-2010-ar-00). Machine-assisted first pass (regex engine calibrated on 157 hand-coded first-wave bank-years) with manual checks on BSI-10, BSI-11 and FIN-06; unverified cells flagged.",52,33,0,,63.46,20,80.00,68.57,0,,75.0,100.0,55.56,40.0,40.0,66.67,50.0,50.0,66.67,83.33,41,68.29,70.00,71.43,50.00,71.43,16,81.25,55,65.45,59,64.41,63.46,17,0,0
+ecobankng,2011,scored,full annual report,af_ng-eti-2011-ar-00,"Ecobank Nigeria Ltd FY2011 report (102 pp, af_ng-eti-2011-ar-00). Machine-assisted first pass (regex engine calibrated on 157 hand-coded first-wave bank-years) with manual checks on BSI-10, BSI-11 and FIN-06; unverified cells flagged.",52,34,0,,65.38,21,76.19,68.57,0,,50.0,100.0,66.67,60.0,40.0,66.67,75.0,50.0,66.67,66.67,41,65.85,67.50,75.00,33.33,57.14,17,76.47,55,63.64,59,64.41,65.38,19,2,6000000
+ecobankng,2012,blank_no_report,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ecobankng,2013,blank_no_report,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ecobankng,2014,blank_no_report,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ecobankng,2015,blank_no_report,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ecobankng,2016,blank_no_report,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ecobankng,2017,blank_no_report,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ecobankng,2018,blank_no_report,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ecobankng,2019,blank_no_report,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ecobankng,2020,blank_no_report,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ecobankng,2021,blank_no_report,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ecobankng,2022,blank_no_report,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ecobankng,2023,blank_no_report,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ecobankng,2024,blank_no_report,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ecobankng,2025,blank_no_report,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ecobankng,2026,blank_no_report,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+skye,2009,partial,partial,,"Skye Bank Plc FY2009: financial statements only (no governance report) (10 pp, af_ng-skyeba-2009-ar-00). No governance content to score. OCR-read where pages are images (text quotes may reflect OCR).",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+skye,2010,partial,partial,,"Skye Bank Plc FY2010: financial statements only (no governance report) (67 pp, af_ng-skyeba-2010-ar-00). No governance content to score. OCR-read where pages are images (text quotes may reflect OCR).",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+skye,2011,scored,full annual report,af_ng-skyeba-2011-ar-00,"Skye Bank Plc FY2011 report (220 pp, af_ng-skyeba-2011-ar-00). Machine-assisted first pass (regex engine calibrated on 157 hand-coded first-wave bank-years) with manual checks on BSI-10, BSI-11 and FIN-06; unverified cells flagged. OCR-read where pages are images (text quotes may reflect OCR).",52,34,0,,65.38,21,85.71,74.29,0,,75.0,100.0,77.78,60.0,60.0,50.0,75.0,75.0,0.0,50.0,41,73.17,75.00,71.43,83.33,71.43,17,82.35,55,67.27,59,66.10,65.38,19,0,0
+skye,2012,partial,partial,,"Skye Bank Plc FY2012: financial statements only (no governance report) (150 pp, af_ng-skyeba-2012-ar-00). No governance content to score.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+skye,2013,partial,partial,,"Skye Bank Plc FY2013: abridged audited statements only (1 pp, af_ng-skyeba-2013-ab-00). No governance content to score.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+skye,2014,scored,full annual report,af_ng-skyeba-2014-ar-00,"Skye Bank Plc FY2014 report (267 pp, af_ng-skyeba-2014-ar-00). Machine-assisted first pass (regex engine calibrated on 157 hand-coded first-wave bank-years) with manual checks on BSI-10, BSI-11 and FIN-06; unverified cells flagged. OCR-read where pages are images (text quotes may reflect OCR).",52,39,0,,75.00,42,78.57,82.86,0,,75.0,100.0,100.0,100.0,40.0,33.33,75.0,100.0,66.67,50.0,41,85.37,87.50,89.29,66.67,85.71,33,84.85,55,81.82,59,76.27,75.00,21,6,330000000
+skye,2015,partial,partial,,"Skye Bank Plc FY2015: financial statements only (no governance report) (140 pp, af_ng-skyeba-2015-ar-00). No governance content to score.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+skye,2016,blank_no_report,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+skye,2017,blank_no_report,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+skye,2018,blank_no_report,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+skye,2019,blank_no_report,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+skye,2020,blank_no_report,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+skye,2021,blank_no_report,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+skye,2022,blank_no_report,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+skye,2023,blank_no_report,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+skye,2024,blank_no_report,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+skye,2025,blank_no_report,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+skye,2026,blank_no_report,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

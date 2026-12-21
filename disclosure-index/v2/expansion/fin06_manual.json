@@ -1,0 +1,254 @@
+{
+ "diamond|2009": {
+  "count": 0,
+  "amount": 0,
+  "flag": 0,
+  "note": "audit report: bank has not contravened BOFIA 1991"
+ },
+ "ecobankng|2009": {
+  "count": 0,
+  "amount": 0,
+  "flag": 0,
+  "note": "no contravention"
+ },
+ "ecobankng|2010": {
+  "count": 0,
+  "amount": 0,
+  "flag": 0,
+  "note": "no contravention"
+ },
+ "ecobankng|2011": {
+  "count": 2,
+  "amount": 6000000,
+  "flag": 0,
+  "note": "two penalties N2m + N4m"
+ },
+ "jaiz|2016": {
+  "count": 8,
+  "amount": 22175000,
+  "flag": 0,
+  "note": "note table N000; 8 non-zero 2016 lines, total 22,175"
+ },
+ "jaiz|2017": {
+  "count": 6,
+  "amount": 8050000,
+  "flag": 0,
+  "note": "table: 6 events (Numbers column), total 8,050 N000"
+ },
+ "jaiz|2018": {
+  "count": 0,
+  "amount": 0,
+  "flag": 0,
+  "note": "did not contravene"
+ },
+ "jaiz|2019": {
+  "count": 2,
+  "amount": 34000000,
+  "flag": 0,
+  "note": "2 lines 2,000+32,000 N000"
+ },
+ "jaiz|2020": {
+  "count": 0,
+  "amount": 0,
+  "flag": 0,
+  "note": "did not contravene"
+ },
+ "jaiz|2021": {
+  "count": 0,
+  "amount": 0,
+  "flag": 0,
+  "note": "did not pay penalties"
+ },
+ "jaiz|2022": {
+  "count": 2,
+  "amount": 11250000,
+  "flag": 0,
+  "note": "CBN 6.25m + SEC 5m"
+ },
+ "jaiz|2023": {
+  "count": 3,
+  "amount": 3725000,
+  "flag": 0,
+  "note": "NGX 0.6m + SEC 1.125m + CBN 2m"
+ },
+ "jaiz|2024": {
+  "count": 7,
+  "amount": 45000000,
+  "flag": 0,
+  "note": "7 CBN items"
+ },
+ "jaiz|2025": {
+  "count": 9,
+  "amount": 530900000,
+  "flag": 0,
+  "note": "7 CBN items + 2 NGX; 530.9m"
+ },
+ "skye|2011": {
+  "count": 0,
+  "amount": 0,
+  "flag": 0,
+  "note": "did not contravene BOFIA"
+ },
+ "skye|2014": {
+  "count": 6,
+  "amount": 330000000,
+  "flag": 0,
+  "note": "N millions: 5x2 + 320; table in note 17.1"
+ },
+ "unity|2009": {
+  "count": null,
+  "amount": null,
+  "flag": 1,
+  "note": "contravened BOFIA; note 39 detail not in extracted text -> count/amount blank"
+ },
+ "unity|2010": {
+  "count": 0,
+  "amount": 0,
+  "flag": 0,
+  "note": "did not contravene"
+ },
+ "unity|2011": {
+  "count": 0,
+  "amount": 0,
+  "flag": 1,
+  "note": "OCR garbled: reads as did not contravene BOFIA; flagged"
+ },
+ "unity|2012": {
+  "count": 4,
+  "amount": 8513000,
+  "flag": 0,
+  "note": "note 54"
+ },
+ "unity|2013": {
+  "count": 6,
+  "amount": 24799000,
+  "flag": 0,
+  "note": "note 48"
+ },
+ "unity|2014": {
+  "count": 4,
+  "amount": 7250000,
+  "flag": 0,
+  "note": "note 49"
+ },
+ "unity|2016": {
+  "count": 3,
+  "amount": 20075000,
+  "flag": 0,
+  "note": "note 52"
+ },
+ "unity|2017": {
+  "count": 7,
+  "amount": 18588000,
+  "flag": 0,
+  "note": "note 52"
+ },
+ "unity|2018": {
+  "count": 2,
+  "amount": 7000000,
+  "flag": 0,
+  "note": "2018 col per 2019 comparatives (5,000+2,000)"
+ },
+ "unity|2019": {
+  "count": 4,
+  "amount": 18000000,
+  "flag": 0,
+  "note": "note 39"
+ },
+ "unity|2020": {
+  "count": 3,
+  "amount": 35000000,
+  "flag": 0,
+  "note": "note 38"
+ },
+ "unity|2021": {
+  "count": 4,
+  "amount": 17000000,
+  "flag": 0,
+  "note": "note 38"
+ },
+ "unity|2022": {
+  "count": 0,
+  "amount": 0,
+  "flag": 0,
+  "note": "note lists no 2022 penalties"
+ },
+ "unity|2023": {
+  "count": 2,
+  "amount": 9000000,
+  "flag": 0,
+  "note": "note 38"
+ },
+ "wema|2012": {
+  "count": 3,
+  "amount": 12566000,
+  "flag": 0,
+  "note": ""
+ },
+ "wema|2015": {
+  "count": 3,
+  "amount": 8087000,
+  "flag": 0,
+  "note": ""
+ },
+ "wema|2016": {
+  "count": 3,
+  "amount": 32050000,
+  "flag": 0,
+  "note": ""
+ },
+ "wema|2017": {
+  "count": 3,
+  "amount": 11000000,
+  "flag": 0,
+  "note": ""
+ },
+ "wema|2018": {
+  "count": 4,
+  "amount": 8800000,
+  "flag": 0,
+  "note": ""
+ },
+ "wema|2019": {
+  "count": 1,
+  "amount": 2000000,
+  "flag": 0,
+  "note": ""
+ },
+ "wema|2020": {
+  "count": 4,
+  "amount": 23400000,
+  "flag": 0,
+  "note": ""
+ },
+ "wema|2021": {
+  "count": 4,
+  "amount": 124000000,
+  "flag": 0,
+  "note": ""
+ },
+ "wema|2022": {
+  "count": 1,
+  "amount": 2000000,
+  "flag": 0,
+  "note": ""
+ },
+ "wema|2023": {
+  "count": 7,
+  "amount": 61350000,
+  "flag": 0,
+  "note": ""
+ },
+ "wema|2024": {
+  "count": 1,
+  "amount": 2000000,
+  "flag": 0,
+  "note": ""
+ },
+ "wema|2025": {
+  "count": 1,
+  "amount": 32000000,
+  "flag": 0,
+  "note": ""
+ }
+}

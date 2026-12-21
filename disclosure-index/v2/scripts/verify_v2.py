@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""KBGDI v2 final verification (Stage 3). Run from anywhere: python3 verify_v2.py"""
+"""KBGDI v2 final verification (Stage 4: counts are derived from the summary, not hard-coded). Run: python3 verify_v2.py"""
 import csv,sys,collections
-GOV='/workspace/kurohana-data-repo/panel/governance'
+import os
+GOV=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','..','panel','governance')
 L=list(csv.DictReader(open(GOV+'/kbgdi_items_long.csv',newline='')))
 S=list(csv.DictReader(open(GOV+'/kbgdi_bank_year_summary.csv',newline='')))
 NEW={'BSI-10','BSI-11','BSI-12','BSI-13','BCM-07','RSK-07','AUD-05'}
@@ -12,9 +13,12 @@ def chk(name,cond,detail=''):
 scored_keys={(s['bank'],s['year']) for s in S if s['status']=='scored'}
 rows=[r for r in L if (r['bank'],r['year']) in scored_keys]
 sc=[r for r in rows if r['score']!='']
-chk('157 scored bank-years',len(scored_keys)==157,len(scored_keys))
-chk('total long rows = 198 x 59',len(L)==198*59,len(L))
-chk('scored rows = 157 x 59 = 9263',len(sc)==157*59 and len(rows)==9263,(len(sc),len(rows)))
+NS=len(scored_keys)
+chk('summary has one row per (bank,year), no duplicates',len({(x['bank'],x['year']) for x in S})==len(S),len(S))
+chk('statuses are clean',all(x['status'] in ('scored','partial','blank_no_report','blank_2026_interim_only') for x in S),collections.Counter(x['status'] for x in S))
+chk('scored bank-years',NS>=157,NS)
+chk('total long rows = summary rows x 59',len(L)==len(S)*59,len(L))
+chk('scored rows = scored bank-years x 59',len(sc)==NS*59 and len(rows)==NS*59,(len(sc),len(rows)))
 chk('zero unclear / non 0-1 scores',all(r['score'] in ('0','1') for r in sc),collections.Counter(r['score'] for r in sc))
 chk('ambiguity_flag in {0,1} on every scored row',all(r['ambiguity_flag'] in ('0','1') for r in sc))
 keys=collections.Counter((r['bank'],r['year'],r['item']) for r in L)
@@ -51,5 +55,6 @@ for s in S:
 chk('summary scores recompute exactly from long rows',not bad,bad[:5])
 core_n=collections.Counter((r['bank'],r['year']) for r in L if r['in_core41']=='1')
 chk('Core 41 = 28 D + 6 P + 7 C; Broader 55',all(v==41 for v in core_n.values()) and collections.Counter(r['pillar'] for r in L if r['bank']=='zenith' and r['year']=='2015' and r['in_core41']=='1')=={'Disclosure':28,'Practice':6,'Compliance':7} and sum(1 for r in L if r['bank']=='zenith' and r['year']=='2015' and r['in_broader55']=='1')==55)
-chk('doc_type preserved',all(s['doc_type'] in ('full annual report','financial-statements pack','interim','partial','') for s in S) and sum(1 for s in S if s['doc_type']=='full annual report')==144)
+chk('scored and partial/blank rows carry the right doc_type',all((x['doc_type']=='partial')==(x['status']=='partial') for x in S))
+chk('doc_type preserved',all(s['doc_type'] in ('full annual report','financial-statements pack','interim','partial','') for s in S) and sum(1 for s in S if s['doc_type']=='full annual report')+sum(1 for s in S if s['doc_type']=='financial-statements pack')==NS and sum(1 for s in S if s['doc_type']=='financial-statements pack')==13)
 print('ALL CHECKS PASSED' if ok else 'SOME CHECKS FAILED'); sys.exit(0 if ok else 1)
