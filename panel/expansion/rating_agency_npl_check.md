@@ -7,7 +7,7 @@ Run date: 21 Dec 2026 (Europe/London). Panel read: `panel/verified_panel_2009_20
 | Item | Count |
 |---|---|
 | Blank `NPLR (%)` bank-years checked (2026 interim rows excluded: First, Unity, Jaiz) | **60** across 18 banks |
-| ...of which already have a candidate NPLR in Notes | 27 (list in section 2) |
+| ...of which already have a candidate NPLR in Notes | 21 (marked (c) in section 2) |
 | Blank bank-years with a bank-level rating-agency figure found | **3** (Zenith 2009, Zenith 2010, Union 2022) |
 | ...IFRS-compatible (IAS 39 impaired / IFRS 9 Stage 3) | **1** (Union 2022, GCR, Stage 3 7.4%) |
 | ...CBN-prudential or unspecified basis | **2** figures on a non-IFRS or unspecified basis (Zenith 2009, 2010), plus Union 2022's 4.0% "NPL ratio", which is the bank-reported prudential-type ratio |
@@ -96,7 +96,7 @@ These are the banks' own press releases. They are bank-reported ratios (probably
 
 1. **Add nothing new to `Data` yet.** No bank-year has two independent sources on the IFRS basis. The one IFRS-compatible agency figure (Union 2022 Stage 3 = 7.4%) already exists as a single-source candidate in Notes.
 2. **Union 2022:** the GCR figure independently matches the candidate (7.40% computed from the FY2022 report). Seun can choose to enter 7.40 in `Data` as "single source plus agency corroboration". That would be an exception to the "verified twice" rule, so it is his call. The NPLV (74.07) is already in Data. I would record the corroboration in Sources and Notes either way.
-3. **Zenith 2009 (6.4%) and 2010 (5.7%):** put in `Notes` / the future CBN-style robustness column only. The basis is unspecified and pre-IFRS, so they should not be mixed into the IFRS `Data` series. They do give useful numbers for the non-IFRS column and show Zenith's 2009-2010 ratios were on the bank-reported basis. Zenith's IFRS Stage 3 series cannot be started before 2013 without a Zenith report.
+3. **Zenith 2009 (6.4%) and 2010 (5.7%):** put in `Notes` / the future CBN-style robustness column only. The basis is unspecified and pre-IFRS, so they should not be mixed into the IFRS `Data` series. They do give useful numbers for the non-IFRS column and show Zenith's 2009-2010 ratios were on the bank-reported basis. Zenith's 2009-2012 years cannot be filled on the IFRS basis without a Zenith annual report for those years.
 4. **Union 2022 NPL 4.0%:** goes to the robustness column. It matches the bank's printed 4.02%.
 5. **Jaiz 2019:** GCR says Stage 3 NPF was NGN4.8bn, which supports the 4,814,509 Stage 3 table figure over the 4,894,746 used in the Notes candidate. If Seun wants Jaiz 2019, use 4.8145 / its Stage 3 gross financing instead. Needs a look at the denominator before entering.
 6. **Better use of the next round:** the remaining 2009-2013 gaps are mostly missing annual reports, not missing agency data. The lead list in section 6 (FCMB, First, Zenith press releases) points to filings and annual reports to fetch, which would give primary IFRS or NGAAP-basis figures. Rating agencies will not fill them.
