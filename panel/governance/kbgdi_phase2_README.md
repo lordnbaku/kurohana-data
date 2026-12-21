@@ -373,3 +373,42 @@ Decision (Isaiah, 21 Dec 2026): keep BSI-12 exactly as coded and add a sensitivi
 - New column in kbgdi_bank_year_summary.csv: core41_ex_bsi12_score = share of the 40 Core 41 items other than BSI-12 that score 1 (placed right after core41_score). Definition in disclosure-index/items.py: CORE40_EX_BSI12_CODES (also INDEX_SETS['core41_ex_bsi12']).
 - On the 157 first-wave bank-years: core41_score ranges 41.46-97.56, core41_ex_bsi12_score 42.50-100.00; the gap (core41 minus ex-BSI-12) is -2.44 to -1.04 points, mean -1.96.
 - All other columns are unchanged (checked: 0 changes to pre-existing columns). The summary is now rebuilt by disclosure-index/v2/scripts/rebuild_summary.py (reads kbgdi_items_long.csv).
+
+## KBGDI v2, Stage 4b (21 Dec 2026): expansion banks scored
+
+Scope: Diamond FY2009 plus 11 expansion banks (Wema, Unity, Jaiz, Skye, Ecobank Nigeria, Afribank, Bank PHB, Finbank, Intercontinental, Oceanic, Spring), 18 years each (FY2009-FY2026). The panel is now 22 banks x 18 years = 396 bank-year rows (23,364 long rows = 396 x 59).
+
+### Status of every expansion bank-year
+
+| Status | Count | Which |
+|---|---|---|
+| scored | 42 | Unity 14 (FY2009-14, FY2016-23), Wema 12 (FY2012, FY2015-25), Jaiz 10 (FY2016-25), Ecobank Nigeria 3 (FY2009-11), Skye 2 (FY2011, FY2014), Diamond 1 (FY2009) |
+| partial | 11 | Skye FY2009/10/12/13/15, Unity FY2015, Wema FY2013/14, Oceanic FY2009/10, Bank PHB FY2009: the file is financial statements or abridged accounts with no governance content, so the 52 legacy items are marked partial and the 7 new items are blank (same convention as Zenith FY2013) |
+| blank_no_report | 145 | No annual report exists or was found: Skye FY2016-18 (not found; licence revoked 2018) and later years, Wema FY2009-11, Unity FY2024-26 (not found; merged into ProvidusUnity 2026), Jaiz FY2009-15 (listed 2017; first report FY2016), Afribank, Finbank, Intercontinental, Spring (no annual report in either year; the 2010 NSE one-page interim announcements are not scored), Bank PHB FY2010+, Oceanic FY2011+, and every year after each bank's last report. Wema FY2026 is blank because no 2026 interim was collected |
+| blank_2026_interim_only | 1 | Jaiz FY2026 (9M, unaudited) |
+
+doc_type is preserved per row: 40 full annual reports and 2 financial-statements packs (Jaiz FY2020: 61 pp with committee reports but no corporate governance report; Wema FY2012: financial statements and directors report only). Packs score 0 by absence, as in the first wave.
+
+### Method (read before using these numbers)
+
+- First-wave bank-years (157) were hand-coded. The 42 expansion bank-years use a machine-assisted first pass: a regex engine (disclosure-index/v2/expansion/engine.py) calibrated on the 157 hand-coded bank-years (89.8% cell agreement; false positives concentrate in REM-02, REM-04 and AUD-02). Manual checks were done for FIN-06 (every note read by hand), BSI-10 and BSI-11 (statement or count read for each bank-year), BSI-12 (detector below) and the four excluded circular items (separate detectors: FIN-01, FIN-02, FIN-05, RSK-04).
+- Every machine-only cell with weak evidence carries ambiguity_flag = 1. Per expansion bank-year 15-21 of 59 cells are flagged (743 of 2,478 cells). A second coder should re-check flagged cells first. Only a small spot-check (about 15 cells) was done on unflagged cells; two defects found there were fixed (table-of-contents hits; a loose FIN-01 pattern).
+- Unity FY2011 is a poor scan (garbled OCR; BSI-10 and FIN-06 inferred and flagged); Unity FY2014 was OCR-read with ocrmypdf/tesseract.
+- Wema FY2012 uses the file labelled 2013 in the source set (it contains FY2012 statements). Wema FY2023 uses the corrected 240-page version, not the 191-page original.
+
+### Results
+
+- Core 41 on the 42 new bank-years: 34.15 to 95.12 (median 81.71). Core 41 ex-BSI-12: 35.00 to 97.50 (median 83.75). Broader 55: 30.91 to 92.73 (median 77.27). Full 59: 32.20 to 89.83. The low end is Jaiz FY2020 (34.15) and Wema FY2012 (39.02), both packs.
+- BSI-12: 14 hits in the expansion banks, all Unity (FY2009-14, FY2016-23): the report states the Chairman is separate from the MD/CEO and that there are no family ties within the Board. All other expansion bank-years are 0 (flag 1). The first-wave 0/157 is unchanged; the same detector finds no hit in the 157 first-wave bank-years. For these 14 years core41_ex_bsi12_score is lower than core41_score; elsewhere it is higher (mean gap on the new 42 = +1.11 points).
+- FIN-06 (disclosure binary): 42 of 42 bank-years disclose a contravention statement (score 1). penalty_count and penalty_amount_ngn are filled for 41; Unity FY2009 is blank (the note refers to note 39, which is not in the extracted text). 31 bank-years record at least one penalty and 10 record none. The 41 amounts total N1.476bn (largest: Jaiz FY2025 N530.9m, Skye FY2014 N330m, Wema FY2021 N124m). Count is the number of itemised penalties (Jaiz FY2017 uses the report's own events count of 6). Units: tables in N'000 or N million were scaled to full Naira.
+- First-wave rows are unchanged (verified against the stage 4a commit), apart from Diamond FY2009, which moves from not_yet_scored to scored.
+
+### Edge cases
+
+- Jaiz FY2020 BSI-10 is 0, flagged: the INED count is not in the extracted text (two INEDs stated in FY2019 and FY2021; 3 required from FY2020). Jaiz FY2021-24 are 0 (two INEDs stated).
+- Unity FY2018-FY2023 BSI-10 = 0 (only one independent director identified; the FY2018 report says another is needed); FY2019-23 flagged.
+- Wema FY2020-21 BSI-10 = 0 (2 INEDs, 3 required).
+- Skye FY2014 amounts are in N million (five penalties of N2m and one of N320m).
+- Unity FY2018 FIN-06 uses the FY2018 column of the FY2019 comparatives because the FY2018 note table was split across columns.
+- Ecobank Nigeria FY2009-11: ETI (the holding company) is excluded; these are the Nigerian standalone reports.
+- Scripts: disclosure-index/v2/expansion/ (engine.py, calibrate.py, docmap.py, scorable.py, stage4b_assemble.py, machine_first_pass.json, fin06_manual.json); verification: disclosure-index/v2/scripts/verify_v2.py (counts are now derived, not hard-coded); summary rebuild: rebuild_summary.py. Source page text is not committed.
