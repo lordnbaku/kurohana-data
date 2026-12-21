@@ -338,3 +338,90 @@ dict(id='ETH-05',cat='ETH',name='Customer complaints',
  acad='Bank-specific (CBN)',
  year=2011, pat=[r'customers?.{0,3} complaints?', r'complaints? (received|resolved)']),
 ]
+
+
+# =====================================================================================
+# KBGDI v2.0 (21 Dec 2026): 59-item clause-cited register. Everything above (ITEMS, CATS)
+# is the v1.0 definition and is unchanged; the 52 v1 item IDs are preserved in v2.
+# Source of truth for the v2 definitions: v2/kbgdi-v2-register.csv (copied unchanged from the
+# Thesis Corrections work; coding rules in v2/bright-line-rubric.md, summary in v2/kbgdi-v2-checklist.md).
+# =====================================================================================
+import csv as _csv
+import os as _os
+
+V2_DIR = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'v2')
+V2_REGISTER_CSV = _os.path.join(V2_DIR, 'kbgdi-v2-register.csv')
+V2_RUBRIC_MD = _os.path.join(V2_DIR, 'bright-line-rubric.md')
+V2_CHECKLIST_MD = _os.path.join(V2_DIR, 'kbgdi-v2-checklist.md')
+
+# Locked scoring conventions (Isaiah, 21 Dec 2026)
+SCORE_VALUES = (0, 1)            # binary only; no 0/1/2 depth scores; 'unclear' is retired
+AMBIGUITY_VALUES = (0, 1)        # 0 = clear call, 1 = borderline call under the bright-line rubric
+NEW_ITEMS = ['BSI-10', 'BSI-11', 'BSI-12', 'BSI-13', 'BCM-07', 'RSK-07', 'AUD-05']
+EXCLUDED_CIRCULAR = ['FIN-01', 'FIN-02', 'FIN-05', 'RSK-04']   # credit-quality / capital items: circular with the NPL and TCAR variables
+FIN06_PROXY_ITEM = 'FIN-06'
+# FIN-06 carries two extra non-scored fields (the COMID-style compliance proxy; CBN supervision metrics are not public)
+FIN06_FIELDS = ('penalty_count', 'penalty_amount_ngn')
+FIN06_RULES = {
+    'penalty_count': 'integer number of regulatory penalties / contraventions disclosed in the year; 0 if the report states there were none; blank if the report is silent',
+    'penalty_amount_ngn': 'total amount of the disclosed penalties in full Naira (NGN, not thousands or millions); 0 if none; blank if silent or no amount given',
+}
+
+
+def _b(x):
+    return str(x).strip().lower() == 'true'
+
+
+def load_v2_items(path=V2_REGISTER_CSV):
+    """Return the 59 v2 items as dicts (register columns plus the v1 fields for the 52 legacy items)."""
+    v1 = {d['id']: d for d in ITEMS}
+    out = []
+    with open(path, newline='', encoding='utf-8') as f:
+        for r in _csv.DictReader(f):
+            d = dict(r)
+            d['id'] = r['item_id']
+            d['cat'] = r['item_id'].split('-')[0]
+            d['pillar'] = r['primary_pillar']
+            d['in_core'] = _b(r['in_core_thesis_index'])
+            d['in_broader'] = _b(r['in_broader_disclosure'])
+            d['verified'] = r['clause_status'].strip().lower() == 'verified'
+            d['clause'] = r['primary_clause']
+            d['year_req'] = int(r['year_required']) if r['year_required'].strip().isdigit() else None
+            d['is_new'] = r['source_status'] == 'new_7'
+            d['excluded_circular'] = r['item_id'] in EXCLUDED_CIRCULAR
+            d['legacy'] = r['item_id'] in v1
+            if r['item_id'] in v1:
+                d['v1'] = v1[r['item_id']]
+            out.append(d)
+    return out
+
+
+V2_ITEMS = load_v2_items()
+V2_IDS = [d['id'] for d in V2_ITEMS]
+V2_BY_ID = {d['id']: d for d in V2_ITEMS}
+
+LEGACY_52 = [d['id'] for d in V2_ITEMS if d['legacy']]
+CORE_41 = [d['id'] for d in V2_ITEMS if d['in_core']]
+BROADER_55 = [d['id'] for d in V2_ITEMS if d['in_broader']]
+FULL_59 = list(V2_IDS)
+# Core index pillars: 28 Disclosure + 6 Practice + 7 Compliance
+CORE_PILLARS = {p: [d['id'] for d in V2_ITEMS if d['in_core'] and d['pillar'] == p] for p in ('Disclosure', 'Practice', 'Compliance')}
+# Items in the broader index but not the core (11 disclosure-only items + 2 practice + FIN-06 proxy ...)
+BROADER_ONLY = [i for i in BROADER_55 if i not in CORE_41]
+INDEX_SETS = {'core41': CORE_41, 'broader55': BROADER_55, 'full59': FULL_59, 'legacy52': LEGACY_52}
+
+
+def _validate_v2():
+    assert len(V2_ITEMS) == 59 and len(set(V2_IDS)) == 59, 'v2 register must have 59 unique items'
+    assert len(LEGACY_52) == 52 and set(LEGACY_52) == {d['id'] for d in ITEMS}, 'the 52 v1 IDs must be preserved unchanged'
+    assert sorted(i for i in V2_IDS if i not in LEGACY_52) == sorted(NEW_ITEMS), 'new items must be exactly the 7 gap items'
+    assert len(CORE_41) == 41 and len(BROADER_55) == 55
+    assert {p: len(v) for p, v in CORE_PILLARS.items()} == {'Disclosure': 28, 'Practice': 6, 'Compliance': 7}
+    assert not (set(EXCLUDED_CIRCULAR) & set(CORE_41)), 'circular items must be outside the core index'
+    assert set(EXCLUDED_CIRCULAR) == set(FULL_59) - set(BROADER_55), 'broader index = 59 minus the 4 circular items'
+    assert set(CORE_41) <= set(BROADER_55)
+    assert FIN06_PROXY_ITEM in BROADER_55 and FIN06_PROXY_ITEM not in CORE_41
+    assert sum(1 for d in V2_ITEMS if d['verified']) == 47 and sum(1 for d in V2_ITEMS if not d['verified']) == 12
+
+
+_validate_v2()
