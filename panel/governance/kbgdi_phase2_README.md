@@ -273,3 +273,53 @@ FCMB finished (16 Dec 2026, about 01:45 London). Scored FY2013-FY2025.
 - FY2010 scored on the Diamond Bank Plc Annual Report and Accounts 2010 (129 pp, af_ng-diamon-2010-ar-00), the full annual report with governance report and KPMG board appraisal (p25), but no CSR/sustainability section. Mostly text layer. 36 ones, 0 unclear. Zeros as FY2011, except AUD-01 = 1 (auditors' remuneration shown, p76), plus BSI-06 (no board gender analysis) and ETH-05 (no customer complaints disclosure).
 - Diamond FY2009 not yet scored.
 
+
+
+## KBGDI v2 migration, Stage 2 (21 Dec 2026): all 161 `unclear` cells resolved
+Decisions locked by Isaiah on 21 Dec 2026 (Thesis Corrections handoff): binary 0/1 scoring; bright-line rules in `disclosure-index/v2/bright-line-rubric.md`; `unclear` retired in favour of 0/1 plus a separate `ambiguity_flag`.
+
+### What changed in the files
+- `kbgdi_items_long.csv` has new columns: `pillar`, `in_core41`, `in_broader55`, `ambiguity_flag` (0 = clear call, 1 = borderline call under the rubric; blank on blank/partial rows), `orig_score_v1` (the v1 score, incl. `unclear`), `v2_change` (e.g. `unclear->1`, `recode:1->0`) and the placeholders `penalty_count`/`penalty_amount_ngn` (filled in Stage 3 for FIN-06). The v1 note is kept at the end of every changed cell's note, after the v2 reasoning ("v2: ... [v1 note: ...]"). Changed cells carry coder `Hoppi (v2 recode 2026-12-21)`.
+- `kbgdi_bank_year_summary.csv`: `items_unclear`, `unclear_items` and `proxy_items_unclear` are now 0/blank; KBGDI_T, KBGDI_C, the proxy and category indices were recomputed (same formulas as v1; check: the v1 formulas reproduce the v1 summary exactly). Stage 3 adds the v2 index columns.
+- The v1 files are kept unchanged in `archive_v1/`. Scripts: `disclosure-index/v2/scripts/`.
+
+### How the 161 unclear cells resolved
+| Item | unclear cells | -> 1 | -> 0 | ambiguity_flag = 1 |
+|---|---|---|---|---|
+| BSI-09 | 40 | 31 | 9 | 37 |
+| BCM-06 | 26 | 0 | 26 | 15 |
+| RPT-01 | 25 | 1 | 24 | 16 |
+| ESG-04 | 15 | 0 | 15 | 15 |
+| ETH-03 | 14 | 0 | 14 | 5 |
+| BCM-04 | 6 | 0 | 6 | 6 |
+| ESG-01 | 5 | 3 | 2 | 5 |
+| RSK-06 | 5 | 0 | 5 | 5 |
+| ETH-01 | 5 | 0 | 5 | 3 |
+| OWN-02 | 3 | 0 | 3 | 3 |
+| OWN-01 | 3 | 0 | 3 | 3 |
+| ESG-02 | 2 | 0 | 2 | 2 |
+| RSK-05 | 2 | 1 | 1 | 2 |
+| AUD-02 | 2 | 0 | 2 | 0 |
+| BCM-05 | 2 | 0 | 2 | 2 |
+| REM-04 | 1 | 0 | 1 | 1 |
+| AUD-03 | 1 | 0 | 1 | 1 |
+| FIN-04 | 1 | 0 | 1 | 1 |
+| BSI-03 | 1 | 0 | 1 | 1 |
+| RPT-03 | 1 | 0 | 1 | 1 |
+| BSI-06 | 1 | 1 | 0 | 1 |
+| **Total** | **161** | **37** | **124** | **125** |
+
+Cells are checked against the item's binary rule in the register; where the text was not already in the stored evidence, the PDF page text (`gov_p2/pages`) was re-searched. Global rule from the rubric: a 1 needs positive evidence meeting the binary rule; silence or a passing mention is 0. ambiguity_flag = 1 is used where a reasonable coder could go the other way (qualified wording such as "largely/substantially complied", partial evidence, a subsidiary-only table); it is 0 where the rubric itself gives the answer for that pattern (Zenith arm's-length-only = 0, "ensures compliance" is flagged because it was borderline, structure-only evaluator = 0, named-only committee = 0, staff-only code of conduct = 0).
+
+### Rubric applied beyond `unclear`: 7 existing cells recoded (v2_change = recode)
+- BSI-04 (rubric: only directors in office at year end need a date; the stricter "including retirees" rule retired): Access FY2017, Fidelity FY2020, Fidelity FY2021, Stanbic FY2024 0 -> 1 (every serving director dated; only directors who left in the year lack a date), flag 1. Access FY2016 stays 0 (a director in office at year end, Nwosu, has no date); First FY2013-FY2021 stay 0 (Hassan-Odukale / Adeduntan in office, no date).
+- RPT-01 (rubric: an NGX general mandate counts only with stated conditions): Stanbic FY2019, Stanbic FY2021, UBA FY2025 1 -> 0 (notice gives only the nature of transactions, no abstention paragraph), flag 1. Other mandate-based 1s were checked and keep 1 because the same report carries an abstention paragraph (Zenith FY2025, GTCO FY2022/2024/2025 and the newly resolved FY2023, Access FY2022-2025, UBA FY2023, Stanbic FY2020/2023/2025; Stanbic FY2020 also reproduces the general mandate circular).
+- Existing 0/1 cells whose v1 notes say "borderline", "for review", "weak" or "ambiguous" now carry ambiguity_flag = 1; all other existing 0/1 cells carry 0. This is a note-based flag, not a re-read.
+
+### Edge cases to review
+- Access FY2024 BSI-09: the visible EY statement covers board-evaluation provisions only (0, flag 1), but the page also carries overlaid FY2018 text "largely complied ... CCG 2014". The rubric expected 1 for this cell; flip it if you read the overlay as part of the report.
+- Fidelity RPT-01 (all 14 years 0, flag 1): the Board Credit Committee terms of reference say it recommends "any Director, Shareholder and Insider-Related credits" for full Board approval. Read literally that meets rubric (a) for credits, but the same wording sits in other banks' credit committee terms and those RPT-01 cells are 0 too, so it was not counted. If Isaiah wants it counted, RPT-01 needs a panel-wide re-run.
+- BSI-09 for Sterling FY2016-FY2021 and FY2023 is 1 on "The Bank complies with the relevant provisions of ..." (flag 1); FY2022/FY2024/FY2025 "ensures compliance" is 0 (flag 1).
+- UBA FY2009-FY2011 ESG-01 = 1 on a CSR report (same basis as Diamond CSR sections); NSBP did not exist until 2012.
+- Existing BSI-09 = 1 cells for Diamond FY2010, FY2017, FY2018 rest on "managed in compliance with ... Codes" / "ensures compliance" wording and were not re-coded; they are flagged 1.
+- Existing non-unclear cells for the other three borderline items were not re-read panel-wide (only the cells listed above).
