@@ -406,7 +406,7 @@ BROADER_55 = [d['id'] for d in V2_ITEMS if d['in_broader']]
 FULL_59 = list(V2_IDS)
 # Core index pillars: 28 Disclosure + 6 Practice + 7 Compliance
 CORE_PILLARS = {p: [d['id'] for d in V2_ITEMS if d['in_core'] and d['pillar'] == p] for p in ('Disclosure', 'Practice', 'Compliance')}
-# Items in the broader index but not the core (11 disclosure-only items + 2 practice + FIN-06 proxy ...)
+# Items in the broader index but not the core (14: OWN-01/02/03, RSK-05, FIN-03/04/06, ESG-01..04, ETH-01/02/04)
 BROADER_ONLY = [i for i in BROADER_55 if i not in CORE_41]
 INDEX_SETS = {'core41': CORE_41, 'broader55': BROADER_55, 'full59': FULL_59, 'legacy52': LEGACY_52}
 
