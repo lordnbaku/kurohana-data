@@ -8,6 +8,9 @@ def norm(t): return re.sub(r'\s+',' ',t)
 class Doc:
     def __init__(s,pages,fy):
         s.pg=[norm(p) for p in pages]; s.fy=fy; s.n=len(s.pg)
+        for i in range(min(12,s.n)):
+            t=s.pg[i]
+            if len(re.findall(r'[A-Za-z\)] \d{1,3} (?=[A-Z•Ÿ])',t))>=10 and re.search(r'contents',t,re.I): s.pg[i]=''
         s.low=[p.lower() for p in s.pg]
     def find(s,pat,flags=I,rng=None,maxn=200):
         r=re.compile(pat,flags); out=[]

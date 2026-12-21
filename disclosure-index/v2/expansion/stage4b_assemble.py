@@ -64,13 +64,22 @@ def first(pgs,pat,after=None,win=170):
 def circular(k):
     bank,fy=k; pgs=pagesof(k); out={}
     # FIN-01
-    best=None
+    best=None; weak=None
     for i,t in enumerate(pgs):
-        for m in re.finditer(r'(non[- ]?performing (loans|financing|credit)|NPL|impaired loans|loans? (that are )?past due|stage 3)',t,re.I):
+        for m in re.finditer(r'(non[- ]?performing (loans|financing|credit|assets)|\bNPLs?\b|stage 3|impaired (loans|financing)|loans? (that are )?past due)',t,re.I):
+            pre=t[max(0,m.start()-30):m.start()]
+            if re.search(r'interest|income|provision|charge',pre,re.I): continue
             seg=t[m.start():m.start()+200]
-            if re.search(r'\d{1,3}(,\d{3})+|\d+(\.\d+)?\s?%',seg): best=(i+1,'… '+t[max(0,m.start()-30):m.start()+150]); break
+            if not (re.search(r'\d{1,3}(,\d{3})+|\d+(\.\d+)?\s?%',seg)): continue
+            strong=re.match(r'non|NPL|stage',m.group(0),re.I)
+            hit=(i+1,'… '+t[max(0,m.start()-30):m.start()+150])
+            if strong:
+                if best is None: best=hit
+            elif weak is None: weak=hit
         if best: break
-    out['FIN-01']=(1,0,best[0],best[1],'') if best else (0,1,None,'','no loan-quality figures located (searched non-performing, impaired, past due); flagged')
+    if best: out['FIN-01']=(1,0,best[0],best[1],'')
+    elif weak: out['FIN-01']=(1,1,weak[0],weak[1],'only impaired / past-due loan figures located (no explicit NPL ratio); flagged')
+    else: out['FIN-01']=(0,1,None,'','no loan-quality figures located (searched non-performing, impaired, past due); flagged')
     best=None
     for i,t in enumerate(pgs):
         for m in re.finditer(r'concentration',t,re.I):
@@ -94,6 +103,22 @@ def circular(k):
         out['RSK-04']=(1,0 if tier else 1,best[0],best[1],'' if tier else 'ratio found; components of regulatory capital not clearly shown; flagged')
     else: out['RSK-04']=(0,1,None,'','no capital adequacy ratio located; flagged')
     return out
+
+def bsi12(k):
+    pgs=pagesof(k); A=B=None
+    pa=r'no family ties|no (family )?relationship|(is|are) not related|not (a )?relative|nofamilyties'
+    pb=r'(separate|distinct|seperate|different)[^.]{0,100}(managing director|MD|chief executive|CEO)|does not participate in (running|the daily|daily)|separation of (the )?(roles|functions|offices)|distinctandsep|doesnotparticipate'
+    for i,t in enumerate(pgs):
+        for form in (t, t.replace(' ','').lower()):
+            ma=re.search(pa,form,re.I)
+            if ma and re.search(r'chairman|board|directors?|hairman',form[max(0,ma.start()-400):ma.end()+300],re.I) and not re.search(r'insider|loans?|credit facilit',form[max(0,ma.start()-80):ma.end()+80],re.I):
+                if A is None: A=(i+1,form[max(0,ma.start()-250):ma.end()+120])
+            mb=re.search(pb,form,re.I)
+            if mb and re.search(r'chairman|hairman',form[max(0,mb.start()-300):mb.end()+300],re.I):
+                if B is None: B=(i+1,form[max(0,mb.start()-120):mb.end()+100])
+    if A and B and abs(A[0]-B[0])<=3:
+        return 1,0,A[0],'… '+A[1][-330:].strip(),'Chairman/MD separation (p%d) and no-family-ties statement (p%d) both found'%(B[0],A[0])
+    return 0,1,None,'','Chairman/MD separation %s; no family/relations statement %s; rubric needs both -> 0, flagged'%('found' if B else 'not found','found' if A else 'not found')
 # templates
 L0=list(csv.DictReader(open(GOV+'/kbgdi_items_long.csv',newline='')))
 cols=list(L0[0].keys())
@@ -125,6 +150,7 @@ def doc_info(k):
     ocr=''
     if i and i[9] and str(i[9]).lower().startswith(('yes','partly')): ocr=' OCR-read where pages are images (text quotes may reflect OCR).'
     return n,len(pg),ocr
+PACKS={('jaiz',2020):'61-pp Annual Report and Accounts with committee reports but no corporate governance report',('wema',2012):'financial statements and directors report only; no corporate governance report'}
 def doc_flag(k,st):
     bank,y=k; n,np_,ocr=doc_info(k)
     nm=NAMES[bank]
@@ -133,6 +159,7 @@ def doc_flag(k,st):
     if k==('wema',2023): extra=' (corrected re-filed version, 240 pp, used rather than the 191-pp original)'
     if k==('unity',2014): extra=' (scanned; OCR run with ocrmypdf/tesseract)'
     if k==('unity',2011): extra=' (scanned, poor OCR; governance text partly garbled)'
+    if k in PACKS: return '%s FY%d: %s (%d pp, %s). Scored as a financial-statements pack: governance items absent from the document score 0 by absence (flagged where machine-only).%s'%(nm,y,PACKS[k],np_,n,ocr)
     if st=='partial': return '%s FY%d: %s (%d pp, %s). No governance content to score.%s'%(nm,y,PARTIAL_WHY[k],np_,n,ocr)
     return '%s FY%d report (%d pp, %s)%s. Machine-assisted first pass (regex engine calibrated on 157 hand-coded first-wave bank-years) with manual checks on BSI-10, BSI-11 and FIN-06; unverified cells flagged.%s'%(nm,y,np_,n,extra,ocr)
 def mk(bank,y,item,doc,**kw):
@@ -148,6 +175,7 @@ def build(bank,y):
             if it in circ: sc,fl,pg,qt,nt=circ[it]
             else:
                 d=m[it]; sc,fl,pg,qt,nt=d['score'],d['flag'],d['page'],d['quote'],d['note']
+            if it=='BSI-12': sc,fl,pg,qt,nt=bsi12(k)
             if it=='BSI-10' and k in O10: sc,fl,nt=O10[k][0],O10[k][1],O10[k][2]+' [min in force: %d]'%(3 if y>=2020 else 2); pg=None
             if it=='BSI-11' and k in O11: sc,fl,nt=O11[k][0],O11[k][1],O11[k][2]+' [range %s]'%('7-15' if y>=2023 else '5-20'); pg=None
             kw=dict(score=str(int(sc)),ambiguity_flag=str(int(fl)),pdf_page='' if pg in (None,'') else str(pg),quote=(qt or '')[:400],note=nt or '',coder=CODER,v2_change='new_item' if new else '')
@@ -176,7 +204,7 @@ scorable.SCORED_SET=set(scorable.SCORED)
 def srow(bank,y,st):
     r={c:'' for c in scols}; r.update(bank=bank,year=str(y),status=st)
     if st=='scored':
-        r['doc_type']='full annual report'; r['document']=docmap.P[(bank,y)]; r['doc_flag']=doc_flag((bank,y),st)
+        r['doc_type']='financial-statements pack' if (bank,y) in PACKS else 'full annual report'; r['document']=docmap.P[(bank,y)]; r['doc_flag']=doc_flag((bank,y),st)
     elif st=='partial':
         r['doc_type']='partial'; r['document']=''; r['doc_flag']=doc_flag((bank,y),st)
     elif st=='blank_2026_interim_only': r['doc_type']='interim'

@@ -2,7 +2,7 @@ import csv,json,sys,collections,os
 sys.path.insert(0,'/workspace/kbgdi-v2-expansion')
 import importlib,engine; importlib.reload(engine)
 G='/workspace/kurohana-data-repo/panel/governance/'
-S=[s for s in csv.DictReader(open(G+'kbgdi_bank_year_summary.csv')) if s['status']=='scored']
+S=[s for s in csv.DictReader(open(G+'kbgdi_bank_year_summary.csv')) if s['status']=='scored' and s['bank'] not in ('wema','unity','jaiz','skye','ecobankng','afribank','bankphb','finbank','intercontinental','oceanic','spring') and not (s['bank']=='diamond' and s['year']=='2009')]
 L={}
 for r in csv.DictReader(open(G+'kbgdi_items_long.csv')): L[(r['bank'],r['year'],r['item'])]=r
 PG='/workspace/kurohana-data/gov_p2/pages/'
