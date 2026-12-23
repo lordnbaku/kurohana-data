@@ -81,8 +81,8 @@ Pass/fail tests against statutory or CBN requirements, plus FIN-06 as a labelled
 | ID | Item | Binary rule (1 if...) | Required from FY | Core | Clause (status) |
 |---|---|---|---|---|---|
 | FIN-06 | Regulatory contraventions and penalties | 1 if the report discloses regulatory contraventions and penalties or states there were none (disclosure binary). The compliance proxy is separate: record penalty_count and penalty_amount_ngn beside it. | 2014 | no | CBN 2023 s.26.1E; NCCG RP 28.2(n) (verified) |
-| BSI-10 | Independent directors: minimum number and non-executive majority | 1 if score >= 1 (meets the minimum INED count in force that year); otherwise 0 | 2014 | yes | CAMA 2020 s.275(1); CBN 2023 s.1.5.1, 1.6, 1.4; CBN 2014 s.2.2.3, 2.2.4 (verified) |
-| BSI-11 | Board size within the permitted range | 1 if score = 1; otherwise 0 | 2014 | yes | CBN 2014 s.2.2.1; CBN 2023 s.1.3 (verified) |
+| BSI-10 | Independent directors: minimum number and non-executive majority | 1 if score >= 1 (meets the minimum INED count in force that year: >= 2 FY2014-FY2019; >= 3 FY2020-FY2022; from FY2023 >= one-third of the board, ceil(board size / 3), for publicly listed banks, >= 3 for unlisted CMNIBs in CBN 2023 s.1.5.1, >= 2 for PSBs/regional banks); otherwise 0 | 2014 | yes | CAMA 2020 s.275(1) (as amended by BFA 2022, Amendment 14); CBN 2023 s.1.5.1, 1.5.2, 1.6, 1.4; CBN 2023 FHC Guidelines s.1.5; CBN 2014 s.2.2.3, 2.2.4 (verified) |
+| BSI-11 | Board size within the permitted range | 1 if score = 1 (5-20 FY2014-FY2022; from FY2023: CMNIBs 7-15, financial holding companies 7-9, PSBs 7-13); otherwise 0 | 2014 | yes | CBN 2014 s.2.2.1; CBN 2023 CMNIB Guidelines s.1.3; CBN 2023 FHC Guidelines s.1.3 (verified) |
 | BSI-12 | Extended-family limits and Chairman/CEO separation (statutory test) | 1 if score >= 1 AND no breach is evident; a breach forces 0 | 2014 | yes | CBN 2014 s.2.3.1, 2.3.2; CBN 2023 s.1.12, 1.13, 1.17 (verified) |
 | BSI-13 | Fit-and-proper vetting and regulator approval of directors | 1 if score >= 1; otherwise 0 | 2014 | yes | CBN 2014 s.2.2.2, 2.4.4; CBN 2023 s.1.2, 1.10, 1.11 (verified) |
 | BCM-07 | ICT / cyber capability at board level | 1 if score >= 1; otherwise 0 | 2023 | yes | CBN 2023 s.1.7, 6.13(c) (verified) |
@@ -121,3 +121,11 @@ I could not read the primary text for these during this work. Do not cite their 
 
 - CBN 2023 Guidelines: official CBN PDF. CBN 2014 Code: public mirror of the CBN circular (the CBN address returned 404). NCCG 2018: ECGI-hosted copy. CAMA 2020: secondary transcriptions only (no gazette copy). OECD 2023: read for Principles II.F and IV.A.1-4 only; OECD 2015 could not be fetched, so no OECD 2015 clause is marked verified.
 - CAMA 1990 s.359 (the repealed audit committee rule the thesis cites as s.359(4)): the Act text was not read. Law-firm and press commentary agree it set six members with equal shareholders and directors, so it is unverified here.
+
+## Effective-dated statutory rules (added 23 Dec 2026, Phase 1 step 2)
+
+The register now carries four metadata columns: effective_from, effective_to, entity_scope, amendment_note. Two statutory tests changed during the panel period:
+
+- **BSI-10 (INED minimum).** FY2014-FY2019: at least 2 (CBN 2014 s.2.2.4). FY2020-FY2022: at least 3 for public companies (CAMA 2020 s.275(1) as enacted). FY2023 onward: at least one-third of the total number of directors for publicly listed banks, because the Business Facilitation (Miscellaneous Provisions) Act 2022 (Official Gazette No. 32, 17 Feb 2023, Act No. 5; commenced 8 Feb 2023), Amendment 14, substituted CAMA s.275(1): 'A public company shall have at least one-third of the total number of its directors as independent directors.' CBN 2023 s.1.6 (effective 1 Aug 2023) applies CAMA's INED number to publicly listed banks. Unlisted international/national commercial, merchant and national non-interest banks: at least 3 (CBN 2023 s.1.5.1); PSBs and regional banks: at least 2 (s.1.5.2).
+- **BSI-11 (board size).** FY2014-FY2022: 5-20 (CBN 2014 s.2.2.1). FY2023 onward: commercial, merchant and non-interest banks 7-15 (CBN 2023 CMNIB Guidelines s.1.3); financial holding companies 7-9 (CBN 2023 FHC Guidelines s.1.3); PSBs 7-13.
+- Existing scores in panel/governance have not been recoded; FY2023-25 cells that may change are listed for review only.

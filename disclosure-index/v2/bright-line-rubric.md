@@ -63,10 +63,11 @@ Examples below are illustrative wording written for this rubric. They are NOT qu
 
 - Required from FY: 2014. Pillar: Compliance. Core: True. Thesis anchor: M01, M02 (and Table 2.2 CAMA row).
 - 0: INED count cannot be worked out from the report, or fewer INEDs than the minimum in force for that financial year.
-- 1: INED count is shown and meets the minimum in force (2 for FY2014-FY2019, CBN 2014 s.2.2.4; 3 from FY2020 for public companies, CAMA 2020 s.275(1); 3 for the banks in scope of CBN 2023 s.1.5.1 from its 1 Aug 2023 effective date).
+- 1: INED count is shown and meets the minimum in force. FY2014-FY2019: at least 2 (CBN 2014 s.2.2.4). FY2020-FY2022: at least 3 for public companies (CAMA 2020 s.275(1) as originally enacted). FY2023 onward: at least one-third of the total number of directors, i.e. ceil(board_size / 3), for publicly listed banks (CAMA 2020 s.275(1) as substituted by the Business Facilitation (Miscellaneous Provisions) Act 2022, Amendment 14, commenced 8 Feb 2023; applied to publicly listed banks by CBN 2023 s.1.6); at least 3 for unlisted commercial banks with international or national authorisation, merchant banks and non-interest banks with national authorisation (CBN 2023 s.1.5.1); at least 2 for PSBs, commercial banks with regional authorisation and non-interest banks with regional authorisation (CBN 2023 s.1.5.2). Financial holding companies: at least 3 or as prescribed by CAMA 2020 (CBN 2023 FHC Guidelines s.1.5).
 - 2: As 1, AND the classification of directors shows non-executive directors outnumber executive directors (CBN 2014 s.2.2.3; CBN 2023 s.1.4).
 - Binary: 1 if score >= 1 (meets the minimum INED count in force that year); otherwise 0.
-- Clause: CAMA 2020 s.275(1); CBN 2023 s.1.5.1, 1.6, 1.4; CBN 2014 s.2.2.3, 2.2.4 (verified).
+- Clause: CAMA 2020 s.275(1) (as amended by BFA 2022, Amendment 14); CBN 2023 s.1.5.1, 1.5.2, 1.6, 1.4; CBN 2023 FHC Guidelines s.1.5; CBN 2014 s.2.2.3, 2.2.4 (verified).
+- Effective-dated schedule (added 23 Dec 2026, Phase 1 step 2): FY2014-FY2019 >= 2; FY2020-FY2022 >= 3 (CAMA 2020 s.275(1) as enacted); FY2023 onward, publicly listed banks >= ceil(board size / 3), i.e. at least one-third (CAMA s.275(1) as substituted by the Business Facilitation (Miscellaneous Provisions) Act 2022, Amendment 14, commenced 8 Feb 2023; applied to listed banks by CBN 2023 s.1.6, effective 1 Aug 2023). Example: a listed bank with 12 directors in FY2024 needs 4 INEDs; with 9 directors it needs 3; a board of 6 needs 2. Unlisted banks keep the CBN 2023 s.1.5 counts (3, or 2 for PSBs and regional banks). Existing FY2023-25 scores are not yet recoded.
 - Example: Pass: "The Board has 12 members: the Chairman, 3 executive directors, 5 non-executive directors and 3 independent non-executive directors." FY2021: 3 INEDs, NEDs outnumber EDs: score 2 (binary 1). Fail: a board showing only 2 INEDs in FY2022: score 0.
 - N/A: none. If no breakdown can be read, score 0 (not N/A).
 
@@ -74,10 +75,11 @@ Examples below are illustrative wording written for this rubric. They are NOT qu
 
 - Required from FY: 2014. Pillar: Compliance. Core: True. Thesis anchor: M03 (Table 2.2 "7-15 directors").
 - 0: Directors cannot be counted from the report, or the board at the financial year end is outside the permitted range.
-- 1: Directors at the financial year end can be counted and the number is within the range in force: 5-20 for FY2014-FY2022 (CBN 2014 s.2.2.1); 7-15 from the 2023 Guidelines (CBN 2023 s.1.3; effective 1 Aug 2023, so first tested at FY2023 year end).
+- 1: Directors at the financial year end can be counted and the number is within the range in force: 5-20 for FY2014-FY2022 (CBN 2014 s.2.2.1); from FY2023 (CBN 2023 Guidelines effective 1 Aug 2023): 7-15 for commercial, merchant and non-interest banks (CBN 2023 CMNIB Guidelines s.1.3); 7-9 for financial holding companies (CBN 2023 Guidelines for Corporate Governance for Financial Holding Companies s.1.3); 7-13 for payment service banks (CBN 2023 s.1.3).
 - 2: Not used (pass/fail item). Record 2 as not applicable.
 - Binary: 1 if score = 1; otherwise 0.
-- Clause: CBN 2014 s.2.2.1; CBN 2023 s.1.3 (verified).
+- Clause: CBN 2014 s.2.2.1; CBN 2023 CMNIB Guidelines s.1.3; CBN 2023 FHC Guidelines s.1.3 (verified).
+- Entity type (added 23 Dec 2026, Phase 1 step 2): from FY2023 use 7-9 when the board scored is a financial holding company board (CBN 2023 FHC Guidelines s.1.3), 7-13 for a PSB, otherwise 7-15 (CMNIB s.1.3). Holding-company boards in the panel: GTCO from FY2021, Access Holdings from FY2022, Sterling Financial Holdings from FY2022, FBN Holdings/First HoldCo, Stanbic IBTC Holdings, FCMB Group. Existing scores are not yet recoded.
 - Example: Pass: 13 directors at year end in FY2024 (range 7-15): 1. Fail: 16 directors at year end in FY2024: 0.
 - N/A: none. FY2023 is the first year-end tested against 7-15 because the Guidelines took effect on 1 Aug 2023. Note any board above 15 at that date as "transition" in the notes column.
 
@@ -155,7 +157,7 @@ FIN-01 (loan quality), FIN-02 (credit concentration), FIN-05 (expected credit lo
 
 ### (d) Findings from the primary texts that contradict the thesis (for the thesis author to review)
 
-- Independent directors: the thesis cites "at least 50% independent directors" (CBN Code 2014) and "at least one-third independent NEDs" (CAMA, Table 2.2). The CBN 2014 text requires at least two independent directors and more NEDs than EDs (s.2.2.3-2.2.4). CAMA 2020 s.275(1) says at least three independent directors for a public company. CBN 2023 s.1.5.1 says at least three for the bank categories named there. No 50% or one-third rule appears in these texts.
+- Independent directors: the thesis cites "at least 50% independent directors" (CBN Code 2014) and "at least one-third independent NEDs" (CAMA, Table 2.2). The CBN 2014 text requires at least two independent directors and more NEDs than EDs (s.2.2.3-2.2.4). CAMA 2020 s.275(1) says at least three independent directors for a public company. CBN 2023 s.1.5.1 says at least three for the bank categories named there. No 50% or one-third rule appears in these texts. Update 23 Dec 2026: the Business Facilitation (Miscellaneous Provisions) Act 2022 (commenced 8 Feb 2023) did amend CAMA 2020 s.275(1) to 'at least one-third of the total number of its directors as independent directors', and CBN 2023 s.1.6 applies CAMA's INED number to publicly listed banks, so the thesis 'at least one-third' wording is right for listed banks from FY2023 (see BSI-10).
 - Tenure: CBN 2023 gives NED 12 years (s.3.4.2), INED two terms of four years (s.3.5.2), cumulative 24 years (s.8.1); CBN 2014 s.2.4.3 gave NEDs three terms of four years and s.2.4.5 capped a bank CEO at 10 years. The thesis "nine years" matches none of these.
 - Risk committee: CBN 2023 s.6.14 says the Risk Management Committee is chaired by a NED; the thesis says "INED-chaired (Audit, Risk)". Section 6.3 says the Audit, Nomination and Governance, and Remuneration committees are chaired by INEDs (confirmed in the CBN text), so the thesis is right for Audit but not for Risk.
 - ICT committee: mandatory only for Payment Service Banks (CBN 2023 s.6.6). For commercial banks the rule is expertise on the board (s.1.7) and on the BAC (s.6.13(c)).

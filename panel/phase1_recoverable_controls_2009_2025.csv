@@ -1,0 +1,49 @@
+bank,year,missing_controls,has_nplr,has_core41,doc_type,pdf_on_box,pdf_path
+access,2011,TA;OPEFF,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/access_2011_c0.pdf
+access,2013,TLV,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/access_2013_c0.pdf
+access,2023,TA;OPEFF,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/access_2023_c1.pdf
+fcmb,2017,TA;TLV,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/fcmb_2017_c0.pdf
+fcmb,2018,TLV,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/fcmb_2018_arc.pdf
+fcmb,2019,TA,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/fcmb_2019_c0.pdf
+fcmb,2022,TA,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/fcmb_2022_c0.pdf
+fcmb,2023,TA,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/fcmb_2023_c0.pdf
+fcmb,2025,TA,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/fcmb_2025_c1.pdf
+fidelity,2009,TA;OPEFF;TLV,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/fidelity_2009_c0.pdf
+fidelity,2011,OPEFF;TLV,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/fidelity_2011_c0.pdf
+fidelity,2017,TLV,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/fidelity_2017_c0.pdf
+fidelity,2018,TLV,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/fidelity_2018_c0.pdf
+fidelity,2019,OPEFF,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/fidelity_2019_c0.pdf
+first,2015,TA;OPEFF;TLV,True,True,full annual report,yes,/workspace/kurohana-data/gov_p2/ir_full/first_2015_ir.pdf
+first,2016,TA;TLV,True,True,full annual report,yes,/workspace/kurohana-data/gov_p2/ir_full/first_2016_ir.pdf
+first,2017,TA;OPEFF;TLV,True,True,full annual report,yes,/workspace/kurohana-data/gov_p2/ir_full/first_2017_ir.pdf
+first,2019,OPEFF,True,True,full annual report,yes,/workspace/kurohana-data/gov_p2/ir_full/first_2019_ir.pdf
+first,2020,OPEFF,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/first_2020_c1.pdf
+gtco,2009,TA,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/gtco_2009_c0.pdf
+gtco,2010,OPEFF,True,True,financial-statements pack,yes,/workspace/kurohana-data/v2/pdfs/gtco_2010_c0.pdf
+gtco,2016,TLV,True,True,financial-statements pack,yes,/workspace/kurohana-data/v2/pdfs/gtco_2016_c0.pdf
+gtco,2017,TLV,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/gtco_2017_c0.pdf
+gtco,2023,OPEFF,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/gtco_2023_c0.pdf
+stanbic,2009,TA;TLV,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/stanbic_2009_c0.pdf
+stanbic,2015,TA;TLV,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/stanbic_2015_c0.pdf
+stanbic,2016,TA;TLV,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/stanbic_2016_c0.pdf
+stanbic,2017,TA;TLV,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/stanbic_2017_c0.pdf
+stanbic,2018,TLV,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/stanbic_2018_n0.pdf
+stanbic,2021,OPEFF,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/stanbic_2021_c0.pdf
+stanbic,2022,TLV,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/stanbic_2022_c1.pdf
+stanbic,2025,OPEFF,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/stanbic_2025_c0.pdf
+sterling,2009,TA;OPEFF;TLV,True,True,financial-statements pack,yes,/workspace/kurohana-data/v2/pdfs/sterling_2009_c0.pdf
+sterling,2010,OPEFF,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/sterling_2010_c0.pdf
+sterling,2015,TLV,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/sterling_2015_c0.pdf
+sterling,2020,TA;TLV,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/sterling_2020_c0.pdf
+sterling,2022,OPEFF,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/sterling_2022_c0.pdf
+uba,2009,TA;OPEFF;TLV,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/uba_2009_c0.pdf
+uba,2010,TA;OPEFF;TLV,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/uba_2010_c0.pdf
+uba,2011,OPEFF,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/uba_2011_c0.pdf
+uba,2018,OPEFF,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/uba_2018_c1.pdf
+wema,2012,OPEFF;TLV,True,True,financial-statements pack,yes,/workspace/kurohana-data/v2/pdfs/wema_2013_n0.pdf
+wema,2016,TA;OPEFF;TLV,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/wema_2016_c0.pdf
+wema,2017,TA;TLV,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/wema_2017_c0.pdf
+wema,2018,TA;TLV,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/wema_2018_n0.pdf
+wema,2019,TA;TLV,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/wema_2019_n0.pdf
+wema,2025,OPEFF,True,True,full annual report,yes,/workspace/kurohana-data/v2/pdfs/wema_2025_c0.pdf
+zenith,2014,TA;OPEFF;TLV,True,True,financial-statements pack,yes,/workspace/kurohana-data/v2/pdfs/zenith_2014_n0.pdf
